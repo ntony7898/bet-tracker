@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "273-363-1",
+   "274-364-1",
    "45-72",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "92-113"
+   "93-114"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "116-197-1",
+   "117-198-1",
    "18-48",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "64-76"
+   "65-77"
   ]
  ],
  "units": [
   {
    "period": "November 2026",
-   "net": "+48.57u",
-   "settled": 183,
+   "net": "+48.95u",
+   "settled": 185,
    "pending": 6
   },
   {
@@ -58,18 +58,109 @@
   },
   {
    "period": "Year 2026",
-   "net": "+62.89u",
-   "settled": 226,
+   "net": "+63.27u",
+   "settled": 228,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+62.89u",
-   "settled": 226,
+   "net": "+63.27u",
+   "settled": 228,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Nov 28   |   Day: 1-1   |   Tony played: 1-1   |   Net +0.38u   |   Running +63.27u",
+   "label": "Saturday, Nov 28",
+   "tickets": [
+    {
+     "date": "2026-11-28",
+     "sport": "Ladder",
+     "game": "ORL@WSH 3:00 PM / WPG@NJ 5:00 PM / WSH@STL 5:00 PM / NYI@PHI 5:30 PM AZ",
+     "pick": "Day 1 LADDER 4-leg parlay (+112 computed from card prices, slip price unconfirmed):\n- Desmond Bane 20+ Pts\n- Reb\n- Ast -620 ORL@WSH 3:00 PM\n- Kyle Connor 2+ Shots on Goal -700 WPG@NJ 5:00 PM\n- Ryan Leonard 2+ Shots on Goal -330 WSH@STL 5:00 PM\n- Bo Horvat 2+ Shots on Goal -440 NYI@PHI 5:30 PM",
+     "book": "FanDuel",
+     "odds": "+112",
+     "implied": "47.2%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Day 1 LADDER 4-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Desmond Bane 20+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb"
+      },
+      {
+       "mark": "none",
+       "text": "Ast -620 ORL@WSH 3:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Kyle Connor 2+ Shots on Goal -700 WPG@NJ 5:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Ryan Leonard 2+ Shots on Goal -330 WSH@STL 5:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Bo Horvat 2+ Shots on Goal -440 NYI@PHI 5:30 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "sport": "Ladder",
+     "game": "PHI@HOU 6:30 PM / ANA@LA 7:00 PM / SJ@COL 7:00 PM / ASU@ARIZ 7:00 PM / EDM@SEA 8:00 PM AZ",
+     "pick": "Ladder 2 5-leg parlay (+115 computed from card prices, slip price unconfirmed):\n- Jabari Smith Jr. 1+ Made Threes -770 PHI@HOU 6:30 PM\n- Mikael Granlund 1+ Shots on Goal -870 ANA@LA 7:00 PM\n- Mason Marchment 1+ Shots on Goal -560 SJ@COL 7:00 PM\n- Arizona Moneyline -335 ASU@ARIZ 7:00 PM\n- Leon Draisaitl 2+ Shots on Goal -850 EDM@SEA 8:00 PM",
+     "book": "FanDuel",
+     "odds": "+115",
+     "implied": "46.5%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.88,
+     "title": "Ladder 2 5-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Jabari Smith Jr. 1+ Made Threes -770 PHI@HOU 6:30 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Mikael Granlund 1+ Shots on Goal -870 ANA@LA 7:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Mason Marchment 1+ Shots on Goal -560 SJ@COL 7:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Arizona Moneyline -335 ASU@ARIZ 7:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Leon Draisaitl 2+ Shots on Goal -850 EDM@SEA 8:00 PM"
+      }
+     ]
+    }
+   ],
+   "day": "1-1",
+   "tony_played": "1-1",
+   "net": "+0.38u",
+   "running": "+63.27u",
+   "date": "2026-11-28"
+  },
   {
    "banner": "Friday, Nov 27   |   Day: 0-1   |   Tony played: 0-1   |   Net -2.50u   |   Running +62.89u",
    "label": "Friday, Nov 27",
@@ -16756,13 +16847,13 @@
    "rows": [
     [
      "All picks",
-     "90-144-1",
+     "91-145-1",
      "20-43",
      "11-18",
      "0-0",
      "5-3",
      "17-24-1",
-     "37-56"
+     "38-57"
     ],
     [
      "Favorites",
@@ -16776,17 +16867,17 @@
     ],
     [
      "Tony played",
-     "66-123-1",
+     "67-124-1",
      "16-39",
      "5-12",
      "0-0",
      "4-2",
      "8-16-1",
-     "33-54"
+     "34-55"
     ]
    ],
    "units": {
-    "net": "+48.57u",
+    "net": "+48.95u",
     "pending": "6 pending"
    }
   },
@@ -16840,17 +16931,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 709,
- "version": "bc9d1658f8",
+ "ticket_count": 711,
+ "version": "2f9e1aef14",
  "archive_sports": {},
- "live_ticket_count": 709,
+ "live_ticket_count": 711,
  "totals": {
   "grand": [
-   62.89,
-   273,
-   363,
+   63.27,
+   274,
+   364,
    69,
-   709
+   711
   ],
   "m2026-10": [
    14.32,
@@ -16860,18 +16951,18 @@
    408
   ],
   "m2026-11": [
-   48.57,
-   90,
-   144,
+   48.95,
+   91,
+   145,
    67,
-   301
+   303
   ],
   "sLadder": [
-   12.5,
-   18,
-   13,
+   12.88,
+   19,
+   14,
    0,
-   32
+   34
   ],
   "sMLB": [
    0.0,
@@ -16937,11 +17028,11 @@
    2
   ],
   "y2026": [
-   62.89,
-   273,
-   363,
+   63.27,
+   274,
+   364,
    69,
-   709
+   711
   ]
  },
  "prune_cutoff": "2026-09-28",
@@ -16967,9 +17058,9 @@
      "Soccer": 17.5,
      "NCAAF": 3.3,
      "MLB": 0,
-     "Multi": 37.16
+     "Multi": 37.54
     },
-    "total": 48.57
+    "total": 48.95
    },
    {
     "period": "October 2026",
@@ -16995,9 +17086,9 @@
      "Soccer": 29.39,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 48.56
+     "Multi": 48.94
     },
-    "total": 62.89
+    "total": 63.27
    }
   ]
  }
