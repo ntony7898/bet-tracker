@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "274-364-1",
+   "274-365-1",
    "45-72",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "93-114"
+   "93-115"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "117-198-1",
+   "117-199-1",
    "18-48",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "65-77"
+   "65-78"
   ]
  ],
  "units": [
   {
    "period": "November 2026",
-   "net": "+48.95u",
-   "settled": 185,
+   "net": "+46.00u",
+   "settled": 186,
    "pending": 6
   },
   {
@@ -58,18 +58,71 @@
   },
   {
    "period": "Year 2026",
-   "net": "+63.27u",
-   "settled": 228,
+   "net": "+60.32u",
+   "settled": 229,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+63.27u",
-   "settled": 228,
+   "net": "+60.32u",
+   "settled": 229,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Sunday, Nov 29   |   Day: 0-1   |   Tony played: 0-1   |   Net -2.95u   |   Running +60.32u",
+   "label": "Sunday, Nov 29",
+   "tickets": [
+    {
+     "date": "2026-11-29",
+     "sport": "Ladder",
+     "game": "ATL@MIN 11:00 AM / LAL@MEM 2:00 PM / WAS@ARI 2:25 PM / LAC@GSW 6:30 PM AZ",
+     "pick": "Day 2 LADDER 4-leg parlay (+106 computed from card prices, slip price unconfirmed):\n- Bijan Robinson Alt Rushing Yds 50+ -450 ATL@MIN 11:00 AM\n- Austin Reaves 20+ Pts\n- Reb -460 LAL@MEM 2:00 PM\n- Trey McBride Alt Receptions 5+ -550 WAS@ARI 2:25 PM\n- Darius Garland 15+ Pts\n- Reb -590 LAC@GSW 6:30 PM",
+     "book": "FanDuel",
+     "odds": "+106",
+     "implied": "48.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.95,
+     "Profit (u)": -2.95,
+     "title": "Day 2 LADDER 4-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Bijan Robinson Alt Rushing Yds 50+ -450 ATL@MIN 11:00 AM"
+      },
+      {
+       "mark": "none",
+       "text": "Austin Reaves 20+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb -460 LAL@MEM 2:00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Trey McBride Alt Receptions 5+ -550 WAS@ARI 2:25 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Darius Garland 15+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb -590 LAC@GSW 6:30 PM"
+      }
+     ]
+    }
+   ],
+   "day": "0-1",
+   "tony_played": "0-1",
+   "net": "-2.95u",
+   "running": "+60.32u",
+   "date": "2026-11-29"
+  },
   {
    "banner": "Saturday, Nov 28   |   Day: 1-1   |   Tony played: 1-1   |   Net +0.38u   |   Running +63.27u",
    "label": "Saturday, Nov 28",
@@ -16847,13 +16900,13 @@
    "rows": [
     [
      "All picks",
-     "91-145-1",
+     "91-146-1",
      "20-43",
      "11-18",
      "0-0",
      "5-3",
      "17-24-1",
-     "38-57"
+     "38-58"
     ],
     [
      "Favorites",
@@ -16867,17 +16920,17 @@
     ],
     [
      "Tony played",
-     "67-124-1",
+     "67-125-1",
      "16-39",
      "5-12",
      "0-0",
      "4-2",
      "8-16-1",
-     "34-55"
+     "34-56"
     ]
    ],
    "units": {
-    "net": "+48.95u",
+    "net": "+46.00u",
     "pending": "6 pending"
    }
   },
@@ -16931,17 +16984,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 711,
- "version": "2f9e1aef14",
+ "ticket_count": 712,
+ "version": "5f78d658d8",
  "archive_sports": {},
- "live_ticket_count": 711,
+ "live_ticket_count": 712,
  "totals": {
   "grand": [
-   63.27,
+   60.32,
    274,
-   364,
+   365,
    69,
-   711
+   712
   ],
   "m2026-10": [
    14.32,
@@ -16951,18 +17004,18 @@
    408
   ],
   "m2026-11": [
-   48.95,
+   46.0,
    91,
-   145,
+   146,
    67,
-   303
+   304
   ],
   "sLadder": [
-   12.88,
+   9.93,
    19,
-   14,
+   15,
    0,
-   34
+   35
   ],
   "sMLB": [
    0.0,
@@ -17028,14 +17081,14 @@
    2
   ],
   "y2026": [
-   63.27,
+   60.32,
    274,
-   364,
+   365,
    69,
-   711
+   712
   ]
  },
- "prune_cutoff": "2026-09-28",
+ "prune_cutoff": "2026-09-29",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -17058,9 +17111,9 @@
      "Soccer": 17.5,
      "NCAAF": 3.3,
      "MLB": 0,
-     "Multi": 37.54
+     "Multi": 34.59
     },
-    "total": 48.95
+    "total": 46.0
    },
    {
     "period": "October 2026",
@@ -17086,9 +17139,9 @@
      "Soccer": 29.39,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 48.94
+     "Multi": 45.99
     },
-    "total": 63.27
+    "total": 60.32
    }
   ]
  }
