@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "274-365-1",
-   "45-72",
+   "274-368-1",
+   "45-73",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "93-115"
+   "93-117"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "117-199-1",
-   "18-48",
+   "117-202-1",
+   "18-49",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "65-78"
+   "65-80"
   ]
  ],
  "units": [
   {
    "period": "November 2026",
-   "net": "+46.00u",
-   "settled": 186,
+   "net": "+41.50u",
+   "settled": 189,
    "pending": 6
   },
   {
@@ -58,18 +58,119 @@
   },
   {
    "period": "Year 2026",
-   "net": "+60.32u",
-   "settled": 229,
+   "net": "+55.82u",
+   "settled": 232,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+60.32u",
-   "settled": 229,
+   "net": "+55.82u",
+   "settled": 232,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Monday, Nov 30   |   Day: 0-3   |   Tony played: 0-3   |   Net -4.50u   |   Running +55.82u",
+   "label": "Monday, Nov 30",
+   "tickets": [
+    {
+     "date": "2026-11-30",
+     "sport": "Ladder",
+     "game": "OKC@BKN 5:30 PM / PHI@TOR 5:30 PM / BOS@DAL 6:00 PM / CAR@TB 6:15 PM AZ",
+     "pick": "Day 1 LADDER 4-leg parlay (+107 computed from card prices, slip price unconfirmed):\n✅ Shai Gilgeous-Alexander 25+ Points -430 OKC@BKN 5:30 PM\n❌ Travis Sanheim 1+ Shots on Goal -450 PHI@TOR 5:30 PM\n✅ Jayson Tatum 20+ Points -620 BOS@DAL 6:00 PM\n✅ Chuba Hubbard Alt Rushing Yds 40+ -550 CAR@TB 6:15 PM",
+     "book": "FanDuel",
+     "odds": "+107",
+     "implied": "48.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Day 1 LADDER 4-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Shai Gilgeous-Alexander 25+ Points -430 OKC@BKN 5:30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Travis Sanheim 1+ Shots on Goal -450 PHI@TOR 5:30 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Jayson Tatum 20+ Points -620 BOS@DAL 6:00 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Chuba Hubbard Alt Rushing Yds 40+ -550 CAR@TB 6:15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "Soccer",
+     "game": "Lecce vs Atalanta 10:30 AM / Cagliari vs AC Milan 12:45 PM AZ",
+     "pick": "SOA 2-leg parlay (+203 computed from card prices, slip price unconfirmed):\n❌ Charles De Ketelaere To Score Or Assist -140 Lecce vs Atalanta 10:30 AM\n❌ Christian Pulisic To Score Or Assist -130 Cagliari vs AC Milan 12:45 PM",
+     "book": "FanDuel",
+     "odds": "+203",
+     "implied": "33.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "SOA 2-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Charles De Ketelaere To Score Or Assist -140 Lecce vs Atalanta 10:30 AM"
+      },
+      {
+       "mark": "miss",
+       "text": "Christian Pulisic To Score Or Assist -130 Cagliari vs AC Milan 12:45 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "NFL",
+     "game": "CAR@TB 6:15 PM AZ",
+     "pick": "SGP 3-leg Anytime TD (Tony in Sal chat 5:\n- 16 PM AZ: 'No I put 1 unit on the top 3 td picks'\n- then confirmed one 1u parlay\n✅ combined SGP price not logged): Bucky Irving Any Time Touchdown Scorer\n✅ Chuba Hubbard Any Time Touchdown Scorer\n❌ Tetairoa McMillan Any Time Touchdown Scorer.",
+     "book": "FanDuel",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "SGP 3-leg Anytime TD",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Bucky Irving Any Time Touchdown Scorer"
+      },
+      {
+       "mark": "hit",
+       "text": "Chuba Hubbard Any Time Touchdown Scorer"
+      },
+      {
+       "mark": "miss",
+       "text": "Tetairoa McMillan Any Time Touchdown Scorer."
+      }
+     ]
+    }
+   ],
+   "day": "0-3",
+   "tony_played": "0-3",
+   "net": "-4.50u",
+   "running": "+55.82u",
+   "date": "2026-11-30"
+  },
   {
    "banner": "Sunday, Nov 29   |   Day: 0-1   |   Tony played: 0-1   |   Net -2.95u   |   Running +60.32u",
    "label": "Sunday, Nov 29",
@@ -16900,13 +17001,13 @@
    "rows": [
     [
      "All picks",
-     "91-146-1",
-     "20-43",
+     "91-149-1",
+     "20-44",
      "11-18",
      "0-0",
      "5-3",
      "17-24-1",
-     "38-58"
+     "38-60"
     ],
     [
      "Favorites",
@@ -16920,17 +17021,17 @@
     ],
     [
      "Tony played",
-     "67-125-1",
-     "16-39",
+     "67-128-1",
+     "16-40",
      "5-12",
      "0-0",
      "4-2",
      "8-16-1",
-     "34-56"
+     "34-58"
     ]
    ],
    "units": {
-    "net": "+46.00u",
+    "net": "+41.50u",
     "pending": "6 pending"
    }
   },
@@ -16984,17 +17085,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 712,
- "version": "5f78d658d8",
+ "ticket_count": 715,
+ "version": "22b0e74dc2",
  "archive_sports": {},
- "live_ticket_count": 712,
+ "live_ticket_count": 715,
  "totals": {
   "grand": [
-   60.32,
+   55.82,
    274,
-   365,
+   368,
    69,
-   712
+   715
   ],
   "m2026-10": [
    14.32,
@@ -17004,18 +17105,18 @@
    408
   ],
   "m2026-11": [
-   46.0,
+   41.5,
    91,
-   146,
+   149,
    67,
-   304
+   307
   ],
   "sLadder": [
-   9.93,
+   7.43,
    19,
-   15,
+   16,
    0,
-   35
+   36
   ],
   "sMLB": [
    0.0,
@@ -17053,11 +17154,11 @@
    10
   ],
   "sNFL": [
-   1.45,
+   0.45,
    45,
-   72,
+   73,
    0,
-   123
+   124
   ],
   "sNHL": [
    -5.43,
@@ -17067,11 +17168,11 @@
    127
   ],
   "sSoccer": [
-   29.39,
+   28.39,
    69,
-   85,
+   86,
    0,
-   163
+   164
   ],
   "sWNBA": [
    -1.0,
@@ -17081,14 +17182,14 @@
    2
   ],
   "y2026": [
-   60.32,
+   55.82,
    274,
-   365,
+   368,
    69,
-   712
+   715
   ]
  },
- "prune_cutoff": "2026-09-29",
+ "prune_cutoff": "2026-09-30",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -17104,16 +17205,16 @@
    {
     "period": "November 2026",
     "units": {
-     "NFL": 3.88,
+     "NFL": 2.88,
      "NHL": -5.62,
      "NBA": -7.65,
      "WNBA": 0,
-     "Soccer": 17.5,
+     "Soccer": 16.5,
      "NCAAF": 3.3,
      "MLB": 0,
-     "Multi": 34.59
+     "Multi": 32.09
     },
-    "total": 46.0
+    "total": 41.5
    },
    {
     "period": "October 2026",
@@ -17132,16 +17233,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": 1.45,
+     "NFL": 0.45,
      "NHL": -5.43,
      "NBA": -8.63,
      "WNBA": -1.0,
-     "Soccer": 29.39,
+     "Soccer": 28.39,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 45.99
+     "Multi": 43.49
     },
-    "total": 60.32
+    "total": 55.82
    }
   ]
  }
