@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "275-367-1",
+   "275-369-1",
    "45-73",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "94-116"
+   "94-118"
   ],
   [
    "Favorites",
@@ -34,16 +34,22 @@
   ],
   [
    "Tony played",
-   "118-201-1",
+   "118-203-1",
    "18-49",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "66-79"
+   "66-81"
   ]
  ],
  "units": [
+  {
+   "period": "December 2026",
+   "net": "-2.00u",
+   "settled": 2,
+   "pending": 1
+  },
   {
    "period": "November 2026",
    "net": "+46.68u",
@@ -58,18 +64,110 @@
   },
   {
    "period": "Year 2026",
-   "net": "+61.00u",
-   "settled": 232,
-   "pending": 8
+   "net": "+59.00u",
+   "settled": 234,
+   "pending": 9
   },
   {
    "period": "Grand total",
-   "net": "+61.00u",
-   "settled": 232,
-   "pending": 8
+   "net": "+59.00u",
+   "settled": 234,
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Tuesday, Dec 01   |   Day: 0-2 (1 pending)   |   Tony played: 0-2   |   Net -2.00u (1 pending)   |   Running +59.00u",
+   "label": "Tuesday, Dec 01",
+   "tickets": [
+    {
+     "date": "2026-12-01",
+     "sport": "Ladder",
+     "game": "MEM@PHI 5:00 PM / IND@CLE 5:00 PM / ATL@MIA 5:30 PM / BUF@EDM 6:00 PM AZ",
+     "pick": "Day 2 LADDER 4-leg parlay (-103 computed from 8.15 AM AZ FanDuel single prices, reference only, slip price unconfirmed):\n⏳ Tyrese Maxey 4+ Assists -460 MEM@PHI 5:00 PM\n⏳ Donovan Mitchell 20+ Points -520 IND@CLE 5:00 PM\n⏳ Davion Mitchell 10+ Points -460 ATL@MIA 5:30 PM\n⏳ Leon Draisaitl 2+ Shots on Goal -870 BUF@EDM 6:00 PM",
+     "book": "FanDuel",
+     "odds": "-103",
+     "implied": "50.7%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Day 2 LADDER 4-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Tyrese Maxey 4+ Assists -460 MEM@PHI 5:00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Donovan Mitchell 20+ Points -520 IND@CLE 5:00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Davion Mitchell 10+ Points -460 ATL@MIA 5:30 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Leon Draisaitl 2+ Shots on Goal -870 BUF@EDM 6:00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "sport": "Soccer",
+     "game": "Coventry vs Ipswich 1:00 PM AZ",
+     "pick": "SGP 3-leg (Tony in Sal chat 2.03 PM AZ after Sal's 12.24 PM EPL slip said '1 unit', Gboho not included, combined SGP/slip price unknown, not logged, +117 from 12.17 PM AZ singles is reference only, not the SGP):\n❌ Over 2.5 Goals -144\n✅ Julio Enciso Player To Have 2 Or More Shots -1500\n❌ Emersonn Player To Have 2 Or More Shots -500",
+     "book": "FanDuel",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "SGP 3-leg",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Over 2.5 Goals -144"
+      },
+      {
+       "mark": "hit",
+       "text": "Julio Enciso Player To Have 2 Or More Shots -1500"
+      },
+      {
+       "mark": "miss",
+       "text": "Emersonn Player To Have 2 Or More Shots -500"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "sport": "Soccer",
+     "game": "Coventry vs Ipswich 1:00 PM AZ",
+     "pick": "Live Over 2.5 Goals (Tony in Sal chat 2.03 PM AZ said 'I also took 2.5 over live when it was +100 for one unit', separate from the SGP. Score and minute when taken unknown. Book not named by Tony, assumed FanDuel.)",
+     "book": "FanDuel",
+     "odds": "+100",
+     "implied": "50.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Live Over 2.5 Goals (Tony in Sal chat 2.03 PM AZ said 'I also took 2.5 over live when it was +100 for one unit', separate from the SGP. Score and minute when taken unknown. Book not named by Tony, assumed FanDuel.)",
+     "legs": []
+    }
+   ],
+   "day": "0-2 (1 pending)",
+   "tony_played": "0-2",
+   "net": "-2.00u (1 pending)",
+   "running": "+59.00u",
+   "date": "2026-12-01"
+  },
   {
    "banner": "Monday, Nov 30   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.68u   |   Running +61.00u",
    "label": "Monday, Nov 30",
@@ -16988,6 +17086,54 @@
  ],
  "monthly": [
   {
+   "month": "December 2026",
+   "cols": [
+    "All",
+    "NFL",
+    "NHL",
+    "MLB",
+    "NCAAF",
+    "NBA",
+    "Soccer"
+   ],
+   "rows": [
+    [
+     "All picks",
+     "0-2",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-2"
+    ],
+    [
+     "Favorites",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0"
+    ],
+    [
+     "Tony played",
+     "0-2",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-2"
+    ]
+   ],
+   "units": {
+    "net": "-2.00u",
+    "pending": "1 pending"
+   }
+  },
+  {
    "month": "November 2026",
    "cols": [
     "All",
@@ -17085,17 +17231,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 715,
- "version": "a2c66c1630",
+ "ticket_count": 718,
+ "version": "ffbf9be58e",
  "archive_sports": {},
- "live_ticket_count": 715,
+ "live_ticket_count": 718,
  "totals": {
   "grand": [
-   61.0,
+   59.0,
    275,
-   367,
-   69,
-   715
+   369,
+   70,
+   718
   ],
   "m2026-10": [
    14.32,
@@ -17111,12 +17257,19 @@
    67,
    307
   ],
+  "m2026-12": [
+   -2.0,
+   0,
+   2,
+   1,
+   3
+  ],
   "sLadder": [
    12.61,
    20,
    15,
    0,
-   36
+   37
   ],
   "sMLB": [
    0.0,
@@ -17168,11 +17321,11 @@
    127
   ],
   "sSoccer": [
-   28.39,
+   26.39,
    69,
-   86,
+   88,
    0,
-   164
+   166
   ],
   "sWNBA": [
    -1.0,
@@ -17182,11 +17335,11 @@
    2
   ],
   "y2026": [
-   61.0,
+   59.0,
    275,
-   367,
-   69,
-   715
+   369,
+   70,
+   718
   ]
  },
  "prune_cutoff": "2026-10-01",
@@ -17202,6 +17355,20 @@
    "Multi"
   ],
   "rows": [
+   {
+    "period": "December 2026",
+    "units": {
+     "NFL": 0,
+     "NHL": 0,
+     "NBA": 0,
+     "WNBA": 0,
+     "Soccer": -2.0,
+     "NCAAF": 0,
+     "MLB": 0,
+     "Multi": 0
+    },
+    "total": -2.0
+   },
    {
     "period": "November 2026",
     "units": {
@@ -17237,12 +17404,12 @@
      "NHL": -5.43,
      "NBA": -8.63,
      "WNBA": -1.0,
-     "Soccer": 28.39,
+     "Soccer": 26.39,
      "NCAAF": -1.45,
      "MLB": 0,
      "Multi": 48.67
     },
-    "total": 61.0
+    "total": 59.0
    }
   ]
  }
