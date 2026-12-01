@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "274-368-1",
+   "275-367-1",
    "45-73",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "93-117"
+   "94-116"
   ],
   [
    "Favorites",
@@ -34,19 +34,19 @@
   ],
   [
    "Tony played",
-   "117-202-1",
+   "118-201-1",
    "18-49",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "65-80"
+   "66-79"
   ]
  ],
  "units": [
   {
    "period": "November 2026",
-   "net": "+41.50u",
+   "net": "+46.68u",
    "settled": 189,
    "pending": 6
   },
@@ -58,36 +58,36 @@
   },
   {
    "period": "Year 2026",
-   "net": "+55.82u",
+   "net": "+61.00u",
    "settled": 232,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+55.82u",
+   "net": "+61.00u",
    "settled": 232,
    "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Monday, Nov 30   |   Day: 0-3   |   Tony played: 0-3   |   Net -4.50u   |   Running +55.82u",
+   "banner": "Monday, Nov 30   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.68u   |   Running +61.00u",
    "label": "Monday, Nov 30",
    "tickets": [
     {
      "date": "2026-11-30",
      "sport": "Ladder",
      "game": "OKC@BKN 5:30 PM / PHI@TOR 5:30 PM / BOS@DAL 6:00 PM / CAR@TB 6:15 PM AZ",
-     "pick": "Day 1 LADDER 4-leg parlay (+107 computed from card prices, slip price unconfirmed):\n✅ Shai Gilgeous-Alexander 25+ Points -430 OKC@BKN 5:30 PM\n❌ Travis Sanheim 1+ Shots on Goal -450 PHI@TOR 5:30 PM\n✅ Jayson Tatum 20+ Points -620 BOS@DAL 6:00 PM\n✅ Chuba Hubbard Alt Rushing Yds 40+ -550 CAR@TB 6:15 PM",
+     "pick": "Day 1 LADDER 4-leg parlay (+107 computed from card prices, slip price unconfirmed):\n✅ Shai Gilgeous-Alexander 25+ Points -430 OKC@BKN 5:30 PM\n✅ Travis Sanheim 1+ Shots on Goal -450 PHI@TOR 5:30 PM\n✅ Jayson Tatum 20+ Points -620 BOS@DAL 6:00 PM\n✅ Chuba Hubbard Alt Rushing Yds 40+ -550 CAR@TB 6:15 PM",
      "book": "FanDuel",
      "odds": "+107",
      "implied": "48.3%",
      "est": "",
-     "result": "L",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": -2.5,
+     "Profit (u)": 2.68,
      "title": "Day 1 LADDER 4-leg parlay",
      "legs": [
       {
@@ -95,7 +95,7 @@
        "text": "Shai Gilgeous-Alexander 25+ Points -430 OKC@BKN 5:30 PM"
       },
       {
-       "mark": "miss",
+       "mark": "hit",
        "text": "Travis Sanheim 1+ Shots on Goal -450 PHI@TOR 5:30 PM"
       },
       {
@@ -165,10 +165,10 @@
      ]
     }
    ],
-   "day": "0-3",
-   "tony_played": "0-3",
-   "net": "-4.50u",
-   "running": "+55.82u",
+   "day": "1-2",
+   "tony_played": "1-2",
+   "net": "+0.68u",
+   "running": "+61.00u",
    "date": "2026-11-30"
   },
   {
@@ -17001,13 +17001,13 @@
    "rows": [
     [
      "All picks",
-     "91-149-1",
+     "92-148-1",
      "20-44",
      "11-18",
      "0-0",
      "5-3",
      "17-24-1",
-     "38-60"
+     "39-59"
     ],
     [
      "Favorites",
@@ -17021,17 +17021,17 @@
     ],
     [
      "Tony played",
-     "67-128-1",
+     "68-127-1",
      "16-40",
      "5-12",
      "0-0",
      "4-2",
      "8-16-1",
-     "34-58"
+     "35-57"
     ]
    ],
    "units": {
-    "net": "+41.50u",
+    "net": "+46.68u",
     "pending": "6 pending"
    }
   },
@@ -17086,14 +17086,14 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 715,
- "version": "22b0e74dc2",
+ "version": "a2c66c1630",
  "archive_sports": {},
  "live_ticket_count": 715,
  "totals": {
   "grand": [
-   55.82,
-   274,
-   368,
+   61.0,
+   275,
+   367,
    69,
    715
   ],
@@ -17105,16 +17105,16 @@
    408
   ],
   "m2026-11": [
-   41.5,
-   91,
-   149,
+   46.68,
+   92,
+   148,
    67,
    307
   ],
   "sLadder": [
-   7.43,
-   19,
-   16,
+   12.61,
+   20,
+   15,
    0,
    36
   ],
@@ -17182,14 +17182,14 @@
    2
   ],
   "y2026": [
-   55.82,
-   274,
-   368,
+   61.0,
+   275,
+   367,
    69,
    715
   ]
  },
- "prune_cutoff": "2026-09-30",
+ "prune_cutoff": "2026-10-01",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -17212,9 +17212,9 @@
      "Soccer": 16.5,
      "NCAAF": 3.3,
      "MLB": 0,
-     "Multi": 32.09
+     "Multi": 37.27
     },
-    "total": 41.5
+    "total": 46.68
    },
    {
     "period": "October 2026",
@@ -17240,9 +17240,9 @@
      "Soccer": 28.39,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 43.49
+     "Multi": 48.67
     },
-    "total": 55.82
+    "total": 61.0
    }
   ]
  }
