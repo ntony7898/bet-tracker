@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "275-369-1",
+   "276-369-1",
    "45-73",
    "47-58",
    "11-10",
    "11-17",
    "67-93-1",
-   "94-118"
+   "95-118"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "118-203-1",
+   "119-203-1",
    "18-49",
    "13-23",
    "0-0",
    "8-13",
    "13-37-1",
-   "66-81"
+   "67-81"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-2.00u",
-   "settled": 2,
-   "pending": 1
+   "net": "+0.43u",
+   "settled": 3,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,52 +64,52 @@
   },
   {
    "period": "Year 2026",
-   "net": "+59.00u",
-   "settled": 234,
-   "pending": 9
+   "net": "+61.43u",
+   "settled": 235,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+59.00u",
-   "settled": 234,
-   "pending": 9
+   "net": "+61.43u",
+   "settled": 235,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Tuesday, Dec 01   |   Day: 0-2 (1 pending)   |   Tony played: 0-2   |   Net -2.00u (1 pending)   |   Running +59.00u",
+   "banner": "Tuesday, Dec 01   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.43u   |   Running +61.43u",
    "label": "Tuesday, Dec 01",
    "tickets": [
     {
      "date": "2026-12-01",
      "sport": "Ladder",
      "game": "MEM@PHI 5:00 PM / IND@CLE 5:00 PM / ATL@MIA 5:30 PM / BUF@EDM 6:00 PM AZ",
-     "pick": "Day 2 LADDER 4-leg parlay (-103 computed from 8.15 AM AZ FanDuel single prices, reference only, slip price unconfirmed):\n⏳ Tyrese Maxey 4+ Assists -460 MEM@PHI 5:00 PM\n⏳ Donovan Mitchell 20+ Points -520 IND@CLE 5:00 PM\n⏳ Davion Mitchell 10+ Points -460 ATL@MIA 5:30 PM\n⏳ Leon Draisaitl 2+ Shots on Goal -870 BUF@EDM 6:00 PM",
+     "pick": "Day 2 LADDER 4-leg parlay (-103 computed from 8.15 AM AZ FanDuel single prices, reference only, slip price unconfirmed):\n✅ Tyrese Maxey 4+ Assists -460 MEM@PHI 5:00 PM\n✅ Donovan Mitchell 20+ Points -520 IND@CLE 5:00 PM\n✅ Davion Mitchell 10+ Points -460 ATL@MIA 5:30 PM\n✅ Leon Draisaitl 2+ Shots on Goal -870 BUF@EDM 6:00 PM",
      "book": "FanDuel",
      "odds": "-103",
      "implied": "50.7%",
      "est": "",
-     "result": "",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": "",
+     "Profit (u)": 2.43,
      "title": "Day 2 LADDER 4-leg parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Tyrese Maxey 4+ Assists -460 MEM@PHI 5:00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Donovan Mitchell 20+ Points -520 IND@CLE 5:00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Davion Mitchell 10+ Points -460 ATL@MIA 5:30 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Leon Draisaitl 2+ Shots on Goal -870 BUF@EDM 6:00 PM"
       }
      ]
@@ -162,10 +162,10 @@
      "legs": []
     }
    ],
-   "day": "0-2 (1 pending)",
-   "tony_played": "0-2",
-   "net": "-2.00u (1 pending)",
-   "running": "+59.00u",
+   "day": "1-2",
+   "tony_played": "1-2",
+   "net": "+0.43u",
+   "running": "+61.43u",
    "date": "2026-12-01"
   },
   {
@@ -17099,13 +17099,13 @@
    "rows": [
     [
      "All picks",
-     "0-2",
+     "1-2",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "0-2"
+     "1-2"
     ],
     [
      "Favorites",
@@ -17119,18 +17119,18 @@
     ],
     [
      "Tony played",
-     "0-2",
+     "1-2",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "0-2"
+     "1-2"
     ]
    ],
    "units": {
-    "net": "-2.00u",
-    "pending": "1 pending"
+    "net": "+0.43u",
+    "pending": ""
    }
   },
   {
@@ -17232,15 +17232,15 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 718,
- "version": "ffbf9be58e",
+ "version": "83ed38c4f7",
  "archive_sports": {},
  "live_ticket_count": 718,
  "totals": {
   "grand": [
-   59.0,
-   275,
+   61.43,
+   276,
    369,
-   70,
+   69,
    718
   ],
   "m2026-10": [
@@ -17258,15 +17258,15 @@
    307
   ],
   "m2026-12": [
-   -2.0,
-   0,
-   2,
+   0.43,
    1,
+   2,
+   0,
    3
   ],
   "sLadder": [
-   12.61,
-   20,
+   15.04,
+   21,
    15,
    0,
    37
@@ -17335,10 +17335,10 @@
    2
   ],
   "y2026": [
-   59.0,
-   275,
+   61.43,
+   276,
    369,
-   70,
+   69,
    718
   ]
  },
@@ -17365,9 +17365,9 @@
      "Soccer": -2.0,
      "NCAAF": 0,
      "MLB": 0,
-     "Multi": 0
+     "Multi": 2.43
     },
-    "total": -2.0
+    "total": 0.43
    },
    {
     "period": "November 2026",
@@ -17407,9 +17407,9 @@
      "Soccer": 26.39,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 48.67
+     "Multi": 51.1
     },
-    "total": 59.0
+    "total": 61.43
    }
   ]
  }
