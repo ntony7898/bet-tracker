@@ -14,12 +14,12 @@
  "records": [
   [
    "All picks",
-   "277-373-1",
+   "278-373-1",
    "45-73",
    "47-58",
    "11-10",
    "11-17",
-   "68-94-1",
+   "69-94-1",
    "95-121"
   ],
   [
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "120-207-1",
+   "121-207-1",
    "18-49",
    "13-23",
    "0-0",
    "8-13",
-   "14-38-1",
+   "15-38-1",
    "67-84"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-2.41u",
-   "settled": 8,
-   "pending": 1
+   "net": "-0.91u",
+   "settled": 9,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+58.59u",
-   "settled": 240,
-   "pending": 9
+   "net": "+60.09u",
+   "settled": 241,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+58.59u",
-   "settled": 240,
-   "pending": 9
+   "net": "+60.09u",
+   "settled": 241,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 02   |   Day: 1-4 (1 pending)   |   Tony played: 1-4   |   Net -2.84u (1 pending)   |   Running +58.59u",
+   "banner": "Wednesday, Dec 02   |   Day: 2-4   |   Tony played: 2-4   |   Net -1.34u   |   Running +60.09u",
    "label": "Wednesday, Dec 02",
    "tickets": [
     {
@@ -246,41 +246,41 @@
      "date": "2026-12-02",
      "sport": "NBA",
      "game": "SAC @ PHX 7:00 PM / MIN @ LAC 8:30 PM AZ",
-     "pick": "Late Builder 4-leg parlay (above the 2u per-bet max, Tony in Sal chat 6.54 PM AZ said '2.5 units' after Sal's 6.47 PM 1u recommendation for the late builder, +157 computed from 6.07 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Acuff and Sabonis same game, Garland and Lopez same game):\n⏳ Darius Acuff Jr. 2+ Made Threes -500 SAC @ PHX 7.00 PM\n⏳ Domantas Sabonis 10+ Rebounds -290 SAC @ PHX 7.00 PM\n⏳ Darius Garland 2+ Made Threes -340 MIN @ LAC 8.30 PM\n⏳ Brook Lopez 1+ Made Threes -430 MIN @ LAC 8.30 PM",
+     "pick": "Late Builder 4-leg parlay (above the 2u per-bet max, Tony in Sal chat 6.54 PM AZ said '2.5 units' after Sal's 6.47 PM 1u recommendation for the late builder, +157 computed from 6.07 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Acuff and Sabonis same game, Garland and Lopez same game, settled by early cash-out at +1.5u, reported in Sophie chat 7.33 AM AZ Dec 3):\n- Darius Acuff Jr. 2+ Made Threes -500 SAC @ PHX 7.00 PM\n- Domantas Sabonis 10+ Rebounds -290 SAC @ PHX 7.00 PM\n- Darius Garland 2+ Made Threes -340 MIN @ LAC 8.30 PM\n- Brook Lopez 1+ Made Threes -430 MIN @ LAC 8.30 PM",
      "book": "FanDuel",
      "odds": "+157",
      "implied": "38.9%",
      "est": "",
-     "result": "",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": "",
+     "Profit (u)": 1.5,
      "title": "Late Builder 4-leg parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Darius Acuff Jr. 2+ Made Threes -500 SAC @ PHX 7.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Domantas Sabonis 10+ Rebounds -290 SAC @ PHX 7.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Darius Garland 2+ Made Threes -340 MIN @ LAC 8.30 PM"
       },
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Brook Lopez 1+ Made Threes -430 MIN @ LAC 8.30 PM"
       }
      ]
     }
    ],
-   "day": "1-4 (1 pending)",
-   "tony_played": "1-4",
-   "net": "-2.84u (1 pending)",
-   "running": "+58.59u",
+   "day": "2-4",
+   "tony_played": "2-4",
+   "net": "-1.34u",
+   "running": "+60.09u",
    "date": "2026-12-02"
   },
   {
@@ -17306,12 +17306,12 @@
    "rows": [
     [
      "All picks",
-     "2-6",
+     "3-6",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "1-1",
+     "2-1",
      "1-5"
     ],
     [
@@ -17326,18 +17326,18 @@
     ],
     [
      "Tony played",
-     "2-6",
+     "3-6",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "1-1",
+     "2-1",
      "1-5"
     ]
    ],
    "units": {
-    "net": "-2.41u",
-    "pending": "1 pending"
+    "net": "-0.91u",
+    "pending": ""
    }
   },
   {
@@ -17439,15 +17439,15 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 724,
- "version": "c42dce9330",
+ "version": "98af279a8f",
  "archive_sports": {},
  "live_ticket_count": 724,
  "totals": {
   "grand": [
-   58.59,
-   277,
+   60.09,
+   278,
    373,
-   70,
+   69,
    724
   ],
   "m2026-10": [
@@ -17465,10 +17465,10 @@
    307
   ],
   "m2026-12": [
-   -2.41,
-   2,
+   -0.91,
+   3,
    6,
-   1,
+   0,
    9
   ],
   "sLadder": [
@@ -17493,8 +17493,8 @@
    9
   ],
   "sNBA": [
-   -7.97,
-   68,
+   -6.47,
+   69,
    93,
    0,
    187
@@ -17542,14 +17542,14 @@
    2
   ],
   "y2026": [
-   58.59,
-   277,
+   60.09,
+   278,
    373,
-   70,
+   69,
    724
   ]
  },
- "prune_cutoff": "2026-10-02",
+ "prune_cutoff": "2026-10-03",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -17567,14 +17567,14 @@
     "units": {
      "NFL": 0,
      "NHL": 0,
-     "NBA": 0.66,
+     "NBA": 2.16,
      "WNBA": 0,
      "Soccer": -5.5,
      "NCAAF": 0,
      "MLB": 0,
      "Multi": 2.43
     },
-    "total": -2.41
+    "total": -0.91
    },
    {
     "period": "November 2026",
@@ -17609,14 +17609,14 @@
     "units": {
      "NFL": 0.45,
      "NHL": -5.43,
-     "NBA": -7.97,
+     "NBA": -6.47,
      "WNBA": -1.0,
      "Soccer": 22.89,
      "NCAAF": -1.45,
      "MLB": 0,
      "Multi": 51.1
     },
-    "total": 58.59
+    "total": 60.09
    }
   ]
  }
