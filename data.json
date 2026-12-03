@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-0.91u",
    "settled": 9,
-   "pending": 0
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,16 +66,82 @@
    "period": "Year 2026",
    "net": "+60.09u",
    "settled": 241,
-   "pending": 8
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+60.09u",
    "settled": 241,
-   "pending": 8
+   "pending": 10
   }
  ],
  "days": [
+  {
+   "banner": "Thursday, Dec 03   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +60.09u",
+   "label": "Thursday, Dec 03",
+   "tickets": [
+    {
+     "date": "2026-12-03",
+     "sport": "Ladder",
+     "game": "NJ @ OTT 5:00 PM / SJ @ NYR 5:00 PM / WSH @ MIA 5:30 PM / WSH @ EDM 6:00 PM / KC @ LAR 6:15 PM AZ",
+     "pick": "Day 1 LADDER 5-leg parlay (double the flat 2.5u ladder rule, Tony's call, about -100 computed from Sam's 8.22 AM AZ FanDuel single prices (Draisaitl -900, Celebrini -700), reference only, slip price unconfirmed; Walker leg depends on 4.45 PM inactives):\n⏳ Leon Draisaitl 2+ Shots on Goal -900 WSH @ EDM 6.00 PM\n⏳ Jack Hughes 2+ Shots on Goal -590 NJ @ OTT 5.00 PM\n⏳ Macklin Celebrini 2+ Shots on Goal -700 SJ @ NYR 5.00 PM\n⏳ Davion Mitchell 10+ Points -430 WSH @ MIA 5.30 PM\n⏳ Kenneth Walker III Alt Rushing Yds 30+ Yards -1100 KC @ LAR 6.15 PM",
+     "book": "FanDuel",
+     "odds": "-100",
+     "implied": "50.1%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": "",
+     "title": "Day 1 LADDER 5-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Leon Draisaitl 2+ Shots on Goal -900 WSH @ EDM 6.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Jack Hughes 2+ Shots on Goal -590 NJ @ OTT 5.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Macklin Celebrini 2+ Shots on Goal -700 SJ @ NYR 5.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Davion Mitchell 10+ Points -430 WSH @ MIA 5.30 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Kenneth Walker III Alt Rushing Yds 30+ Yards -1100 KC @ LAR 6.15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NBA",
+     "game": "UTA @ POR 8:00 PM AZ",
+     "pick": "Sleeper: Jrue Holiday Over 4.5 Assists (Tony in Sal chat 11.46 AM AZ said 'I took the sleeper holiday assist for 1unit', +104 card price from 8.10 AM AZ pull, slip price unconfirmed) UTA @ POR 8.00 PM",
+     "book": "FanDuel",
+     "odds": "+104",
+     "implied": "49.0%",
+     "est": "60%",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": "",
+     "title": "Sleeper: Jrue Holiday Over 4.5 Assists (Tony in Sal chat 11.46 AM AZ said 'I took the sleeper holiday assist for 1unit', +104 card price from 8.10 AM AZ pull, slip price unconfirmed) UTA @ POR 8.00 PM",
+     "legs": []
+    }
+   ],
+   "day": "0-0 (2 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (2 pending)",
+   "running": "+60.09u",
+   "date": "2026-12-03"
+  },
   {
    "banner": "Wednesday, Dec 02   |   Day: 2-4   |   Tony played: 2-4   |   Net -1.34u   |   Running +60.09u",
    "label": "Wednesday, Dec 02",
@@ -17337,7 +17403,7 @@
    ],
    "units": {
     "net": "-0.91u",
-    "pending": ""
+    "pending": "2 pending"
    }
   },
   {
@@ -17438,17 +17504,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 724,
- "version": "98af279a8f",
+ "ticket_count": 726,
+ "version": "bb4e5a23c8",
  "archive_sports": {},
- "live_ticket_count": 724,
+ "live_ticket_count": 726,
  "totals": {
   "grand": [
    60.09,
    278,
    373,
-   69,
-   724
+   71,
+   726
   ],
   "m2026-10": [
    14.32,
@@ -17468,15 +17534,15 @@
    -0.91,
    3,
    6,
-   0,
-   9
+   2,
+   11
   ],
   "sLadder": [
    15.04,
    21,
    15,
    0,
-   37
+   38
   ],
   "sMLB": [
    0.0,
@@ -17497,7 +17563,7 @@
    69,
    93,
    0,
-   187
+   188
   ],
   "sNCAAF": [
    -1.45,
@@ -17545,8 +17611,8 @@
    60.09,
    278,
    373,
-   69,
-   724
+   71,
+   726
   ]
  },
  "prune_cutoff": "2026-10-03",
