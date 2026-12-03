@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "276-369-1",
+   "277-373-1",
    "45-73",
    "47-58",
    "11-10",
    "11-17",
-   "67-93-1",
-   "95-118"
+   "68-94-1",
+   "95-121"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "119-203-1",
+   "120-207-1",
    "18-49",
    "13-23",
    "0-0",
    "8-13",
-   "13-37-1",
-   "67-81"
+   "14-38-1",
+   "67-84"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+0.43u",
-   "settled": 3,
-   "pending": 0
+   "net": "-2.41u",
+   "settled": 8,
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -64,18 +64,225 @@
   },
   {
    "period": "Year 2026",
-   "net": "+61.43u",
-   "settled": 235,
-   "pending": 8
+   "net": "+58.59u",
+   "settled": 240,
+   "pending": 9
   },
   {
    "period": "Grand total",
-   "net": "+61.43u",
-   "settled": 235,
-   "pending": 8
+   "net": "+58.59u",
+   "settled": 240,
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Wednesday, Dec 02   |   Day: 1-4 (1 pending)   |   Tony played: 1-4   |   Net -2.84u (1 pending)   |   Running +58.59u",
+   "label": "Wednesday, Dec 02",
+   "tickets": [
+    {
+     "date": "2026-12-02",
+     "sport": "Soccer",
+     "game": "City v Leeds 12:30 PM / Liverpool v Sunderland 12:30 PM / Newcastle v Man Utd 1:15 PM / Villa v Everton 1:15 PM AZ",
+     "pick": "SOT 4-leg parlay (+159 computed from 10.22 AM AZ FanDuel single prices, reference only, slip price unconfirmed):\n✅ Erling Haaland 1+ Shots On Target -700 City v Leeds 12.30 PM\n❌ Alexander Isak 1+ Shots On Target -500 Liverpool v Sunderland 12.30 PM\n✅ Bryan Mbeumo 1+ Shots On Target -300 Newcastle v Man Utd 1.15 PM\n❌ Thierno Barry 1+ Shots On Target -240 Villa v Everton 1.15 PM",
+     "book": "FanDuel",
+     "odds": "+159",
+     "implied": "38.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "SOT 4-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Erling Haaland 1+ Shots On Target -700 City v Leeds 12.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Alexander Isak 1+ Shots On Target -500 Liverpool v Sunderland 12.30 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Bryan Mbeumo 1+ Shots On Target -300 Newcastle v Man Utd 1.15 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Thierno Barry 1+ Shots On Target -240 Villa v Everton 1.15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sport": "Soccer",
+     "game": "Bournemouth v Brighton 1:15 PM / Man City v Leeds 12:30 PM / Liverpool v Sunderland 12:30 PM / Villa v Everton 1:15 PM AZ",
+     "pick": "SOA 4-leg parlay (Tony in Sal chat 10.41 AM AZ said '1unit' replying to Sal's 10.33 AM SOA parlay, +542 computed from FanDuel single prices, reference only, slip price unconfirmed, correlated with the 1.5u SOT parlay via Haaland and Isak):\n❌ Evanilson To Score Or Assist -130 Bournemouth v Brighton 1.15 PM\n✅ Erling Haaland To Score Or Assist -210 Man City v Leeds 12.30 PM\n❌ Alexander Isak To Score Or Assist -230 Liverpool v Sunderland 12.30 PM\n❌ Nicolas Jackson To Score Or Assist -140 Villa v Everton 1.15 PM",
+     "book": "FanDuel",
+     "odds": "+542",
+     "implied": "15.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "SOA 4-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Evanilson To Score Or Assist -130 Bournemouth v Brighton 1.15 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Erling Haaland To Score Or Assist -210 Man City v Leeds 12.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Alexander Isak To Score Or Assist -230 Liverpool v Sunderland 12.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Nicolas Jackson To Score Or Assist -140 Villa v Everton 1.15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sport": "Soccer",
+     "game": "Man City v Leeds / Chelsea v Palace / Hull v Forest / Liverpool v Sunderland 12:30 PM AZ",
+     "pick": "12.30 SOA 4-leg parlay (Tony in Sal chat 12.08 PM AZ said 'I added writz all four 1 unit' replying to Sal's 12.02 PM 3-leg slip plus Wirtz, +906 computed from FanDuel single prices, reference only, slip price unconfirmed, Haaland also on the SOT and first SOA parlays):\n✅ Erling Haaland To Score Or Assist -210 Man City v Leeds 12.30 PM\n❌ Morgan Rogers To Score Or Assist -150 Chelsea v Palace 12.30 PM\n❌ Mohamed Belloumi To Score Or Assist +135 Hull v Forest 12.30 PM\n✅ Florian Wirtz To Score Or Assist -135 Liverpool v Sunderland 12.30 PM",
+     "book": "FanDuel",
+     "odds": "+906",
+     "implied": "9.9%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "12.30 SOA 4-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Erling Haaland To Score Or Assist -210 Man City v Leeds 12.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Morgan Rogers To Score Or Assist -150 Chelsea v Palace 12.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Mohamed Belloumi To Score Or Assist +135 Hull v Forest 12.30 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Florian Wirtz To Score Or Assist -135 Liverpool v Sunderland 12.30 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sport": "NBA",
+     "game": "MEM @ DET 5:10 PM / DEN @ PHI 5:10 PM AZ",
+     "pick": "Builder 3-leg parlay (Tony in Sal chat 5.02 PM AZ said '2ubits' replying to Sal's 4.48 PM builder slip, +159 computed from 4.42 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Robinson and Coward same game):\n❌ Duncan Robinson 2+ Threes -350 MEM @ DET 5.10 PM\n❌ Cedric Coward 15+ Points -158 MEM @ DET 5.10 PM\n✅ VJ Edgecombe 4+ Assists -430 DEN @ PHI 5.10 PM",
+     "book": "FanDuel",
+     "odds": "+159",
+     "implied": "38.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": -2,
+     "title": "Builder 3-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Duncan Robinson 2+ Threes -350 MEM @ DET 5.10 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Cedric Coward 15+ Points -158 MEM @ DET 5.10 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "VJ Edgecombe 4+ Assists -430 DEN @ PHI 5.10 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sport": "NBA",
+     "game": "IND @ ATL 6:10 PM / TOR @ SA 6:10 PM AZ",
+     "pick": "6.10 Builder 3-leg parlay (+152 computed from 5.38 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Siakam and Nembhard same game):\n- Pascal Siakam 20+ Points -200 IND @ ATL 6.10 PM\n- Andrew Nembhard 6+ Assists -370 IND @ ATL 6.10 PM\n- Victor Wembanyama 25+ Points -310 TOR @ SA 6.10 PM",
+     "book": "FanDuel",
+     "odds": "+152",
+     "implied": "39.7%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.75,
+     "Profit (u)": 2.66,
+     "title": "6.10 Builder 3-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Pascal Siakam 20+ Points -200 IND @ ATL 6.10 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Andrew Nembhard 6+ Assists -370 IND @ ATL 6.10 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Victor Wembanyama 25+ Points -310 TOR @ SA 6.10 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sport": "NBA",
+     "game": "SAC @ PHX 7:00 PM / MIN @ LAC 8:30 PM AZ",
+     "pick": "Late Builder 4-leg parlay (above the 2u per-bet max, Tony in Sal chat 6.54 PM AZ said '2.5 units' after Sal's 6.47 PM 1u recommendation for the late builder, +157 computed from 6.07 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Acuff and Sabonis same game, Garland and Lopez same game):\n⏳ Darius Acuff Jr. 2+ Made Threes -500 SAC @ PHX 7.00 PM\n⏳ Domantas Sabonis 10+ Rebounds -290 SAC @ PHX 7.00 PM\n⏳ Darius Garland 2+ Made Threes -340 MIN @ LAC 8.30 PM\n⏳ Brook Lopez 1+ Made Threes -430 MIN @ LAC 8.30 PM",
+     "book": "FanDuel",
+     "odds": "+157",
+     "implied": "38.9%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Late Builder 4-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Darius Acuff Jr. 2+ Made Threes -500 SAC @ PHX 7.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Domantas Sabonis 10+ Rebounds -290 SAC @ PHX 7.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Darius Garland 2+ Made Threes -340 MIN @ LAC 8.30 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Brook Lopez 1+ Made Threes -430 MIN @ LAC 8.30 PM"
+      }
+     ]
+    }
+   ],
+   "day": "1-4 (1 pending)",
+   "tony_played": "1-4",
+   "net": "-2.84u (1 pending)",
+   "running": "+58.59u",
+   "date": "2026-12-02"
+  },
   {
    "banner": "Tuesday, Dec 01   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.43u   |   Running +61.43u",
    "label": "Tuesday, Dec 01",
@@ -17099,13 +17306,13 @@
    "rows": [
     [
      "All picks",
-     "1-2",
+     "2-6",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "0-0",
-     "1-2"
+     "1-1",
+     "1-5"
     ],
     [
      "Favorites",
@@ -17119,18 +17326,18 @@
     ],
     [
      "Tony played",
-     "1-2",
+     "2-6",
      "0-0",
      "0-0",
      "0-0",
      "0-0",
-     "0-0",
-     "1-2"
+     "1-1",
+     "1-5"
     ]
    ],
    "units": {
-    "net": "+0.43u",
-    "pending": ""
+    "net": "-2.41u",
+    "pending": "1 pending"
    }
   },
   {
@@ -17231,17 +17438,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 718,
- "version": "83ed38c4f7",
+ "ticket_count": 724,
+ "version": "c42dce9330",
  "archive_sports": {},
- "live_ticket_count": 718,
+ "live_ticket_count": 724,
  "totals": {
   "grand": [
-   61.43,
-   276,
-   369,
-   69,
-   718
+   58.59,
+   277,
+   373,
+   70,
+   724
   ],
   "m2026-10": [
    14.32,
@@ -17258,11 +17465,11 @@
    307
   ],
   "m2026-12": [
-   0.43,
-   1,
+   -2.41,
    2,
-   0,
-   3
+   6,
+   1,
+   9
   ],
   "sLadder": [
    15.04,
@@ -17286,11 +17493,11 @@
    9
   ],
   "sNBA": [
-   -8.63,
-   67,
-   92,
+   -7.97,
+   68,
+   93,
    0,
-   184
+   187
   ],
   "sNCAAF": [
    -1.45,
@@ -17321,11 +17528,11 @@
    127
   ],
   "sSoccer": [
-   26.39,
+   22.89,
    69,
-   88,
+   91,
    0,
-   166
+   169
   ],
   "sWNBA": [
    -1.0,
@@ -17335,11 +17542,11 @@
    2
   ],
   "y2026": [
-   61.43,
-   276,
-   369,
-   69,
-   718
+   58.59,
+   277,
+   373,
+   70,
+   724
   ]
  },
  "prune_cutoff": "2026-10-02",
@@ -17360,14 +17567,14 @@
     "units": {
      "NFL": 0,
      "NHL": 0,
-     "NBA": 0,
+     "NBA": 0.66,
      "WNBA": 0,
-     "Soccer": -2.0,
+     "Soccer": -5.5,
      "NCAAF": 0,
      "MLB": 0,
      "Multi": 2.43
     },
-    "total": 0.43
+    "total": -2.41
    },
    {
     "period": "November 2026",
@@ -17402,14 +17609,14 @@
     "units": {
      "NFL": 0.45,
      "NHL": -5.43,
-     "NBA": -8.63,
+     "NBA": -7.97,
      "WNBA": -1.0,
-     "Soccer": 26.39,
+     "Soccer": 22.89,
      "NCAAF": -1.45,
      "MLB": 0,
      "Multi": 51.1
     },
-    "total": 61.43
+    "total": 58.59
    }
   ]
  }
