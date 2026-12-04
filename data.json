@@ -14,41 +14,41 @@
  "records": [
   [
    "All picks",
-   "278-373-1",
-   "45-73",
-   "47-58",
+   "282-382-1",
+   "46-74",
+   "48-61",
    "11-10",
    "11-17",
-   "69-94-1",
-   "95-121"
+   "69-96-1",
+   "97-124"
   ],
   [
    "Favorites",
-   "44-26",
-   "4-5",
-   "7-5",
+   "45-30",
+   "5-5",
+   "7-6",
    "0-0",
    "3-3",
-   "15-4",
-   "15-9"
+   "15-5",
+   "15-11"
   ],
   [
    "Tony played",
-   "121-207-1",
-   "18-49",
-   "13-23",
+   "125-216-1",
+   "19-50",
+   "14-26",
    "0-0",
    "8-13",
-   "15-38-1",
-   "67-84"
+   "15-40-1",
+   "69-87"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-0.91u",
-   "settled": 9,
-   "pending": 2
+   "net": "-2.55u",
+   "settled": 22,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,56 +64,56 @@
   },
   {
    "period": "Year 2026",
-   "net": "+60.09u",
-   "settled": 241,
-   "pending": 10
+   "net": "+58.45u",
+   "settled": 254,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+60.09u",
-   "settled": 241,
-   "pending": 10
+   "net": "+58.45u",
+   "settled": 254,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Thursday, Dec 03   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +60.09u",
+   "banner": "Thursday, Dec 03   |   Day: 4-9   |   Tony played: 4-9   |   Net -1.64u   |   Running +58.45u",
    "label": "Thursday, Dec 03",
    "tickets": [
     {
      "date": "2026-12-03",
      "sport": "Ladder",
      "game": "NJ @ OTT 5:00 PM / SJ @ NYR 5:00 PM / WSH @ MIA 5:30 PM / WSH @ EDM 6:00 PM / KC @ LAR 6:15 PM AZ",
-     "pick": "Day 1 LADDER 5-leg parlay (double the flat 2.5u ladder rule, Tony's call, about -100 computed from Sam's 8.22 AM AZ FanDuel single prices (Draisaitl -900, Celebrini -700), reference only, slip price unconfirmed; Walker leg depends on 4.45 PM inactives):\n⏳ Leon Draisaitl 2+ Shots on Goal -900 WSH @ EDM 6.00 PM\n⏳ Jack Hughes 2+ Shots on Goal -590 NJ @ OTT 5.00 PM\n⏳ Macklin Celebrini 2+ Shots on Goal -700 SJ @ NYR 5.00 PM\n⏳ Davion Mitchell 10+ Points -430 WSH @ MIA 5.30 PM\n⏳ Kenneth Walker III Alt Rushing Yds 30+ Yards -1100 KC @ LAR 6.15 PM",
+     "pick": "Day 1 LADDER 5-leg parlay (double the flat 2.5u ladder rule, Tony's call, about -100 computed from Sam's 8.22 AM AZ FanDuel single prices (Draisaitl -900, Celebrini -700), reference only, slip price unconfirmed; Walker leg depends on 4.45 PM inactives):\n✅ Leon Draisaitl 2+ Shots on Goal -900 WSH @ EDM 6.00 PM\n✅ Jack Hughes 2+ Shots on Goal -590 NJ @ OTT 5.00 PM\n✅ Macklin Celebrini 2+ Shots on Goal -700 SJ @ NYR 5.00 PM\n✅ Davion Mitchell 10+ Points -430 WSH @ MIA 5.30 PM\n✅ Kenneth Walker III Alt Rushing Yds 30+ Yards -1100 KC @ LAR 6.15 PM",
      "book": "FanDuel",
      "odds": "-100",
      "implied": "50.1%",
      "est": "",
-     "result": "",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 5,
-     "Profit (u)": "",
+     "Profit (u)": 5,
      "title": "Day 1 LADDER 5-leg parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Leon Draisaitl 2+ Shots on Goal -900 WSH @ EDM 6.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Jack Hughes 2+ Shots on Goal -590 NJ @ OTT 5.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Macklin Celebrini 2+ Shots on Goal -700 SJ @ NYR 5.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Davion Mitchell 10+ Points -430 WSH @ MIA 5.30 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Kenneth Walker III Alt Rushing Yds 30+ Yards -1100 KC @ LAR 6.15 PM"
       }
      ]
@@ -127,19 +127,308 @@
      "odds": "+104",
      "implied": "49.0%",
      "est": "60%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Sleeper: Jrue Holiday Over 4.5 Assists (Tony in Sal chat 11.46 AM AZ said 'I took the sleeper holiday assist for 1unit', +104 card price from 8.10 AM AZ pull, slip price unconfirmed) UTA @ POR 8.00 PM",
      "legs": []
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NFL",
+     "game": "KC @ LAR 6:15 PM AZ",
+     "pick": "Favorite straight (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, straight price assumed to match slip leg):\n- Under 43.5 Total Points -115 KC @ LAR 6.15 PM",
+     "book": "FanDuel",
+     "odds": "-115",
+     "implied": "53.5%",
+     "est": "",
+     "result": "W",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.87,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Under 43.5 Total Points -115 KC @ LAR 6.15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NHL",
+     "game": "CBJ @ CAR 5:00 PM AZ",
+     "pick": "Favorite straight (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, straight price assumed to match slip leg):\n- Carolina Hurricanes -1.5 Puck Line -114 CBJ @ CAR 5.00 PM",
+     "book": "FanDuel",
+     "odds": "-114",
+     "implied": "53.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Carolina Hurricanes -1.5 Puck Line -114 CBJ @ CAR 5.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NCAAM",
+     "game": "IDST @ SUU 6:30 PM AZ",
+     "pick": "Favorite straight (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, straight price assumed to match slip leg):\n- Southern Utah Moneyline -142 IDST @ SUU 6.30 PM",
+     "book": "FanDuel",
+     "odds": "-142",
+     "implied": "58.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Southern Utah Moneyline -142 IDST @ SUU 6.30 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NBA",
+     "game": "CLE @ CHI 6:00 PM AZ",
+     "pick": "Favorite straight (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, straight price assumed to match slip leg):\n- Chicago Bulls +4.5 Spread -110 CLE @ CHI 6.00 PM",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Chicago Bulls +4.5 Spread -110 CLE @ CHI 6.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "Soccer",
+     "game": "FUL @ TOT 1:00 PM AZ",
+     "pick": "Favorite straight (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, straight price assumed to match slip leg):\n- Tottenham Moneyline (3-Way) -110 FUL @ TOT 1.00 PM",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Tottenham Moneyline (3-Way) -110 FUL @ TOT 1.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "Multi",
+     "game": "KC @ LAR 6:15 PM / CBJ @ CAR 5:00 PM / IDST @ SUU 6:30 PM / CLE @ CHI 6:00 PM / FUL @ TOT 1:00 PM AZ",
+     "pick": "Favorites 5-leg parlay (Tony in Sal chat 12.08 PM AZ said 'Took all favorite straight for 1 unit and also a parlay of all 5 for half a unit', price from his FanDuel slip screenshot per Sal, same legs as the five 1u straights, Under 43.5 is the same game as the ladder's Walker leg):\n✅ Under 43.5 Total Points -115 KC @ LAR 6.15 PM\n❌ Carolina Hurricanes -1.5 Puck Line -114 CBJ @ CAR 5.00 PM\n❌ Southern Utah Moneyline -142 IDST @ SUU 6.30 PM\n❌ Chicago Bulls +4.5 Spread -110 CLE @ CHI 6.00 PM\n❌ Tottenham Moneyline (3-Way) -110 FUL @ TOT 1.00 PM",
+     "book": "FanDuel",
+     "odds": "+2079",
+     "implied": "4.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": -0.5,
+     "title": "Favorites 5-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Under 43.5 Total Points -115 KC @ LAR 6.15 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Carolina Hurricanes -1.5 Puck Line -114 CBJ @ CAR 5.00 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Southern Utah Moneyline -142 IDST @ SUU 6.30 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Chicago Bulls +4.5 Spread -110 CLE @ CHI 6.00 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Tottenham Moneyline (3-Way) -110 FUL @ TOT 1.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "Soccer",
+     "game": "FUL @ TOT 1:00 PM AZ",
+     "pick": "Under 2.5 Goals (-110 is an estimate from UK books at about 10/11, reference only, slip price unconfirmed, partly hedges the Tottenham ML straight and parlay leg) FUL @ TOT 1.00 PM",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": 0.45,
+     "title": "Under 2.5 Goals (-110 is an estimate from UK books at about 10/11, reference only, slip price unconfirmed, partly hedges the Tottenham ML straight and parlay leg) FUL @ TOT 1.00 PM",
+     "legs": []
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NHL",
+     "game": "FLA @ TOR 5:00 PM / CBJ @ CAR 5:00 PM / COL @ DET 5:00 PM AZ",
+     "pick": "5.00 NHL Builder 3-leg parlay (at the 2u builder cap, Tony in Sal chat 5.06 PM AZ said '2 units' replying to Sal's 1u builder slip, +152 computed from 4.48 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Blake same game as the CAR -1.5 straight):\n✅ Matthew Tkachuk 1+ Points -225 FLA @ TOR 5.00 PM\n✅ Jackson Blake 1+ Points -186 CBJ @ CAR 5.00 PM\n✅ Alex DeBrincat 2+ Shots on Goal -750 COL @ DET 5.00 PM",
+     "book": "FanDuel",
+     "odds": "+152",
+     "implied": "39.7%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": 3.04,
+     "title": "5.00 NHL Builder 3-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Matthew Tkachuk 1+ Points -225 FLA @ TOR 5.00 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Jackson Blake 1+ Points -186 CBJ @ CAR 5.00 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Alex DeBrincat 2+ Shots on Goal -750 COL @ DET 5.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NFL",
+     "game": "KC @ LAR 6:15 PM AZ",
+     "pick": "TNF 3-leg same-game parlay (above the 2u per-bet max, +111 computed from 5.05 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Walker 30+ also a ladder leg, 4th bet on this game):\n❌ Los Angeles Rams (+3.5) Alternate Spread -215 KC @ LAR 6.15 PM\n✅ Blake Corum 50+ Alt Rushing Yds -340 KC @ LAR 6.15 PM\n✅ Kenneth Walker III 30+ Alt Rushing Yds -900 KC @ LAR 6.15 PM",
+     "book": "FanDuel",
+     "odds": "+111",
+     "implied": "47.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "TNF 3-leg same-game parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Los Angeles Rams (+3.5) Alternate Spread -215 KC @ LAR 6.15 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Blake Corum 50+ Alt Rushing Yds -340 KC @ LAR 6.15 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Kenneth Walker III 30+ Alt Rushing Yds -900 KC @ LAR 6.15 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NHL",
+     "game": "CHI @ NSH 6:00 PM / BUF @ CGY 6:00 PM / WSH @ EDM 6:00 PM AZ",
+     "pick": "6.00 NHL Builder 3-leg parlay (+186 computed from 5.29 PM AZ FanDuel single prices, reference only, slip price unconfirmed, Leonard same game as the Draisaitl ladder leg):\n✅ Roman Josi 2+ Shots on Goal -320 CHI @ NSH 6.00 PM\n❌ Jack Quinn 3+ Shots on Goal -148 BUF @ CGY 6.00 PM\n✅ Ryan Leonard 2+ Shots on Goal -335 WSH @ EDM 6.00 PM",
+     "book": "FanDuel",
+     "odds": "+186",
+     "implied": "35.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "6.00 NHL Builder 3-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Roman Josi 2+ Shots on Goal -320 CHI @ NSH 6.00 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Jack Quinn 3+ Shots on Goal -148 BUF @ CGY 6.00 PM"
+      },
+      {
+       "mark": "hit",
+       "text": "Ryan Leonard 2+ Shots on Goal -335 WSH @ EDM 6.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sport": "NHL",
+     "game": "DAL @ SEA 8:10 PM / UTA @ VGK 8:10 PM / MIN @ LA 8:10 PM AZ",
+     "pick": "8.00 NHL Builder 4-leg parlay (Sal recommended 0.5u, +175 computed from FanDuel single prices, reference only, slip price unconfirmed, Ek and Panarin same game):\n✅ Wyatt Johnston 2+ Shots on Goal -335 DAL @ SEA 8.10 PM\n❌ Tomas Hertl 2+ Shots on Goal -240 UTA @ VGK 8.10 PM\n❌ Joel Eriksson Ek 2+ Shots on Goal -500 MIN @ LA 8.10 PM\n- Artemi Panarin 2+ Shots on Goal -405 MIN @ LA 8.10 PM",
+     "book": "FanDuel",
+     "odds": "+175",
+     "implied": "36.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "8.00 NHL Builder 4-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Wyatt Johnston 2+ Shots on Goal -335 DAL @ SEA 8.10 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Tomas Hertl 2+ Shots on Goal -240 UTA @ VGK 8.10 PM"
+      },
+      {
+       "mark": "miss",
+       "text": "Joel Eriksson Ek 2+ Shots on Goal -500 MIN @ LA 8.10 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Artemi Panarin 2+ Shots on Goal -405 MIN @ LA 8.10 PM"
+      }
+     ]
     }
    ],
-   "day": "0-0 (2 pending)",
-   "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
-   "running": "+60.09u",
+   "day": "4-9",
+   "tony_played": "4-9",
+   "net": "-1.64u",
+   "running": "+58.45u",
    "date": "2026-12-03"
   },
   {
@@ -17372,38 +17661,38 @@
    "rows": [
     [
      "All picks",
-     "3-6",
+     "7-15",
+     "1-1",
+     "1-3",
      "0-0",
      "0-0",
-     "0-0",
-     "0-0",
-     "2-1",
-     "1-5"
+     "2-3",
+     "3-8"
     ],
     [
      "Favorites",
+     "1-4",
+     "1-0",
+     "0-1",
      "0-0",
      "0-0",
-     "0-0",
-     "0-0",
-     "0-0",
-     "0-0",
-     "0-0"
+     "0-1",
+     "0-2"
     ],
     [
      "Tony played",
-     "3-6",
+     "7-15",
+     "1-1",
+     "1-3",
      "0-0",
      "0-0",
-     "0-0",
-     "0-0",
-     "2-1",
-     "1-5"
+     "2-3",
+     "3-8"
     ]
    ],
    "units": {
-    "net": "-0.91u",
-    "pending": "2 pending"
+    "net": "-2.55u",
+    "pending": ""
    }
   },
   {
@@ -17504,17 +17793,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 726,
- "version": "bb4e5a23c8",
+ "ticket_count": 737,
+ "version": "46da730465",
  "archive_sports": {},
- "live_ticket_count": 726,
+ "live_ticket_count": 737,
  "totals": {
   "grand": [
-   60.09,
-   278,
-   373,
-   71,
-   726
+   58.45,
+   282,
+   382,
+   69,
+   737
   ],
   "m2026-10": [
    14.32,
@@ -17531,15 +17820,15 @@
    307
   ],
   "m2026-12": [
-   -0.91,
-   3,
-   6,
-   2,
-   11
+   -2.55,
+   7,
+   15,
+   0,
+   22
   ],
   "sLadder": [
-   15.04,
-   21,
+   20.04,
+   22,
    15,
    0,
    38
@@ -17552,18 +17841,18 @@
    22
   ],
   "sMulti": [
-   40.83,
+   40.33,
    3,
-   6,
+   7,
    0,
-   9
+   10
   ],
   "sNBA": [
-   -6.47,
+   -8.47,
    69,
-   93,
+   95,
    0,
-   188
+   189
   ],
   "sNCAAF": [
    -1.45,
@@ -17573,32 +17862,32 @@
    37
   ],
   "sNCAAM": [
-   -4.77,
+   -5.77,
    2,
-   8,
+   9,
    0,
-   10
+   11
   ],
   "sNFL": [
-   0.45,
-   45,
-   73,
+   -1.18,
+   46,
+   74,
    0,
-   124
+   126
   ],
   "sNHL": [
-   -5.43,
-   47,
-   58,
+   -6.39,
+   48,
+   61,
    0,
-   127
+   131
   ],
   "sSoccer": [
-   22.89,
-   69,
-   91,
+   22.34,
+   70,
+   92,
    0,
-   169
+   171
   ],
   "sWNBA": [
    -1.0,
@@ -17608,11 +17897,11 @@
    2
   ],
   "y2026": [
-   60.09,
-   278,
-   373,
-   71,
-   726
+   58.45,
+   282,
+   382,
+   69,
+   737
   ]
  },
  "prune_cutoff": "2026-10-03",
@@ -17631,16 +17920,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": 0,
-     "NHL": 0,
-     "NBA": 2.16,
+     "NFL": -1.63,
+     "NHL": -0.96,
+     "NBA": 0.16,
      "WNBA": 0,
-     "Soccer": -5.5,
+     "Soccer": -6.05,
      "NCAAF": 0,
      "MLB": 0,
-     "Multi": 2.43
+     "Multi": 5.93
     },
-    "total": -0.91
+    "total": -2.55
    },
    {
     "period": "November 2026",
@@ -17673,16 +17962,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": 0.45,
-     "NHL": -5.43,
-     "NBA": -6.47,
+     "NFL": -1.18,
+     "NHL": -6.39,
+     "NBA": -8.47,
      "WNBA": -1.0,
-     "Soccer": 22.89,
+     "Soccer": 22.34,
      "NCAAF": -1.45,
      "MLB": 0,
-     "Multi": 51.1
+     "Multi": 54.6
     },
-    "total": 60.09
+    "total": 58.45
    }
   ]
  }
