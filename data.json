@@ -14,40 +14,40 @@
  "records": [
   [
    "All picks",
-   "282-382-1",
+   "284-387-1",
    "46-74",
-   "48-61",
+   "48-62",
    "11-10",
-   "11-17",
-   "69-96-1",
-   "97-124"
+   "12-17",
+   "69-99-1",
+   "98-125"
   ],
   [
    "Favorites",
-   "45-30",
+   "46-33",
    "5-5",
-   "7-6",
+   "7-7",
    "0-0",
-   "3-3",
-   "15-5",
-   "15-11"
+   "4-3",
+   "15-6",
+   "15-12"
   ],
   [
    "Tony played",
-   "125-216-1",
+   "127-221-1",
    "19-50",
-   "14-26",
+   "14-27",
    "0-0",
-   "8-13",
-   "15-40-1",
-   "69-87"
+   "9-13",
+   "15-43-1",
+   "70-88"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-2.55u",
-   "settled": 22,
+   "net": "-4.48u",
+   "settled": 29,
    "pending": 0
   },
   {
@@ -64,18 +64,212 @@
   },
   {
    "period": "Year 2026",
-   "net": "+58.45u",
-   "settled": 254,
+   "net": "+56.52u",
+   "settled": 261,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+58.45u",
-   "settled": 254,
+   "net": "+56.52u",
+   "settled": 261,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Friday, Dec 04   |   Day: 2-5   |   Tony played: 2-5   |   Net -1.93u   |   Running +56.52u",
+   "label": "Friday, Dec 04",
+   "tickets": [
+    {
+     "date": "2026-12-04",
+     "sport": "Ladder",
+     "game": "PHI @ ATL 5:00 PM / SJ @ NYI 5:00 PM / BUF @ VAN 7:00 PM / SA @ DAL 7:30 PM / SEA @ ANA 8:00 PM AZ",
+     "pick": "Day 2 LADDER 5-leg parlay (double the flat 2.5u ladder rule, Tony's call, about +109 (decimal 2.086) computed from Sam's 8.30 AM AZ FanDuel single prices, reference only, slip price unconfirmed; Gauthier thinnest leg):\n- Tyrese Maxey 4+ Assists -670 PHI @ ATL 5.00 PM\n- Cooper Flagg Alt Points Over 16.5 -750 SA @ DAL 7.30 PM\n- Macklin Celebrini 2+ Shots on Goal -800 SJ @ NYI 5.00 PM\n- Cutter Gauthier 3+ Shots on Goal -360 SEA @ ANA 8.00 PM\n- Brock Boeser 1+ Shots on Goal -870 BUF @ VAN 7.00 PM",
+     "book": "FanDuel",
+     "odds": "+109",
+     "implied": "47.9%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": 5.45,
+     "title": "Day 2 LADDER 5-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Tyrese Maxey 4+ Assists -670 PHI @ ATL 5.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Cooper Flagg Alt Points Over 16.5 -750 SA @ DAL 7.30 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Macklin Celebrini 2+ Shots on Goal -800 SJ @ NYI 5.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Cutter Gauthier 3+ Shots on Goal -360 SEA @ ANA 8.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Brock Boeser 1+ Shots on Goal -870 BUF @ VAN 7.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NHL",
+     "game": "SJ @ NYI 5:00 PM AZ",
+     "pick": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): New York Islanders Moneyline -170 SJ @ NYI 5.00 PM",
+     "book": "FanDuel",
+     "odds": "-170",
+     "implied": "63.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): New York Islanders Moneyline -170 SJ @ NYI 5.00 PM",
+     "legs": []
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NBA",
+     "game": "PHI @ ATL 5:00 PM AZ",
+     "pick": "Favorite straight (above the 2u per-bet max, Tony's call, same game as the Maxey ladder leg, price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed):\n- Philadelphia 76ers Moneyline -118 PHI @ ATL 5.00 PM",
+     "book": "FanDuel",
+     "odds": "-118",
+     "implied": "54.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Favorite straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Philadelphia 76ers Moneyline -118 PHI @ ATL 5.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NCAAF",
+     "game": "LT @ GASO 5:00 PM AZ",
+     "pick": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): Georgia Southern Moneyline -162 LT @ GASO 5.00 PM",
+     "book": "FanDuel",
+     "odds": "-162",
+     "implied": "61.8%",
+     "est": "",
+     "result": "W",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.62,
+     "title": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): Georgia Southern Moneyline -162 LT @ GASO 5.00 PM",
+     "legs": []
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NCAAM",
+     "game": "HAW @ LMU 8:00 PM AZ",
+     "pick": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): Loyola Marymount Moneyline -160 HAW @ LMU 8.00 PM",
+     "book": "FanDuel",
+     "odds": "-160",
+     "implied": "61.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Favorite straight (price from Sal's card and Sam's 8.22 AM AZ FanDuel check, reference only, slip price unconfirmed): Loyola Marymount Moneyline -160 HAW @ LMU 8.00 PM",
+     "legs": []
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NBA",
+     "game": "PHI @ ATL 5:10 PM AZ",
+     "pick": "PHI@ATL SGP 6 legs (+206 per Tony's slip screenshot via Sal, Maxey 4+ Ast overlaps Day 2 ladder leg and same game as 76ers ML):\n- Jalen Johnson 8+ Rebounds\n- Dyson Daniels 4+ Assists\n- LeBron James 30+ Pts+Reb+Ast\n- Tyrese Maxey 4+ Assists\n- Aaron Wiggins 1+ Threes\n- Anfernee Simons 1+ Threes",
+     "book": "FanDuel",
+     "odds": "+206",
+     "implied": "32.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "PHI@ATL SGP 6 legs",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Jalen Johnson 8+ Rebounds"
+      },
+      {
+       "mark": "none",
+       "text": "Dyson Daniels 4+ Assists"
+      },
+      {
+       "mark": "none",
+       "text": "LeBron James 30+ Pts+Reb+Ast"
+      },
+      {
+       "mark": "none",
+       "text": "Tyrese Maxey 4+ Assists"
+      },
+      {
+       "mark": "none",
+       "text": "Aaron Wiggins 1+ Threes"
+      },
+      {
+       "mark": "none",
+       "text": "Anfernee Simons 1+ Threes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "sport": "NBA",
+     "game": "SA @ DAL 7:30 PM AZ",
+     "pick": "SA@DAL builder 3 legs (about +152 from Sam's 6.25 PM AZ FanDuel leg prices, SGP slip price unconfirmed, over 2u builder cap, Tony's call, same game as Flagg ladder leg):\n✅ Kyrie Irving 4+ Assists -310\n❌ Stephon Castle 6+ Assists -220\n✅ Victor Wembanyama 25+ Points -320",
+     "book": "FanDuel",
+     "odds": "+152",
+     "implied": "39.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "SA@DAL builder 3 legs",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Kyrie Irving 4+ Assists -310"
+      },
+      {
+       "mark": "miss",
+       "text": "Stephon Castle 6+ Assists -220"
+      },
+      {
+       "mark": "hit",
+       "text": "Victor Wembanyama 25+ Points -320"
+      }
+     ]
+    }
+   ],
+   "day": "2-5",
+   "tony_played": "2-5",
+   "net": "-1.93u",
+   "running": "+56.52u",
+   "date": "2026-12-04"
+  },
   {
    "banner": "Thursday, Dec 03   |   Day: 4-9   |   Tony played: 4-9   |   Net -1.64u   |   Running +58.45u",
    "label": "Thursday, Dec 03",
@@ -17661,37 +17855,37 @@
    "rows": [
     [
      "All picks",
-     "7-15",
+     "9-20",
      "1-1",
-     "1-3",
+     "1-4",
      "0-0",
-     "0-0",
-     "2-3",
-     "3-8"
+     "1-0",
+     "2-6",
+     "4-9"
     ],
     [
      "Favorites",
-     "1-4",
+     "2-7",
      "1-0",
-     "0-1",
+     "0-2",
      "0-0",
-     "0-0",
-     "0-1",
-     "0-2"
+     "1-0",
+     "0-2",
+     "0-3"
     ],
     [
      "Tony played",
-     "7-15",
+     "9-20",
      "1-1",
-     "1-3",
+     "1-4",
      "0-0",
-     "0-0",
-     "2-3",
-     "3-8"
+     "1-0",
+     "2-6",
+     "4-9"
     ]
    ],
    "units": {
-    "net": "-2.55u",
+    "net": "-4.48u",
     "pending": ""
    }
   },
@@ -17793,17 +17987,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 737,
- "version": "46da730465",
+ "ticket_count": 744,
+ "version": "3708cfa7d9",
  "archive_sports": {},
- "live_ticket_count": 737,
+ "live_ticket_count": 744,
  "totals": {
   "grand": [
-   58.45,
-   282,
-   382,
+   56.52,
+   284,
+   387,
    69,
-   737
+   744
   ],
   "m2026-10": [
    14.32,
@@ -17820,18 +18014,18 @@
    307
   ],
   "m2026-12": [
-   -2.55,
-   7,
-   15,
+   -4.48,
+   9,
+   20,
    0,
-   22
+   29
   ],
   "sLadder": [
-   20.04,
-   22,
+   25.49,
+   23,
    15,
    0,
-   38
+   39
   ],
   "sMLB": [
    0.0,
@@ -17848,25 +18042,25 @@
    10
   ],
   "sNBA": [
-   -8.47,
+   -14.47,
    69,
-   95,
+   98,
    0,
-   189
+   192
   ],
   "sNCAAF": [
-   -1.45,
-   11,
+   -0.83,
+   12,
    17,
    0,
-   37
+   38
   ],
   "sNCAAM": [
-   -5.77,
+   -6.77,
    2,
-   9,
+   10,
    0,
-   11
+   12
   ],
   "sNFL": [
    -1.18,
@@ -17876,11 +18070,11 @@
    126
   ],
   "sNHL": [
-   -6.39,
+   -7.39,
    48,
-   61,
+   62,
    0,
-   131
+   132
   ],
   "sSoccer": [
    22.34,
@@ -17897,11 +18091,11 @@
    2
   ],
   "y2026": [
-   58.45,
-   282,
-   382,
+   56.52,
+   284,
+   387,
    69,
-   737
+   744
   ]
  },
  "prune_cutoff": "2026-10-04",
@@ -17921,15 +18115,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -1.63,
-     "NHL": -0.96,
-     "NBA": 0.16,
+     "NHL": -1.96,
+     "NBA": -5.84,
      "WNBA": 0,
      "Soccer": -6.05,
-     "NCAAF": 0,
+     "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 5.93
+     "Multi": 10.38
     },
-    "total": -2.55
+    "total": -4.48
    },
    {
     "period": "November 2026",
@@ -17963,15 +18157,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -1.18,
-     "NHL": -6.39,
-     "NBA": -8.47,
+     "NHL": -7.39,
+     "NBA": -14.47,
      "WNBA": -1.0,
      "Soccer": 22.34,
-     "NCAAF": -1.45,
+     "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 54.6
+     "Multi": 59.05
     },
-    "total": 58.45
+    "total": 56.52
    }
   ]
  }
