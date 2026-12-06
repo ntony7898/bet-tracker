@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "284-387-1",
+   "286-388-1",
    "46-74",
    "48-62",
    "11-10",
    "12-17",
-   "69-99-1",
-   "98-125"
+   "69-100-1",
+   "100-125"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "127-221-1",
+   "129-222-1",
    "19-50",
    "14-27",
    "0-0",
    "9-13",
-   "15-43-1",
-   "70-88"
+   "15-44-1",
+   "72-88"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-4.48u",
-   "settled": 29,
+   "net": "+6.00u",
+   "settled": 32,
    "pending": 0
   },
   {
@@ -64,18 +64,131 @@
   },
   {
    "period": "Year 2026",
-   "net": "+56.52u",
-   "settled": 261,
+   "net": "+67.00u",
+   "settled": 264,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+56.52u",
-   "settled": 261,
+   "net": "+67.00u",
+   "settled": 264,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Dec 05   |   Day: 2-1   |   Tony played: 2-1   |   Net +10.48u   |   Running +67.00u",
+   "label": "Saturday, Dec 05",
+   "tickets": [
+    {
+     "date": "2026-12-05",
+     "sport": "Ladder",
+     "game": "NJ @ PIT 1:00 PM / WSH @ CGY 1:30 PM / WPG @ VGK 5:00 PM / BOS @ DET 5:30 PM / PHI @ MIN 6:00 PM AZ",
+     "pick": "Day 3 LADDER 5-leg parlay (triple the flat 2.5u ladder rule, Tony's call, about +109 (decimal 2.086) card price, reference only, slip price unconfirmed; Leonard thinnest leg):\n- Jack Hughes 2+ Shots on Goal -750 NJ @ PIT 1.00 PM\n- Ryan Leonard 2+ Shots on Goal -415 WSH @ CGY 1.30 PM\n- Kyle Connor 2+ Shots on Goal -800 WPG @ VGK 5.00 PM\n- Jayson Tatum Alt Points Over 16.5 -1100 BOS @ DET 5.30 PM\n- Joel Eriksson Ek 2+ Shots on Goal -480 PHI @ MIN 6.00 PM",
+     "book": "FanDuel",
+     "odds": "+109",
+     "implied": "47.9%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 7.5,
+     "Profit (u)": 8.18,
+     "title": "Day 3 LADDER 5-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Jack Hughes 2+ Shots on Goal -750 NJ @ PIT 1.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Ryan Leonard 2+ Shots on Goal -415 WSH @ CGY 1.30 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Kyle Connor 2+ Shots on Goal -800 WPG @ VGK 5.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Jayson Tatum Alt Points Over 16.5 -1100 BOS @ DET 5.30 PM"
+      },
+      {
+       "mark": "none",
+       "text": "Joel Eriksson Ek 2+ Shots on Goal -480 PHI @ MIN 6.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "NCAAM",
+     "game": "San Diego @ Wyoming 2:00 PM / Virginia Tech @ West Virginia 2:30 PM / Cal Poly @ UCSB 7:00 PM / UC San Diego @ UC Irvine 8:00 PM AZ",
+     "pick": "CBB builder 4-leg parlay (over 2u builder cap, Tony's call, about +152 (decimal 2.517) from FanDuel NJ board via odds feed, AZ price and slip unconfirmed; West Virginia softest leg):\n- Wyoming ML -385 vs San Diego 2.00 PM\n- West Virginia ML -335 vs Virginia Tech 2.30 PM\n- UC Santa Barbara ML -670 vs Cal Poly 7.00 PM\n- UC Irvine ML -295 vs UC San Diego 8.00 PM",
+     "book": "FanDuel",
+     "odds": "+152",
+     "implied": "39.7%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 3.8,
+     "title": "CBB builder 4-leg parlay",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Wyoming ML -385 vs San Diego 2.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "West Virginia ML -335 vs Virginia Tech 2.30 PM"
+      },
+      {
+       "mark": "none",
+       "text": "UC Santa Barbara ML -670 vs Cal Poly 7.00 PM"
+      },
+      {
+       "mark": "none",
+       "text": "UC Irvine ML -295 vs UC San Diego 8.00 PM"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "NBA",
+     "game": "MEM @ POR 8:00 PM AZ",
+     "pick": "MEM@POR builder 3 legs (about +159 (decimal 2.591) from FanDuel AZ pregame leg prices about 7.59 PM, reference only; likely placed live after tip, slip price unconfirmed):\n- Cedric Coward Alt Pts+Reb+Ast Over 24.5 -230\n- Ty Jerome Alt Reb+Ast Over 6.5 -198\n- Deni Avdija Alt Points Over 19.5 -500",
+     "book": "FanDuel",
+     "odds": "+159",
+     "implied": "38.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "MEM@POR builder 3 legs",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Cedric Coward Alt Pts+Reb+Ast Over 24.5 -230"
+      },
+      {
+       "mark": "none",
+       "text": "Ty Jerome Alt Reb+Ast Over 6.5 -198"
+      },
+      {
+       "mark": "none",
+       "text": "Deni Avdija Alt Points Over 19.5 -500"
+      }
+     ]
+    }
+   ],
+   "day": "2-1",
+   "tony_played": "2-1",
+   "net": "+10.48u",
+   "running": "+67.00u",
+   "date": "2026-12-05"
+  },
   {
    "banner": "Friday, Dec 04   |   Day: 2-5   |   Tony played: 2-5   |   Net -1.93u   |   Running +56.52u",
    "label": "Friday, Dec 04",
@@ -17855,13 +17968,13 @@
    "rows": [
     [
      "All picks",
-     "9-20",
+     "11-21",
      "1-1",
      "1-4",
      "0-0",
      "1-0",
-     "2-6",
-     "4-9"
+     "2-7",
+     "6-9"
     ],
     [
      "Favorites",
@@ -17875,17 +17988,17 @@
     ],
     [
      "Tony played",
-     "9-20",
+     "11-21",
      "1-1",
      "1-4",
      "0-0",
      "1-0",
-     "2-6",
-     "4-9"
+     "2-7",
+     "6-9"
     ]
    ],
    "units": {
-    "net": "-4.48u",
+    "net": "+6.00u",
     "pending": ""
    }
   },
@@ -17987,17 +18100,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 744,
- "version": "3708cfa7d9",
+ "ticket_count": 747,
+ "version": "1a1ade113a",
  "archive_sports": {},
- "live_ticket_count": 744,
+ "live_ticket_count": 747,
  "totals": {
   "grand": [
-   56.52,
-   284,
-   387,
+   67.0,
+   286,
+   388,
    69,
-   744
+   747
   ],
   "m2026-10": [
    14.32,
@@ -18014,18 +18127,18 @@
    307
   ],
   "m2026-12": [
-   -4.48,
-   9,
-   20,
+   6.0,
+   11,
+   21,
    0,
-   29
+   32
   ],
   "sLadder": [
-   25.49,
-   23,
+   33.67,
+   24,
    15,
    0,
-   39
+   40
   ],
   "sMLB": [
    0.0,
@@ -18042,11 +18155,11 @@
    10
   ],
   "sNBA": [
-   -14.47,
+   -15.97,
    69,
-   98,
+   99,
    0,
-   192
+   193
   ],
   "sNCAAF": [
    -0.83,
@@ -18056,11 +18169,11 @@
    38
   ],
   "sNCAAM": [
-   -6.77,
-   2,
+   -2.97,
+   3,
    10,
    0,
-   12
+   13
   ],
   "sNFL": [
    -1.18,
@@ -18091,14 +18204,14 @@
    2
   ],
   "y2026": [
-   56.52,
-   284,
-   387,
+   67.0,
+   286,
+   388,
    69,
-   744
+   747
   ]
  },
- "prune_cutoff": "2026-10-04",
+ "prune_cutoff": "2026-10-05",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18116,14 +18229,14 @@
     "units": {
      "NFL": -1.63,
      "NHL": -1.96,
-     "NBA": -5.84,
+     "NBA": -7.34,
      "WNBA": 0,
      "Soccer": -6.05,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 10.38
+     "Multi": 22.36
     },
-    "total": -4.48
+    "total": 6.0
    },
    {
     "period": "November 2026",
@@ -18158,14 +18271,14 @@
     "units": {
      "NFL": -1.18,
      "NHL": -7.39,
-     "NBA": -14.47,
+     "NBA": -15.97,
      "WNBA": -1.0,
      "Soccer": 22.34,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 59.05
+     "Multi": 71.03
     },
-    "total": 56.52
+    "total": 67.0
    }
   ]
  }
