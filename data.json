@@ -14,18 +14,18 @@
  "records": [
   [
    "All picks",
-   "286-388-1",
-   "46-74",
+   "286-391-1",
+   "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "100-125"
+   "100-126"
   ],
   [
    "Favorites",
-   "46-33",
-   "5-5",
+   "46-34",
+   "5-6",
    "7-7",
    "0-0",
    "4-3",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "129-222-1",
-   "19-50",
+   "129-225-1",
+   "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "72-88"
+   "72-89"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+6.00u",
-   "settled": 32,
+   "net": "-6.00u",
+   "settled": 35,
    "pending": 0
   },
   {
@@ -64,18 +64,122 @@
   },
   {
    "period": "Year 2026",
-   "net": "+67.00u",
-   "settled": 264,
+   "net": "+55.00u",
+   "settled": 267,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+67.00u",
-   "settled": 264,
+   "net": "+55.00u",
+   "settled": 267,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Sunday, Dec 06   |   Day: 0-3   |   Tony played: 0-3   |   Net -12.00u   |   Running +55.00u",
+   "label": "Sunday, Dec 06",
+   "tickets": [
+    {
+     "date": "2026-12-06",
+     "sport": "Ladder",
+     "game": "SJ @ PIT 1:10 PM / BUF @ NE 2:25 PM / EDM @ CHI 5:09 PM / LAL @ OKC 5:10 PM / WPG @ ANA 6:10 PM AZ",
+     "pick": "Day 4 Ladder (7.5u as placed, ~+114 (2.143) card price, slip unconfirmed; ladder stake exempt from 2u cap):\n❌ Macklin Celebrini 2+ Shots on Goal -780\n❌ James Cook Alt Rushing Yds 60+ -500\n✅ Leon Draisaitl 2+ Shots on Goal -750\n❌ Shai Gilgeous-Alexander Alt Points Over 24.5 -420\n✅ Kyle Connor 2+ Shots on Goal -780",
+     "book": "FanDuel",
+     "odds": "+114",
+     "implied": "46.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 7.5,
+     "Profit (u)": -7.5,
+     "title": "Day 4 Ladder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Macklin Celebrini 2+ Shots on Goal -780"
+      },
+      {
+       "mark": "miss",
+       "text": "James Cook Alt Rushing Yds 60+ -500"
+      },
+      {
+       "mark": "hit",
+       "text": "Leon Draisaitl 2+ Shots on Goal -750"
+      },
+      {
+       "mark": "miss",
+       "text": "Shai Gilgeous-Alexander Alt Points Over 24.5 -420"
+      },
+      {
+       "mark": "hit",
+       "text": "Kyle Connor 2+ Shots on Goal -780"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "NFL",
+     "game": "HOU @ PIT 6:20 PM AZ",
+     "pick": "Straight (2u as placed, -113 is the 5.21 PM card price, slip unconfirmed, at 2u max): Dalton Schultz Receiving Yds Over 23.5 -113",
+     "book": "FanDuel",
+     "odds": "-113",
+     "implied": "53.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": -2,
+     "title": "Straight (2u as placed, -113 is the 5.21 PM card price, slip unconfirmed, at 2u max): Dalton Schultz Receiving Yds Over 23.5 -113",
+     "legs": []
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "NFL",
+     "game": "HOU @ PIT 6:20 PM AZ",
+     "pick": "SGP (2.5u as placed, +887 from Tony's slip, update when given, over 2u max, Tony's call, correlated with the 2u Schultz O23.5 straight):\n❌ Nico Collins Alt Receiving Yds 40+\n❌ Dalton Schultz Alt Receiving Yds 20+\n❌ Rico Dowdle Alt Receptions 2+\n✅ Pat Freiermuth Alt Receptions 2+\n❌ Jaylen Warren or David Montgomery Either Player Anytime TD",
+     "book": "FanDuel",
+     "odds": "+887",
+     "implied": "10.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "SGP",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Nico Collins Alt Receiving Yds 40+"
+      },
+      {
+       "mark": "miss",
+       "text": "Dalton Schultz Alt Receiving Yds 20+"
+      },
+      {
+       "mark": "miss",
+       "text": "Rico Dowdle Alt Receptions 2+"
+      },
+      {
+       "mark": "hit",
+       "text": "Pat Freiermuth Alt Receptions 2+"
+      },
+      {
+       "mark": "miss",
+       "text": "Jaylen Warren or David Montgomery Either Player Anytime TD"
+      }
+     ]
+    }
+   ],
+   "day": "0-3",
+   "tony_played": "0-3",
+   "net": "-12.00u",
+   "running": "+55.00u",
+   "date": "2026-12-06"
+  },
   {
    "banner": "Saturday, Dec 05   |   Day: 2-1   |   Tony played: 2-1   |   Net +10.48u   |   Running +67.00u",
    "label": "Saturday, Dec 05",
@@ -17968,18 +18072,18 @@
    "rows": [
     [
      "All picks",
-     "11-21",
-     "1-1",
+     "11-24",
+     "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-9"
+     "6-10"
     ],
     [
      "Favorites",
-     "2-7",
-     "1-0",
+     "2-8",
+     "1-1",
      "0-2",
      "0-0",
      "1-0",
@@ -17988,17 +18092,17 @@
     ],
     [
      "Tony played",
-     "11-21",
-     "1-1",
+     "11-24",
+     "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-9"
+     "6-10"
     ]
    ],
    "units": {
-    "net": "+6.00u",
+    "net": "-6.00u",
     "pending": ""
    }
   },
@@ -18100,17 +18204,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 747,
- "version": "1a1ade113a",
+ "ticket_count": 750,
+ "version": "d203e7cc71",
  "archive_sports": {},
- "live_ticket_count": 747,
+ "live_ticket_count": 750,
  "totals": {
   "grand": [
-   67.0,
+   55.0,
    286,
-   388,
+   391,
    69,
-   747
+   750
   ],
   "m2026-10": [
    14.32,
@@ -18127,18 +18231,18 @@
    307
   ],
   "m2026-12": [
-   6.0,
+   -6.0,
    11,
-   21,
+   24,
    0,
-   32
+   35
   ],
   "sLadder": [
-   33.67,
+   26.17,
    24,
-   15,
+   16,
    0,
-   40
+   41
   ],
   "sMLB": [
    0.0,
@@ -18176,11 +18280,11 @@
    13
   ],
   "sNFL": [
-   -1.18,
+   -5.68,
    46,
-   74,
+   76,
    0,
-   126
+   128
   ],
   "sNHL": [
    -7.39,
@@ -18204,14 +18308,14 @@
    2
   ],
   "y2026": [
-   67.0,
+   55.0,
    286,
-   388,
+   391,
    69,
-   747
+   750
   ]
  },
- "prune_cutoff": "2026-10-05",
+ "prune_cutoff": "2026-10-06",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18227,16 +18331,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -1.63,
+     "NFL": -6.13,
      "NHL": -1.96,
      "NBA": -7.34,
      "WNBA": 0,
      "Soccer": -6.05,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 22.36
+     "Multi": 14.86
     },
-    "total": 6.0
+    "total": -6.0
    },
    {
     "period": "November 2026",
@@ -18269,16 +18373,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -1.18,
+     "NFL": -5.68,
      "NHL": -7.39,
      "NBA": -15.97,
      "WNBA": -1.0,
      "Soccer": 22.34,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 71.03
+     "Multi": 63.53
     },
-    "total": 67.0
+    "total": 55.0
    }
   ]
  }
