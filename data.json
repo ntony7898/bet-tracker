@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-10.98u",
    "settled": 39,
-   "pending": 0
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,16 +66,87 @@
    "period": "Year 2026",
    "net": "+50.02u",
    "settled": 271,
-   "pending": 8
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+50.02u",
    "settled": 271,
-   "pending": 8
+   "pending": 10
   }
  ],
  "days": [
+  {
+   "banner": "Wednesday, Dec 09   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +50.02u",
+   "label": "Wednesday, Dec 09",
+   "tickets": [
+    {
+     "date": "2026-12-09",
+     "sport": "Soccer",
+     "game": "Dortmund @ Inter / Liverpool @ Porto 1:00 PM AZ",
+     "pick": "UCL SOA 2-leg parlay (+237 Sal's slip price (Sal 12.29 PM 2-leg slip), no slip received; Lautaro shares the Inter attack with Thuram on the 1u 4-leg SOA, correlated exposure; under 2u max):\n⏳ Lautaro Martinez To Score Or Assist -115 (Dortmund v Inter)\n⏳ Florian Wirtz To Score Or Assist -125 (Liverpool v Porto)",
+     "book": "FanDuel",
+     "odds": "+237",
+     "implied": "29.7%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": "",
+     "title": "UCL SOA 2-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Lautaro Martinez To Score Or Assist -115 (Dortmund v Inter)"
+      },
+      {
+       "mark": "pending",
+       "text": "Florian Wirtz To Score Or Assist -125 (Liverpool v Porto)"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "sport": "Soccer",
+     "game": "Dortmund @ Inter / PSV @ Atletico Madrid / Arsenal @ Real Madrid / LASK @ Fenerbahce 1:00 PM AZ",
+     "pick": "UCL SOA 4-leg parlay (~+728 FanDuel 12:\n⏳ 25 PM price\n⏳ morning price +775\n⏳ Tony's exact slip price unconfirmed\n⏳ no slip received\n⏳ shares Dortmund v Inter with the 1.5u 2-leg SOA\n⏳ Thuram and Lautaro both in the Inter attack\n⏳ correlated exposure\n⏳ day exposure 2.5u of 20u daily cap): Marcus Thuram To Score Or Assist -120 (Dortmund v Inter)\n⏳ Julian Alvarez To Score Or Assist -155 (PSV v Atletico)\n⏳ Kylian Mbappe To Score Or Assist -145 (Arsenal v Real Madrid)\n⏳ Mason Greenwood To Score Or Assist -160 (LASK v Fenerbahce)",
+     "book": "FanDuel",
+     "odds": "+728",
+     "implied": "12.1%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": "",
+     "title": "UCL SOA 4-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Marcus Thuram To Score Or Assist -120 (Dortmund v Inter)"
+      },
+      {
+       "mark": "pending",
+       "text": "Julian Alvarez To Score Or Assist -155 (PSV v Atletico)"
+      },
+      {
+       "mark": "pending",
+       "text": "Kylian Mbappe To Score Or Assist -145 (Arsenal v Real Madrid)"
+      },
+      {
+       "mark": "pending",
+       "text": "Mason Greenwood To Score Or Assist -160 (LASK v Fenerbahce)"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (2 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (2 pending)",
+   "running": "+50.02u",
+   "date": "2026-12-09"
+  },
   {
    "banner": "Tuesday, Dec 08   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.02u   |   Running +50.02u",
    "label": "Tuesday, Dec 08",
@@ -18273,7 +18344,7 @@
    ],
    "units": {
     "net": "-10.98u",
-    "pending": ""
+    "pending": "2 pending"
    }
   },
   {
@@ -18374,17 +18445,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 754,
- "version": "d52ed76db6",
+ "ticket_count": 756,
+ "version": "f5bada55a3",
  "archive_sports": {},
- "live_ticket_count": 754,
+ "live_ticket_count": 756,
  "totals": {
   "grand": [
    50.02,
    287,
    394,
-   69,
-   754
+   71,
+   756
   ],
   "m2026-10": [
    14.32,
@@ -18404,8 +18475,8 @@
    -10.98,
    12,
    27,
-   0,
-   39
+   2,
+   41
   ],
   "sLadder": [
    23.69,
@@ -18468,7 +18539,7 @@
    70,
    94,
    0,
-   173
+   175
   ],
   "sWNBA": [
    -1.0,
@@ -18481,8 +18552,8 @@
    50.02,
    287,
    394,
-   69,
-   754
+   71,
+   756
   ]
  },
  "prune_cutoff": "2026-10-09",
