@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-10.92u",
    "settled": 42,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+50.08u",
    "settled": 274,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+50.08u",
    "settled": 274,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 09   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.06u   |   Running +50.08u",
+   "banner": "Wednesday, Dec 09   |   Day: 1-2 (1 pending)   |   Tony played: 1-2   |   Net +0.06u (1 pending)   |   Running +50.08u",
    "label": "Wednesday, Dec 09",
    "tickets": [
     {
@@ -165,11 +165,41 @@
        "text": "Julian Alvarez To Score Or Assist -155 (PSV v Atletico)"
       }
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "sport": "NCAAM",
+     "game": "Coastal Carolina @ East Carolina 5:00 PM / Campbell @ Davidson 5:30 PM / UT Arlington @ Stephen F. Austin 5:30 PM AZ",
+     "pick": "CBB 3-leg moneyline parlay (Tony in Sal chat 3.59 PM AZ wrote 'I'm I no for 2units', then answered Sal's question card 'Which ticket is the 2 units on?' with 'CBB moneylines (+119)'; about +119 Sal's price, slip unconfirmed; at the 2u per-bet cap, not over it):\n⏳ East Carolina ML -225 vs Coastal Carolina 5.00 PM\n⏳ Davidson ML -720 vs Campbell 5.30 PM\n⏳ Stephen F. Austin ML -300 vs UT Arlington 5.30 PM",
+     "book": "FanDuel",
+     "odds": "+119",
+     "implied": "45.7%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": "",
+     "title": "CBB 3-leg moneyline parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "East Carolina ML -225 vs Coastal Carolina 5.00 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Davidson ML -720 vs Campbell 5.30 PM"
+      },
+      {
+       "mark": "pending",
+       "text": "Stephen F. Austin ML -300 vs UT Arlington 5.30 PM"
+      }
+     ]
     }
    ],
-   "day": "1-2",
+   "day": "1-2 (1 pending)",
    "tony_played": "1-2",
-   "net": "+0.06u",
+   "net": "+0.06u (1 pending)",
    "running": "+50.08u",
    "date": "2026-12-09"
   },
@@ -18370,7 +18400,7 @@
    ],
    "units": {
     "net": "-10.92u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -18471,17 +18501,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 757,
- "version": "4d92961ee5",
+ "ticket_count": 758,
+ "version": "5a8e455c8e",
  "archive_sports": {},
- "live_ticket_count": 757,
+ "live_ticket_count": 758,
  "totals": {
   "grand": [
    50.08,
    288,
    396,
-   69,
-   757
+   70,
+   758
   ],
   "m2026-10": [
    14.32,
@@ -18501,8 +18531,8 @@
    -10.92,
    13,
    29,
-   0,
-   42
+   1,
+   43
   ],
   "sLadder": [
    23.69,
@@ -18544,7 +18574,7 @@
    3,
    10,
    0,
-   13
+   14
   ],
   "sNFL": [
    -5.68,
@@ -18578,8 +18608,8 @@
    50.08,
    288,
    396,
-   69,
-   757
+   70,
+   758
   ]
  },
  "prune_cutoff": "2026-10-09",
