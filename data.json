@@ -156,7 +156,7 @@
      "date": "2026-12-08",
      "sport": "Ladder",
      "game": "BOS @ ATL 5:10 PM / PHI @ WPG 5:10 PM / EDM @ MIN 6:08 PM / NSH @ CGY 6:10 PM / SA @ MEM 7:40 PM AZ",
-     "pick": "Day 1 Ladder (~+101 (2.005) card price from Sal's Dec 8 card, slip not received; ladder stake exempt from 2u cap):\n- Jayson Tatum 20+ Points -500\n- Kyle Connor 2+ Shots on Goal -800\n- Connor McDavid 2+ Shots on Goal -520\n- Filip Forsberg 2+ Shots on Goal -580\n- Stephon Castle 4+ Assists -1600",
+     "pick": "Day 1 Ladder (~+101 (2.005) card price from Sal's Dec 8 card, slip not received; ladder stake exempt from 2u cap):\n✅ Jayson Tatum 20+ Points -500\n✅ Kyle Connor 2+ Shots on Goal -800\n✅ Connor McDavid 2+ Shots on Goal -520\n✅ Filip Forsberg 2+ Shots on Goal -580\n✅ Stephon Castle 4+ Assists -1600",
      "book": "FanDuel",
      "odds": "+101",
      "implied": "49.8%",
@@ -169,23 +169,23 @@
      "title": "Day 1 Ladder",
      "legs": [
       {
-       "mark": "none",
+       "mark": "hit",
        "text": "Jayson Tatum 20+ Points -500"
       },
       {
-       "mark": "none",
+       "mark": "hit",
        "text": "Kyle Connor 2+ Shots on Goal -800"
       },
       {
-       "mark": "none",
+       "mark": "hit",
        "text": "Connor McDavid 2+ Shots on Goal -520"
       },
       {
-       "mark": "none",
+       "mark": "hit",
        "text": "Filip Forsberg 2+ Shots on Goal -580"
       },
       {
-       "mark": "none",
+       "mark": "hit",
        "text": "Stephon Castle 4+ Assists -1600"
       }
      ]
@@ -18375,7 +18375,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 754,
- "version": "d8c4fe4edb",
+ "version": "d52ed76db6",
  "archive_sports": {},
  "live_ticket_count": 754,
  "totals": {
