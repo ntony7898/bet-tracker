@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "286-392-1",
+   "286-394-1",
    "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "100-127"
+   "100-129"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "129-226-1",
+   "129-228-1",
    "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "72-90"
+   "72-92"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-11.00u",
-   "settled": 36,
+   "net": "-13.50u",
+   "settled": 38,
    "pending": 0
   },
   {
@@ -64,18 +64,101 @@
   },
   {
    "period": "Year 2026",
-   "net": "+50.00u",
-   "settled": 268,
+   "net": "+47.50u",
+   "settled": 270,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+50.00u",
-   "settled": 268,
+   "net": "+47.50u",
+   "settled": 270,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Tuesday, Dec 08   |   Day: 0-2   |   Tony played: 0-2   |   Net -2.50u   |   Running +47.50u",
+   "label": "Tuesday, Dec 08",
+   "tickets": [
+    {
+     "date": "2026-12-08",
+     "sport": "Soccer",
+     "game": "Sporting @ Roma / Man City @ Barcelona / PSG @ Aston Villa / Slavia Prague @ Bayern / RB Leipzig @ Man Utd 1:00 PM AZ",
+     "pick": "UCL SOA 5-leg parlay (per Sal a direct reply to Sal's 12.18 PM 5-leg slip, not the 4-leg lotto, +772 computed from FanDuel single prices, slip price unconfirmed, under 2u max):\n❌ Donyell Malen To Score Or Assist -280\n✅ Fermin Lopez To Score Or Assist -110\n❌ Senny Mayulu To Score Or Assist -125\n❌ Luis Diaz To Score Or Assist -330\n❌ Bruno Fernandes To Score Or Assist -230",
+     "book": "FanDuel",
+     "odds": "+772",
+     "implied": "11.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "UCL SOA 5-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Donyell Malen To Score Or Assist -280"
+      },
+      {
+       "mark": "hit",
+       "text": "Fermin Lopez To Score Or Assist -110"
+      },
+      {
+       "mark": "miss",
+       "text": "Senny Mayulu To Score Or Assist -125"
+      },
+      {
+       "mark": "miss",
+       "text": "Luis Diaz To Score Or Assist -330"
+      },
+      {
+       "mark": "miss",
+       "text": "Bruno Fernandes To Score Or Assist -230"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "sport": "Soccer",
+     "game": "Man City @ Barcelona / RB Leipzig @ Man Utd / Sporting @ Roma / Galatasaray @ AEK Athens 1:00 PM AZ",
+     "pick": "UCL SOA 4-leg lotto (+1979 computed from FanDuel single prices, slip price unconfirmed, shares 3 games with the 1.5u 5-leg SOA (Roma, Barcelona, Man Utd)):\n❌ Jeremy Doku To Score Or Assist +120\n❌ Matheus Cunha To Score Or Assist +100\n❌ Luis Suarez (Sporting) To Score Or Assist +125\n✅ Baris Alper Yilmaz To Score Or Assist +110",
+     "book": "FanDuel",
+     "odds": "+1979",
+     "implied": "4.8%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "UCL SOA 4-leg lotto",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Jeremy Doku To Score Or Assist +120"
+      },
+      {
+       "mark": "miss",
+       "text": "Matheus Cunha To Score Or Assist +100"
+      },
+      {
+       "mark": "miss",
+       "text": "Luis Suarez (Sporting) To Score Or Assist +125"
+      },
+      {
+       "mark": "hit",
+       "text": "Baris Alper Yilmaz To Score Or Assist +110"
+      }
+     ]
+    }
+   ],
+   "day": "0-2",
+   "tony_played": "0-2",
+   "net": "-2.50u",
+   "running": "+47.50u",
+   "date": "2026-12-08"
+  },
   {
    "banner": "Monday, Dec 07   |   Day: 0-1   |   Tony played: 0-1   |   Net -5.00u   |   Running +50.00u",
    "label": "Monday, Dec 07",
@@ -18121,13 +18204,13 @@
    "rows": [
     [
      "All picks",
-     "11-25",
+     "11-27",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-11"
+     "6-13"
     ],
     [
      "Favorites",
@@ -18141,17 +18224,17 @@
     ],
     [
      "Tony played",
-     "11-25",
+     "11-27",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-11"
+     "6-13"
     ]
    ],
    "units": {
-    "net": "-11.00u",
+    "net": "-13.50u",
     "pending": ""
    }
   },
@@ -18253,17 +18336,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 751,
- "version": "819677bc64",
+ "ticket_count": 753,
+ "version": "09ac162ad2",
  "archive_sports": {},
- "live_ticket_count": 751,
+ "live_ticket_count": 753,
  "totals": {
   "grand": [
-   50.0,
+   47.5,
    286,
-   392,
+   394,
    69,
-   751
+   753
   ],
   "m2026-10": [
    14.32,
@@ -18280,11 +18363,11 @@
    307
   ],
   "m2026-12": [
-   -11.0,
+   -13.5,
    11,
-   25,
+   27,
    0,
-   36
+   38
   ],
   "sLadder": [
    21.17,
@@ -18343,11 +18426,11 @@
    132
   ],
   "sSoccer": [
-   22.34,
+   19.84,
    70,
-   92,
+   94,
    0,
-   171
+   173
   ],
   "sWNBA": [
    -1.0,
@@ -18357,14 +18440,14 @@
    2
   ],
   "y2026": [
-   50.0,
+   47.5,
    286,
-   392,
+   394,
    69,
-   751
+   753
   ]
  },
- "prune_cutoff": "2026-10-07",
+ "prune_cutoff": "2026-10-08",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18384,12 +18467,12 @@
      "NHL": -1.96,
      "NBA": -7.34,
      "WNBA": 0,
-     "Soccer": -6.05,
+     "Soccer": -8.55,
      "NCAAF": 0.62,
      "MLB": 0,
      "Multi": 9.86
     },
-    "total": -11.0
+    "total": -13.5
    },
    {
     "period": "November 2026",
@@ -18426,12 +18509,12 @@
      "NHL": -7.39,
      "NBA": -15.97,
      "WNBA": -1.0,
-     "Soccer": 22.34,
+     "Soccer": 19.84,
      "NCAAF": -0.83,
      "MLB": 0,
      "Multi": 58.53
     },
-    "total": 50.0
+    "total": 47.5
    }
   ]
  }
