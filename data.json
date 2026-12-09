@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "286-394-1",
+   "287-394-1",
    "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "100-129"
+   "101-129"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "129-228-1",
+   "130-228-1",
    "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "72-92"
+   "73-92"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-13.50u",
-   "settled": 38,
+   "net": "-10.98u",
+   "settled": 39,
    "pending": 0
   },
   {
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+47.50u",
-   "settled": 270,
+   "net": "+50.02u",
+   "settled": 271,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+47.50u",
-   "settled": 270,
+   "net": "+50.02u",
+   "settled": 271,
    "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Tuesday, Dec 08   |   Day: 0-2   |   Tony played: 0-2   |   Net -2.50u   |   Running +47.50u",
+   "banner": "Tuesday, Dec 08   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.02u   |   Running +50.02u",
    "label": "Tuesday, Dec 08",
    "tickets": [
     {
@@ -151,12 +151,50 @@
        "text": "Baris Alper Yilmaz To Score Or Assist +110"
       }
      ]
+    },
+    {
+     "date": "2026-12-08",
+     "sport": "Ladder",
+     "game": "BOS @ ATL 5:10 PM / PHI @ WPG 5:10 PM / EDM @ MIN 6:08 PM / NSH @ CGY 6:10 PM / SA @ MEM 7:40 PM AZ",
+     "pick": "Day 1 Ladder (~+101 (2.005) card price from Sal's Dec 8 card, slip not received; ladder stake exempt from 2u cap):\n- Jayson Tatum 20+ Points -500\n- Kyle Connor 2+ Shots on Goal -800\n- Connor McDavid 2+ Shots on Goal -520\n- Filip Forsberg 2+ Shots on Goal -580\n- Stephon Castle 4+ Assists -1600",
+     "book": "FanDuel",
+     "odds": "+101",
+     "implied": "49.8%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.52,
+     "title": "Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Jayson Tatum 20+ Points -500"
+      },
+      {
+       "mark": "none",
+       "text": "Kyle Connor 2+ Shots on Goal -800"
+      },
+      {
+       "mark": "none",
+       "text": "Connor McDavid 2+ Shots on Goal -520"
+      },
+      {
+       "mark": "none",
+       "text": "Filip Forsberg 2+ Shots on Goal -580"
+      },
+      {
+       "mark": "none",
+       "text": "Stephon Castle 4+ Assists -1600"
+      }
+     ]
     }
    ],
-   "day": "0-2",
-   "tony_played": "0-2",
-   "net": "-2.50u",
-   "running": "+47.50u",
+   "day": "1-2",
+   "tony_played": "1-2",
+   "net": "+0.02u",
+   "running": "+50.02u",
    "date": "2026-12-08"
   },
   {
@@ -18204,13 +18242,13 @@
    "rows": [
     [
      "All picks",
-     "11-27",
+     "12-27",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-13"
+     "7-13"
     ],
     [
      "Favorites",
@@ -18224,17 +18262,17 @@
     ],
     [
      "Tony played",
-     "11-27",
+     "12-27",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "6-13"
+     "7-13"
     ]
    ],
    "units": {
-    "net": "-13.50u",
+    "net": "-10.98u",
     "pending": ""
    }
   },
@@ -18336,17 +18374,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 753,
- "version": "09ac162ad2",
+ "ticket_count": 754,
+ "version": "d8c4fe4edb",
  "archive_sports": {},
- "live_ticket_count": 753,
+ "live_ticket_count": 754,
  "totals": {
   "grand": [
-   47.5,
-   286,
+   50.02,
+   287,
    394,
    69,
-   753
+   754
   ],
   "m2026-10": [
    14.32,
@@ -18363,18 +18401,18 @@
    307
   ],
   "m2026-12": [
-   -13.5,
-   11,
+   -10.98,
+   12,
    27,
    0,
-   38
+   39
   ],
   "sLadder": [
-   21.17,
-   24,
+   23.69,
+   25,
    17,
    0,
-   42
+   43
   ],
   "sMLB": [
    0.0,
@@ -18440,14 +18478,14 @@
    2
   ],
   "y2026": [
-   47.5,
-   286,
+   50.02,
+   287,
    394,
    69,
-   753
+   754
   ]
  },
- "prune_cutoff": "2026-10-08",
+ "prune_cutoff": "2026-10-09",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18470,9 +18508,9 @@
      "Soccer": -8.55,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 9.86
+     "Multi": 12.38
     },
-    "total": -13.5
+    "total": -10.98
    },
    {
     "period": "November 2026",
@@ -18512,9 +18550,9 @@
      "Soccer": 19.84,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 58.53
+     "Multi": 61.05
     },
-    "total": 47.5
+    "total": 50.02
    }
   ]
  }
