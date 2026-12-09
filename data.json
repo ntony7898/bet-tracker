@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-10.98u",
    "settled": 39,
-   "pending": 2
+   "pending": 3
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+50.02u",
    "settled": 271,
-   "pending": 10
+   "pending": 11
   },
   {
    "period": "Grand total",
    "net": "+50.02u",
    "settled": 271,
-   "pending": 10
+   "pending": 11
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 09   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +50.02u",
+   "banner": "Wednesday, Dec 09   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +50.02u",
    "label": "Wednesday, Dec 09",
    "tickets": [
     {
@@ -139,11 +139,37 @@
        "text": "Mason Greenwood To Score Or Assist -160 (LASK v Fenerbahce)"
       }
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "sport": "Soccer",
+     "game": "Arsenal @ Real Madrid / PSV @ Atletico Madrid 1:00 PM AZ",
+     "pick": "UCL SOA top-2 2-leg parlay (a direct reply to Sal's 12.52 PM top-2 SOA pick, ~+178 Sal's price, Tony's exact slip price unconfirmed, no slip received, OVER the 2u per-bet max, logged as Tony stated, Sal asked to confirm with him, both legs also on the 1u 4-leg SOA, overlapping correlated exposure, day exposure 5u of 20u daily cap):\n⏳ Kylian Mbappe To Score Or Assist -145 (Arsenal v Real Madrid)\n⏳ Julian Alvarez To Score Or Assist -155 (PSV v Atletico)",
+     "book": "FanDuel",
+     "odds": "+178",
+     "implied": "36.0%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "UCL SOA top-2 2-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Kylian Mbappe To Score Or Assist -145 (Arsenal v Real Madrid)"
+      },
+      {
+       "mark": "pending",
+       "text": "Julian Alvarez To Score Or Assist -155 (PSV v Atletico)"
+      }
+     ]
     }
    ],
-   "day": "0-0 (2 pending)",
+   "day": "0-0 (3 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
+   "net": "+0.00u (3 pending)",
    "running": "+50.02u",
    "date": "2026-12-09"
   },
@@ -18344,7 +18370,7 @@
    ],
    "units": {
     "net": "-10.98u",
-    "pending": "2 pending"
+    "pending": "3 pending"
    }
   },
   {
@@ -18445,17 +18471,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 756,
- "version": "f5bada55a3",
+ "ticket_count": 757,
+ "version": "f6fabdfb0f",
  "archive_sports": {},
- "live_ticket_count": 756,
+ "live_ticket_count": 757,
  "totals": {
   "grand": [
    50.02,
    287,
    394,
-   71,
-   756
+   72,
+   757
   ],
   "m2026-10": [
    14.32,
@@ -18475,8 +18501,8 @@
    -10.98,
    12,
    27,
-   2,
-   41
+   3,
+   42
   ],
   "sLadder": [
    23.69,
@@ -18539,7 +18565,7 @@
    70,
    94,
    0,
-   175
+   176
   ],
   "sWNBA": [
    -1.0,
@@ -18552,8 +18578,8 @@
    50.02,
    287,
    394,
-   71,
-   756
+   72,
+   757
   ]
  },
  "prune_cutoff": "2026-10-09",
