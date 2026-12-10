@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-12.92u",
    "settled": 43,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,65 @@
    "period": "Year 2026",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Thursday, Dec 10   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +48.08u",
+   "label": "Thursday, Dec 10",
+   "tickets": [
+    {
+     "date": "2026-12-10",
+     "sport": "Ladder",
+     "game": "ANA @ MTL 5:00 PM / DET @ PHI 5:00 PM / EDM @ BUF 5:00 PM / NSH @ VAN 7:00 PM / OKC @ PHX 7:00 PM AZ",
+     "pick": "Day 2 Ladder (~+101 (2.008) card price from Sal's Dec 10 card, slip unconfirmed; ladder stake exempt from 2u cap):\n⏳ Cutter Gauthier 2+ Shots on Goal -1000\n⏳ Tyrese Maxey To Score 15+ Points -850\n⏳ Leon Draisaitl 2+ Shots on Goal -620\n⏳ Filip Forsberg 2+ Shots on Goal -800\n⏳ Shai Gilgeous-Alexander To Score 25+ Points -400",
+     "book": "FanDuel",
+     "odds": "+101",
+     "implied": "49.8%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Day 2 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Cutter Gauthier 2+ Shots on Goal -1000"
+      },
+      {
+       "mark": "pending",
+       "text": "Tyrese Maxey To Score 15+ Points -850"
+      },
+      {
+       "mark": "pending",
+       "text": "Leon Draisaitl 2+ Shots on Goal -620"
+      },
+      {
+       "mark": "pending",
+       "text": "Filip Forsberg 2+ Shots on Goal -800"
+      },
+      {
+       "mark": "pending",
+       "text": "Shai Gilgeous-Alexander To Score 25+ Points -400"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+48.08u",
+   "date": "2026-12-10"
+  },
   {
    "banner": "Wednesday, Dec 09   |   Day: 1-3   |   Tony played: 1-3   |   Net -1.94u   |   Running +48.08u",
    "label": "Wednesday, Dec 09",
@@ -18400,7 +18449,7 @@
    ],
    "units": {
     "net": "-12.92u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -18501,17 +18550,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 758,
- "version": "07ce42e9c2",
+ "ticket_count": 759,
+ "version": "6cbf0aa88a",
  "archive_sports": {},
- "live_ticket_count": 758,
+ "live_ticket_count": 759,
  "totals": {
   "grand": [
    48.08,
    288,
    397,
-   69,
-   758
+   70,
+   759
   ],
   "m2026-10": [
    14.32,
@@ -18531,15 +18580,15 @@
    -12.92,
    13,
    30,
-   0,
-   43
+   1,
+   44
   ],
   "sLadder": [
    23.69,
    25,
    17,
    0,
-   43
+   44
   ],
   "sMLB": [
    0.0,
@@ -18608,11 +18657,11 @@
    48.08,
    288,
    397,
-   69,
-   758
+   70,
+   759
   ]
  },
- "prune_cutoff": "2026-10-09",
+ "prune_cutoff": "2026-10-10",
  "units_by_sport": {
   "sports": [
    "NFL",
