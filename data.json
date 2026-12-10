@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-12.92u",
    "settled": 43,
-   "pending": 2
+   "pending": 3
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 10
+   "pending": 11
   },
   {
    "period": "Grand total",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 10
+   "pending": 11
   }
  ],
  "days": [
   {
-   "banner": "Thursday, Dec 10   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +48.08u",
+   "banner": "Thursday, Dec 10   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +48.08u",
    "label": "Thursday, Dec 10",
    "tickets": [
     {
@@ -139,11 +139,33 @@
        "text": "Amine Gouiri To Score Or Assist +105"
       }
      ]
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "Soccer",
+     "game": "Brighton v Monaco (UECL) 1:00 PM AZ",
+     "pick": "Abline SOA straight (+250 FanDuel card price, slip unconfirmed, 1 PM SOA parlay passed):\n⏳ Matthis Abline To Score Or Assist +250",
+     "book": "FanDuel",
+     "odds": "+250",
+     "implied": "28.6%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": "",
+     "title": "Abline SOA straight",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Matthis Abline To Score Or Assist +250"
+      }
+     ]
     }
    ],
-   "day": "0-0 (2 pending)",
+   "day": "0-0 (3 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
+   "net": "+0.00u (3 pending)",
    "running": "+48.08u",
    "date": "2026-12-10"
   },
@@ -18471,7 +18493,7 @@
    ],
    "units": {
     "net": "-12.92u",
-    "pending": "2 pending"
+    "pending": "3 pending"
    }
   },
   {
@@ -18572,17 +18594,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 760,
- "version": "e1c0fc0c51",
+ "ticket_count": 761,
+ "version": "a28bd806a8",
  "archive_sports": {},
- "live_ticket_count": 760,
+ "live_ticket_count": 761,
  "totals": {
   "grand": [
    48.08,
    288,
    397,
-   71,
-   760
+   72,
+   761
   ],
   "m2026-10": [
    14.32,
@@ -18602,8 +18624,8 @@
    -12.92,
    13,
    30,
-   2,
-   45
+   3,
+   46
   ],
   "sLadder": [
    23.69,
@@ -18666,7 +18688,7 @@
    71,
    96,
    0,
-   177
+   178
   ],
   "sWNBA": [
    -1.0,
@@ -18679,8 +18701,8 @@
    48.08,
    288,
    397,
-   71,
-   760
+   72,
+   761
   ]
  },
  "prune_cutoff": "2026-10-10",
