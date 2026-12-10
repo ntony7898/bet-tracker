@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-12.92u",
    "settled": 43,
-   "pending": 1
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 9
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+48.08u",
    "settled": 275,
-   "pending": 9
+   "pending": 10
   }
  ],
  "days": [
   {
-   "banner": "Thursday, Dec 10   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +48.08u",
+   "banner": "Thursday, Dec 10   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +48.08u",
    "label": "Thursday, Dec 10",
    "tickets": [
     {
@@ -117,11 +117,33 @@
        "text": "Shai Gilgeous-Alexander To Score 25+ Points -400"
       }
      ]
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "Soccer",
+     "game": "Marseille v Celta Vigo (UEL) 10:45 AM AZ",
+     "pick": "Gouiri SOA straight (Tony 'im in for what u said' Dec 10 10.44 AM AZ in Sal's chat, +105 FanDuel card price from Sal's 10.42 AM card, slip unconfirmed, optional Gouiri plus Kolo Muani 2-leg not logged unless confirmed):\n⏳ Amine Gouiri To Score Or Assist +105",
+     "book": "FanDuel",
+     "odds": "+105",
+     "implied": "48.8%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": "",
+     "title": "Gouiri SOA straight",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Amine Gouiri To Score Or Assist +105"
+      }
+     ]
     }
    ],
-   "day": "0-0 (1 pending)",
+   "day": "0-0 (2 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (1 pending)",
+   "net": "+0.00u (2 pending)",
    "running": "+48.08u",
    "date": "2026-12-10"
   },
@@ -18449,7 +18471,7 @@
    ],
    "units": {
     "net": "-12.92u",
-    "pending": "1 pending"
+    "pending": "2 pending"
    }
   },
   {
@@ -18550,17 +18572,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 759,
- "version": "6cbf0aa88a",
+ "ticket_count": 760,
+ "version": "e1c0fc0c51",
  "archive_sports": {},
- "live_ticket_count": 759,
+ "live_ticket_count": 760,
  "totals": {
   "grand": [
    48.08,
    288,
    397,
-   70,
-   759
+   71,
+   760
   ],
   "m2026-10": [
    14.32,
@@ -18580,8 +18602,8 @@
    -12.92,
    13,
    30,
-   1,
-   44
+   2,
+   45
   ],
   "sLadder": [
    23.69,
@@ -18644,7 +18666,7 @@
    71,
    96,
    0,
-   176
+   177
   ],
   "sWNBA": [
    -1.0,
@@ -18657,8 +18679,8 @@
    48.08,
    288,
    397,
-   70,
-   759
+   71,
+   760
   ]
  },
  "prune_cutoff": "2026-10-10",
