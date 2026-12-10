@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "288-396-1",
+   "288-397-1",
    "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "102-131"
+   "102-132"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "131-230-1",
+   "131-231-1",
    "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "74-94"
+   "74-95"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-10.92u",
-   "settled": 42,
-   "pending": 1
+   "net": "-12.92u",
+   "settled": 43,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+50.08u",
-   "settled": 274,
-   "pending": 9
+   "net": "+48.08u",
+   "settled": 275,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+50.08u",
-   "settled": 274,
-   "pending": 9
+   "net": "+48.08u",
+   "settled": 275,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 09   |   Day: 1-2 (1 pending)   |   Tony played: 1-2   |   Net +0.06u (1 pending)   |   Running +50.08u",
+   "banner": "Wednesday, Dec 09   |   Day: 1-3   |   Tony played: 1-3   |   Net -1.94u   |   Running +48.08u",
    "label": "Wednesday, Dec 09",
    "tickets": [
     {
@@ -170,37 +170,37 @@
      "date": "2026-12-09",
      "sport": "NCAAM",
      "game": "Coastal Carolina @ East Carolina 5:00 PM / Campbell @ Davidson 5:30 PM / UT Arlington @ Stephen F. Austin 5:30 PM AZ",
-     "pick": "CBB 3-leg moneyline parlay (Tony in Sal chat 3.59 PM AZ wrote 'I'm I no for 2units', then answered Sal's question card 'Which ticket is the 2 units on?' with 'CBB moneylines (+119)'; about +119 Sal's price, slip unconfirmed; at the 2u per-bet cap, not over it):\n⏳ East Carolina ML -225 vs Coastal Carolina 5.00 PM\n⏳ Davidson ML -720 vs Campbell 5.30 PM\n⏳ Stephen F. Austin ML -300 vs UT Arlington 5.30 PM",
+     "pick": "CBB 3-leg moneyline parlay (Tony in Sal chat 3.59 PM AZ wrote 'I'm I no for 2units', then answered Sal's question card 'Which ticket is the 2 units on?' with 'CBB moneylines (+119)'; about +119 Sal's price, slip unconfirmed; at the 2u per-bet cap, not over it):\n❌ East Carolina ML -225 vs Coastal Carolina 5.00 PM\n✅ Davidson ML -720 vs Campbell 5.30 PM\n✅ Stephen F. Austin ML -300 vs UT Arlington 5.30 PM",
      "book": "FanDuel",
      "odds": "+119",
      "implied": "45.7%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2,
-     "Profit (u)": "",
+     "Profit (u)": -2,
      "title": "CBB 3-leg moneyline parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "East Carolina ML -225 vs Coastal Carolina 5.00 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Davidson ML -720 vs Campbell 5.30 PM"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Stephen F. Austin ML -300 vs UT Arlington 5.30 PM"
       }
      ]
     }
    ],
-   "day": "1-2 (1 pending)",
-   "tony_played": "1-2",
-   "net": "+0.06u (1 pending)",
-   "running": "+50.08u",
+   "day": "1-3",
+   "tony_played": "1-3",
+   "net": "-1.94u",
+   "running": "+48.08u",
    "date": "2026-12-09"
   },
   {
@@ -18369,13 +18369,13 @@
    "rows": [
     [
      "All picks",
-     "13-29",
+     "13-30",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "8-15"
+     "8-16"
     ],
     [
      "Favorites",
@@ -18389,18 +18389,18 @@
     ],
     [
      "Tony played",
-     "13-29",
+     "13-30",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "8-15"
+     "8-16"
     ]
    ],
    "units": {
-    "net": "-10.92u",
-    "pending": "1 pending"
+    "net": "-12.92u",
+    "pending": ""
    }
   },
   {
@@ -18502,15 +18502,15 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 758,
- "version": "5a8e455c8e",
+ "version": "07ce42e9c2",
  "archive_sports": {},
  "live_ticket_count": 758,
  "totals": {
   "grand": [
-   50.08,
+   48.08,
    288,
-   396,
-   70,
+   397,
+   69,
    758
   ],
   "m2026-10": [
@@ -18528,10 +18528,10 @@
    307
   ],
   "m2026-12": [
-   -10.92,
+   -12.92,
    13,
-   29,
-   1,
+   30,
+   0,
    43
   ],
   "sLadder": [
@@ -18570,9 +18570,9 @@
    38
   ],
   "sNCAAM": [
-   -2.97,
+   -4.97,
    3,
-   10,
+   11,
    0,
    14
   ],
@@ -18605,10 +18605,10 @@
    2
   ],
   "y2026": [
-   50.08,
+   48.08,
    288,
-   396,
-   70,
+   397,
+   69,
    758
   ]
  },
@@ -18635,9 +18635,9 @@
      "Soccer": -8.49,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 12.38
+     "Multi": 10.38
     },
-    "total": -10.92
+    "total": -12.92
    },
    {
     "period": "November 2026",
@@ -18677,9 +18677,9 @@
      "Soccer": 19.9,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 61.05
+     "Multi": 59.05
     },
-    "total": 50.08
+    "total": 48.08
    }
   ]
  }
