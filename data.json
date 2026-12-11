@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "288-397-1",
+   "289-399-1",
    "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "102-132"
+   "103-134"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "131-231-1",
+   "132-233-1",
    "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "74-95"
+   "75-97"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-12.92u",
-   "settled": 43,
-   "pending": 3
+   "net": "-12.40u",
+   "settled": 46,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,56 +64,56 @@
   },
   {
    "period": "Year 2026",
-   "net": "+48.08u",
-   "settled": 275,
-   "pending": 11
+   "net": "+48.60u",
+   "settled": 278,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+48.08u",
-   "settled": 275,
-   "pending": 11
+   "net": "+48.60u",
+   "settled": 278,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Thursday, Dec 10   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +48.08u",
+   "banner": "Thursday, Dec 10   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.52u   |   Running +48.60u",
    "label": "Thursday, Dec 10",
    "tickets": [
     {
      "date": "2026-12-10",
      "sport": "Ladder",
      "game": "ANA @ MTL 5:00 PM / DET @ PHI 5:00 PM / EDM @ BUF 5:00 PM / NSH @ VAN 7:00 PM / OKC @ PHX 7:00 PM AZ",
-     "pick": "Day 2 Ladder (~+101 (2.008) card price from Sal's Dec 10 card, slip unconfirmed; ladder stake exempt from 2u cap):\n⏳ Cutter Gauthier 2+ Shots on Goal -1000\n⏳ Tyrese Maxey To Score 15+ Points -850\n⏳ Leon Draisaitl 2+ Shots on Goal -620\n⏳ Filip Forsberg 2+ Shots on Goal -800\n⏳ Shai Gilgeous-Alexander To Score 25+ Points -400",
+     "pick": "Day 2 Ladder (~+101 (2.008) card price from Sal's Dec 10 card, slip unconfirmed; ladder stake exempt from 2u cap):\n✅ Cutter Gauthier 2+ Shots on Goal -1000\n✅ Tyrese Maxey To Score 15+ Points -850\n✅ Leon Draisaitl 2+ Shots on Goal -620\n✅ Filip Forsberg 2+ Shots on Goal -800\n✅ Shai Gilgeous-Alexander To Score 25+ Points -400",
      "book": "FanDuel",
      "odds": "+101",
      "implied": "49.8%",
      "est": "",
-     "result": "",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": "",
+     "Profit (u)": 2.52,
      "title": "Day 2 Ladder",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Cutter Gauthier 2+ Shots on Goal -1000"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Tyrese Maxey To Score 15+ Points -850"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Leon Draisaitl 2+ Shots on Goal -620"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Filip Forsberg 2+ Shots on Goal -800"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Shai Gilgeous-Alexander To Score 25+ Points -400"
       }
      ]
@@ -122,20 +122,20 @@
      "date": "2026-12-10",
      "sport": "Soccer",
      "game": "Marseille v Celta Vigo (UEL) 10:45 AM AZ",
-     "pick": "Gouiri SOA straight (Tony 'im in for what u said' Dec 10 10.44 AM AZ in Sal's chat, +105 FanDuel card price from Sal's 10.42 AM card, slip unconfirmed, optional Gouiri plus Kolo Muani 2-leg not logged unless confirmed):\n⏳ Amine Gouiri To Score Or Assist +105",
+     "pick": "Gouiri SOA straight (Tony 'im in for what u said' Dec 10 10.44 AM AZ in Sal's chat, +105 FanDuel card price from Sal's 10.42 AM card, slip unconfirmed, optional Gouiri plus Kolo Muani 2-leg not logged unless confirmed):\n- Amine Gouiri To Score Or Assist +105",
      "book": "FanDuel",
      "odds": "+105",
      "implied": "48.8%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Gouiri SOA straight",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Amine Gouiri To Score Or Assist +105"
       }
      ]
@@ -144,29 +144,29 @@
      "date": "2026-12-10",
      "sport": "Soccer",
      "game": "Brighton v Monaco (UECL) 1:00 PM AZ",
-     "pick": "Abline SOA straight (+250 FanDuel card price, slip unconfirmed, 1 PM SOA parlay passed):\n⏳ Matthis Abline To Score Or Assist +250",
+     "pick": "Abline SOA straight (+250 FanDuel card price, slip unconfirmed, 1 PM SOA parlay passed):\n- Matthis Abline To Score Or Assist +250",
      "book": "FanDuel",
      "odds": "+250",
      "implied": "28.6%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Abline SOA straight",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Matthis Abline To Score Or Assist +250"
       }
      ]
     }
    ],
-   "day": "0-0 (3 pending)",
-   "tony_played": "0-0",
-   "net": "+0.00u (3 pending)",
-   "running": "+48.08u",
+   "day": "1-2",
+   "tony_played": "1-2",
+   "net": "+0.52u",
+   "running": "+48.60u",
    "date": "2026-12-10"
   },
   {
@@ -18462,13 +18462,13 @@
    "rows": [
     [
      "All picks",
-     "13-30",
+     "14-32",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "8-16"
+     "9-18"
     ],
     [
      "Favorites",
@@ -18482,18 +18482,18 @@
     ],
     [
      "Tony played",
-     "13-30",
+     "14-32",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "8-16"
+     "9-18"
     ]
    ],
    "units": {
-    "net": "-12.92u",
-    "pending": "3 pending"
+    "net": "-12.40u",
+    "pending": ""
    }
   },
   {
@@ -18595,15 +18595,15 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 761,
- "version": "a28bd806a8",
+ "version": "c2426d7baf",
  "archive_sports": {},
  "live_ticket_count": 761,
  "totals": {
   "grand": [
-   48.08,
-   288,
-   397,
-   72,
+   48.6,
+   289,
+   399,
+   69,
    761
   ],
   "m2026-10": [
@@ -18621,15 +18621,15 @@
    307
   ],
   "m2026-12": [
-   -12.92,
-   13,
-   30,
-   3,
+   -12.4,
+   14,
+   32,
+   0,
    46
   ],
   "sLadder": [
-   23.69,
-   25,
+   26.21,
+   26,
    17,
    0,
    44
@@ -18684,9 +18684,9 @@
    132
   ],
   "sSoccer": [
-   19.9,
+   17.9,
    71,
-   96,
+   98,
    0,
    178
   ],
@@ -18698,10 +18698,10 @@
    2
   ],
   "y2026": [
-   48.08,
-   288,
-   397,
-   72,
+   48.6,
+   289,
+   399,
+   69,
    761
   ]
  },
@@ -18725,12 +18725,12 @@
      "NHL": -1.96,
      "NBA": -7.34,
      "WNBA": 0,
-     "Soccer": -8.49,
+     "Soccer": -10.49,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 10.38
+     "Multi": 12.9
     },
-    "total": -12.92
+    "total": -12.4
    },
    {
     "period": "November 2026",
@@ -18767,12 +18767,12 @@
      "NHL": -7.39,
      "NBA": -15.97,
      "WNBA": -1.0,
-     "Soccer": 19.9,
+     "Soccer": 17.9,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 59.05
+     "Multi": 61.57
     },
-    "total": 48.08
+    "total": 48.6
    }
   ]
  }
