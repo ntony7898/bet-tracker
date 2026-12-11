@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-12.40u",
    "settled": 46,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,65 @@
    "period": "Year 2026",
    "net": "+48.60u",
    "settled": 278,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+48.60u",
    "settled": 278,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Friday, Dec 11   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +48.60u",
+   "label": "Friday, Dec 11",
+   "tickets": [
+    {
+     "date": "2026-12-11",
+     "sport": "Ladder",
+     "game": "NYR @ DET 5:00 PM / NYI @ CAR 5:00 PM / CGY @ PHI 5:00 PM / BOS @ SAS 6:00 PM / LA @ SJ 8:00 PM AZ",
+     "pick": "Day 3 Ladder (~+109 (2.094) calculated by Sal from morning prices with Tatum moved to 17.5, slip unconfirmed; ladder stake exempt from 2u cap):\n⏳ Alex DeBrincat 2+ Shots on Goal -850\n⏳ Anthony Jarvis 2+ Shots on Goal -360\n⏳ Travis Konecny 1+ Shots on Goal -1050\n⏳ Jayson Tatum Alt Points Over 17.5 -1000\n⏳ Alex Laferriere 2+ Shots on Goal -460",
+     "book": "FanDuel",
+     "odds": "+109",
+     "implied": "47.8%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Day 3 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Alex DeBrincat 2+ Shots on Goal -850"
+      },
+      {
+       "mark": "pending",
+       "text": "Anthony Jarvis 2+ Shots on Goal -360"
+      },
+      {
+       "mark": "pending",
+       "text": "Travis Konecny 1+ Shots on Goal -1050"
+      },
+      {
+       "mark": "pending",
+       "text": "Jayson Tatum Alt Points Over 17.5 -1000"
+      },
+      {
+       "mark": "pending",
+       "text": "Alex Laferriere 2+ Shots on Goal -460"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+48.60u",
+   "date": "2026-12-11"
+  },
   {
    "banner": "Thursday, Dec 10   |   Day: 1-2   |   Tony played: 1-2   |   Net +0.52u   |   Running +48.60u",
    "label": "Thursday, Dec 10",
@@ -18493,7 +18542,7 @@
    ],
    "units": {
     "net": "-12.40u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -18594,17 +18643,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 761,
- "version": "c2426d7baf",
+ "ticket_count": 762,
+ "version": "101e53d7fe",
  "archive_sports": {},
- "live_ticket_count": 761,
+ "live_ticket_count": 762,
  "totals": {
   "grand": [
    48.6,
    289,
    399,
-   69,
-   761
+   70,
+   762
   ],
   "m2026-10": [
    14.32,
@@ -18624,15 +18673,15 @@
    -12.4,
    14,
    32,
-   0,
-   46
+   1,
+   47
   ],
   "sLadder": [
    26.21,
    26,
    17,
    0,
-   44
+   45
   ],
   "sMLB": [
    0.0,
@@ -18701,11 +18750,11 @@
    48.6,
    289,
    399,
-   69,
-   761
+   70,
+   762
   ]
  },
- "prune_cutoff": "2026-10-10",
+ "prune_cutoff": "2026-10-11",
  "units_by_sport": {
   "sports": [
    "NFL",
