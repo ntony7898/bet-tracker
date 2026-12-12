@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-14.90u",
    "settled": 47,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,65 @@
    "period": "Year 2026",
    "net": "+46.10u",
    "settled": 279,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+46.10u",
    "settled": 279,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Dec 12   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +46.10u",
+   "label": "Saturday, Dec 12",
+   "tickets": [
+    {
+     "date": "2026-12-12",
+     "sport": "Ladder",
+     "game": "WPG @ MIN 1:30 PM / EDM @ OTT 5:00 PM / GS @ CLE 6:00 PM / STL @ DAL 6:00 PM / NY @ MIA 6:30 PM AZ",
+     "pick": "Day 1 Ladder (~+113 (2.133) calculated by Sal from 8.05 AM FanDuel prices, slip unconfirmed; double the usual 2.5u ladder stake, ladder stake exempt from 2u cap):\n⏳ Kyle Connor 2+ Shots on Goal -700\n⏳ Leon Draisaitl 2+ Shots on Goal -560\n⏳ Donovan Mitchell To Score 15+ Points -1100\n⏳ Wyatt Johnston 2+ Shots on Goal -370\n⏳ Giannis Antetokounmpo To Score 20+ Points -700",
+     "book": "FanDuel",
+     "odds": "+113",
+     "implied": "46.9%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": "",
+     "title": "Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Kyle Connor 2+ Shots on Goal -700"
+      },
+      {
+       "mark": "pending",
+       "text": "Leon Draisaitl 2+ Shots on Goal -560"
+      },
+      {
+       "mark": "pending",
+       "text": "Donovan Mitchell To Score 15+ Points -1100"
+      },
+      {
+       "mark": "pending",
+       "text": "Wyatt Johnston 2+ Shots on Goal -370"
+      },
+      {
+       "mark": "pending",
+       "text": "Giannis Antetokounmpo To Score 20+ Points -700"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+46.10u",
+   "date": "2026-12-12"
+  },
   {
    "banner": "Friday, Dec 11   |   Day: 0-1   |   Tony played: 0-1   |   Net -2.50u   |   Running +46.10u",
    "label": "Friday, Dec 11",
@@ -18542,7 +18591,7 @@
    ],
    "units": {
     "net": "-14.90u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -18643,17 +18692,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 762,
- "version": "c159938b21",
+ "ticket_count": 763,
+ "version": "9cc51da669",
  "archive_sports": {},
- "live_ticket_count": 762,
+ "live_ticket_count": 763,
  "totals": {
   "grand": [
    46.1,
    289,
    400,
-   69,
-   762
+   70,
+   763
   ],
   "m2026-10": [
    14.32,
@@ -18673,15 +18722,15 @@
    -14.9,
    14,
    33,
-   0,
-   47
+   1,
+   48
   ],
   "sLadder": [
    23.71,
    26,
    18,
    0,
-   45
+   46
   ],
   "sMLB": [
    0.0,
@@ -18750,11 +18799,11 @@
    46.1,
    289,
    400,
-   69,
-   762
+   70,
+   763
   ]
  },
- "prune_cutoff": "2026-10-11",
+ "prune_cutoff": "2026-10-12",
  "units_by_sport": {
   "sports": [
    "NFL",
