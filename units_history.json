@@ -1,4 +1,41 @@
 {
  "note": "Baked-in totals of pruned days. NEVER delete this file.",
- "days": {}
+ "days": {
+  "2026-10-13": {
+   "banner": "Tuesday, Oct 13   |   Day: 7-6 (1 pending)   |   Tony played: 0-0",
+   "units": 0.0,
+   "W": 7,
+   "L": 6,
+   "void": 1,
+   "pending": 0,
+   "tickets": 14,
+   "sports": {
+    "MLB": {
+     "units": 0.0,
+     "W": 2,
+     "L": 3,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 5
+    },
+    "NHL": {
+     "units": 0.0,
+     "W": 3,
+     "L": 0,
+     "void": 1,
+     "hasu": 0,
+     "tickets": 4
+    },
+    "Soccer": {
+     "units": 0.0,
+     "W": 2,
+     "L": 3,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 5
+    }
+   }
+  }
+ },
+ "updated": "2026-12-14T05:11:56-07:00"
 }
