@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "290-400-1",
+   "290-401-1",
    "46-76",
    "48-62",
    "11-10",
    "12-17",
    "69-100-1",
-   "104-135"
+   "104-136"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "133-234-1",
+   "133-235-1",
    "19-52",
    "14-27",
    "0-0",
    "9-13",
    "15-44-1",
-   "76-98"
+   "76-99"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-9.25u",
-   "settled": 48,
+   "net": "-14.25u",
+   "settled": 49,
    "pending": 0
   },
   {
@@ -64,18 +64,67 @@
   },
   {
    "period": "Year 2026",
-   "net": "+51.75u",
-   "settled": 280,
+   "net": "+46.75u",
+   "settled": 281,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+51.75u",
-   "settled": 280,
+   "net": "+46.75u",
+   "settled": 281,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Sunday, Dec 13   |   Day: 0-1   |   Tony played: 0-1   |   Net -5.00u   |   Running +46.75u",
+   "label": "Sunday, Dec 13",
+   "tickets": [
+    {
+     "date": "2026-12-13",
+     "sport": "Ladder",
+     "game": "NO @ CAR 11:00 AM / ATL @ CLE 11:00 AM / TOR @ OKC 1:30 PM / BUF @ GB 6:20 PM / NO @ SAC 7:00 PM AZ",
+     "pick": "Day 2 Ladder (Sal confirmed it is the ladder, ~+103 (2.031) calculated by Sal from 8.18 AM FanDuel prices, slip unconfirmed and two legs kicked off at 11.00 AM; ladder stake exempt from 2u cap):\n✅ Chuba Hubbard 50+ Rushing Yards -800\n❌ Bijan Robinson 50+ Rushing Yards -700\n✅ Shai Gilgeous-Alexander To Score 25+ Points -400\n✅ James Cook 60+ Rushing Yards -600\n✅ Zion Williamson To Score 15+ Points -1200",
+     "book": "FanDuel",
+     "odds": "+103",
+     "implied": "49.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": -5,
+     "title": "Day 2 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Chuba Hubbard 50+ Rushing Yards -800"
+      },
+      {
+       "mark": "miss",
+       "text": "Bijan Robinson 50+ Rushing Yards -700"
+      },
+      {
+       "mark": "hit",
+       "text": "Shai Gilgeous-Alexander To Score 25+ Points -400"
+      },
+      {
+       "mark": "hit",
+       "text": "James Cook 60+ Rushing Yards -600"
+      },
+      {
+       "mark": "hit",
+       "text": "Zion Williamson To Score 15+ Points -1200"
+      }
+     ]
+    }
+   ],
+   "day": "0-1",
+   "tony_played": "0-1",
+   "net": "-5.00u",
+   "running": "+46.75u",
+   "date": "2026-12-13"
+  },
   {
    "banner": "Saturday, Dec 12   |   Day: 1-0   |   Tony played: 1-0   |   Net +5.65u   |   Running +51.75u",
    "label": "Saturday, Dec 12",
@@ -18560,13 +18609,13 @@
    "rows": [
     [
      "All picks",
-     "15-33",
+     "15-34",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "10-19"
+     "10-20"
     ],
     [
      "Favorites",
@@ -18580,17 +18629,17 @@
     ],
     [
      "Tony played",
-     "15-33",
+     "15-34",
      "1-3",
      "1-4",
      "0-0",
      "1-0",
      "2-7",
-     "10-19"
+     "10-20"
     ]
    ],
    "units": {
-    "net": "-9.25u",
+    "net": "-14.25u",
     "pending": ""
    }
   },
@@ -18692,17 +18741,17 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 763,
- "version": "4f587e7d71",
+ "ticket_count": 764,
+ "version": "94e5607f98",
  "archive_sports": {},
- "live_ticket_count": 763,
+ "live_ticket_count": 764,
  "totals": {
   "grand": [
-   51.75,
+   46.75,
    290,
-   400,
+   401,
    69,
-   763
+   764
   ],
   "m2026-10": [
    14.32,
@@ -18719,18 +18768,18 @@
    307
   ],
   "m2026-12": [
-   -9.25,
+   -14.25,
    15,
-   33,
+   34,
    0,
-   48
+   49
   ],
   "sLadder": [
-   29.36,
+   24.36,
    27,
-   18,
+   19,
    0,
-   46
+   47
   ],
   "sMLB": [
    0.0,
@@ -18796,11 +18845,11 @@
    2
   ],
   "y2026": [
-   51.75,
+   46.75,
    290,
-   400,
+   401,
    69,
-   763
+   764
   ]
  },
  "prune_cutoff": "2026-10-13",
@@ -18826,9 +18875,9 @@
      "Soccer": -10.49,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 16.05
+     "Multi": 11.05
     },
-    "total": -9.25
+    "total": -14.25
    },
    {
     "period": "November 2026",
@@ -18868,9 +18917,9 @@
      "Soccer": 17.9,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 64.72
+     "Multi": 59.72
     },
-    "total": 51.75
+    "total": 46.75
    }
   ]
  }
