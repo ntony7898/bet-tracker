@@ -14,41 +14,41 @@
  "records": [
   [
    "All picks",
-   "295-401-1",
+   "295-404-1",
    "46-76",
    "49-62",
    "11-10",
    "12-17",
-   "70-100-1",
+   "70-103-1",
    "107-136"
   ],
   [
    "Favorites",
-   "47-34",
+   "47-35",
    "5-6",
    "8-7",
    "0-0",
    "4-3",
-   "15-6",
+   "15-7",
    "15-12"
   ],
   [
    "Tony played",
-   "138-235-1",
+   "138-238-1",
    "19-52",
    "15-27",
    "0-0",
    "9-13",
-   "16-44-1",
+   "16-47-1",
    "79-99"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-1.14u",
-   "settled": 54,
-   "pending": 3
+   "net": "-4.14u",
+   "settled": 57,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+59.86u",
-   "settled": 286,
-   "pending": 11
+   "net": "+56.86u",
+   "settled": 289,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+59.86u",
-   "settled": 286,
-   "pending": 11
+   "net": "+56.86u",
+   "settled": 289,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Tuesday, Dec 15   |   Day: 3-0 (3 pending)   |   Tony played: 3-0   |   Net +10.14u (3 pending)   |   Running +59.86u",
+   "banner": "Tuesday, Dec 15   |   Day: 3-3   |   Tony played: 3-3   |   Net +7.14u   |   Running +56.86u",
    "label": "Tuesday, Dec 15",
    "tickets": [
     {
@@ -119,11 +119,11 @@
      "odds": "+118",
      "implied": "45.9%",
      "est": "59.0%",
-     "result": "",
+     "result": "L",
      "favorite": "Y",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Braun assists straight (Tony 'one unit on both favorites' Dec 15 8.35 AM AZ in Sal's chat, +118 FanDuel card price from Sal's 8.30 AM card, slip unconfirmed): Christian Braun Over 2.5 Assists +118",
      "legs": []
     },
@@ -148,16 +148,16 @@
      "date": "2026-12-15",
      "sport": "NBA",
      "game": "SA @ CLE 6:00 PM / DEN @ POR 9:00 PM AZ",
-     "pick": "Ticket B 4-leg parlay (~+460 multiplied out by Sal from FanDuel 4.34 PM prices, slip unconfirmed, Sal suggested 0.5u, correlated with Wemby ladder leg (SA @ CLE) and Braun assists (DEN @ POR)):\n✅ James Harden 2+ Threes -265\n✅ Stephon Castle 2+ Threes -192\n⏳ Deni Avdija 20+ Points -400\n⏳ Nikola Jokic 10+ Assists +114",
+     "pick": "Ticket B 4-leg parlay (~+460 multiplied out by Sal from FanDuel 4.34 PM prices, slip unconfirmed, Sal suggested 0.5u, correlated with Wemby ladder leg (SA @ CLE) and Braun assists (DEN @ POR)):\n✅ James Harden 2+ Threes -265\n✅ Stephon Castle 2+ Threes -192\n✅ Deni Avdija 20+ Points -400\n❌ Nikola Jokic 10+ Assists +114",
      "book": "FanDuel",
      "odds": "+460",
      "implied": "17.9%",
      "est": "29.0%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Ticket B 4-leg parlay",
      "legs": [
       {
@@ -169,11 +169,11 @@
        "text": "Stephon Castle 2+ Threes -192"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Deni Avdija 20+ Points -400"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Nikola Jokic 10+ Assists +114"
       }
      ]
@@ -208,33 +208,33 @@
      "date": "2026-12-15",
      "sport": "NBA",
      "game": "DEN @ POR 9:00 PM AZ",
-     "pick": "Ticket D SGP (Tony 'I did one unit' 8.58 PM and '172' 9.00 PM AZ Dec 15 in Sal's chat, +172 FanDuel slip price per Tony, Sal suggested 0.5u or pass, Cissoko leg cut before lock, correlated with Ticket B (same Avdija and Jokic legs) and Braun assists (same game)):\n⏳ Deni Avdija 20+ Points -390\n⏳ Nikola Jokic 10+ Assists +116",
+     "pick": "Ticket D SGP (Tony 'I did one unit' 8.58 PM and '172' 9.00 PM AZ Dec 15 in Sal's chat, +172 FanDuel slip price per Tony, Sal suggested 0.5u or pass, Cissoko leg cut before lock, correlated with Ticket B (same Avdija and Jokic legs) and Braun assists (same game)):\n✅ Deni Avdija 20+ Points -390\n❌ Nikola Jokic 10+ Assists +116",
      "book": "FanDuel",
      "odds": "+172",
      "implied": "36.8%",
      "est": "45.4%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "Ticket D SGP",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Deni Avdija 20+ Points -390"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Nikola Jokic 10+ Assists +116"
       }
      ]
     }
    ],
-   "day": "3-0 (3 pending)",
-   "tony_played": "3-0",
-   "net": "+10.14u (3 pending)",
-   "running": "+59.86u",
+   "day": "3-3",
+   "tony_played": "3-3",
+   "net": "+7.14u",
+   "running": "+56.86u",
    "date": "2026-12-15"
   },
   {
@@ -18327,149 +18327,10 @@
    "date": "2026-10-16"
   },
   {
+   "date": "2026-10-15",
    "banner": "Thursday, Oct 15   |   Day: 5-3   |   Tony played: 0-0",
-   "label": "Thursday, Oct 15",
-   "tickets": [
-    {
-     "date": "2026-10-15",
-     "sport": "MLB",
-     "game": "ALCS G3 TB-CLE",
-     "pick": "CLE ML",
-     "book": "",
-     "odds": "-130",
-     "implied": "57",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "CLE ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "NFL",
-     "game": "SEA @ DEN",
-     "pick": "Under 40.5",
-     "book": "",
-     "odds": "-102",
-     "implied": "50",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 40.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "NHL",
-     "game": "BUF-TOR",
-     "pick": "Under 6.5",
-     "book": "",
-     "odds": "+102",
-     "implied": "50",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 6.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "Soccer",
-     "game": "Salzburg-Milan",
-     "pick": "Milan ML",
-     "book": "",
-     "odds": "-115",
-     "implied": "53",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Milan ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "NHL",
-     "game": "UTA-EDM",
-     "pick": "McDavid o1.5 pts",
-     "book": "",
-     "odds": "-130",
-     "implied": "57",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "McDavid o1.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "MLB",
-     "game": "ALCS G3 TB-CLE",
-     "pick": "Gavin Williams o6.5 K",
-     "book": "",
-     "odds": "-102",
-     "implied": "50",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Gavin Williams o6.5 K",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "NFL",
-     "game": "SEA @ DEN",
-     "pick": "Smith-Njigba o91.5 rec yds",
-     "book": "FD",
-     "odds": "-114",
-     "implied": "53",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Smith-Njigba o91.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-15",
-     "sport": "NHL",
-     "game": "BUF-TOR",
-     "pick": "Matthews o1.5 pts",
-     "book": "",
-     "odds": "+175",
-     "implied": "36",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Matthews o1.5 pts",
-     "legs": []
-    }
-   ],
-   "day": "5-3",
-   "tony_played": "0-0",
-   "date": "2026-10-15"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-14",
@@ -18499,38 +18360,38 @@
    "rows": [
     [
      "All picks",
-     "20-34",
+     "20-37",
      "1-3",
      "2-4",
      "0-0",
      "1-0",
-     "3-7",
+     "3-10",
      "13-20"
     ],
     [
      "Favorites",
-     "3-8",
+     "3-9",
      "1-1",
      "1-2",
      "0-0",
      "1-0",
-     "0-2",
+     "0-3",
      "0-3"
     ],
     [
      "Tony played",
-     "20-34",
+     "20-37",
      "1-3",
      "2-4",
      "0-0",
      "1-0",
-     "3-7",
+     "3-10",
      "13-20"
     ]
    ],
    "units": {
-    "net": "-1.14u",
-    "pending": "3 pending"
+    "net": "-4.14u",
+    "pending": ""
    }
   },
   {
@@ -18632,40 +18493,48 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 772,
- "version": "8753a86f2c",
+ "version": "672202db2d",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
-   "W": 2,
+   "W": 4,
    "L": 3,
    "v": 0,
-   "n": 5,
+   "n": 7,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
    "W": 5,
-   "L": 1,
+   "L": 4,
    "v": 1,
-   "n": 7,
+   "n": 10,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 3,
+   "W": 4,
    "L": 4,
    "v": 0,
-   "n": 7,
+   "n": 8,
+   "h": 0
+  },
+  "NFL": {
+   "u": 0.0,
+   "W": 2,
+   "L": 0,
+   "v": 0,
+   "n": 2,
    "h": 0
   }
  },
- "live_ticket_count": 753,
+ "live_ticket_count": 745,
  "totals": {
   "grand": [
-   59.86,
+   56.86,
    295,
-   401,
-   72,
+   404,
+   69,
    772
   ],
   "m2026-10": [
@@ -18683,10 +18552,10 @@
    307
   ],
   "m2026-12": [
-   -1.14,
+   -4.14,
    20,
-   34,
-   3,
+   37,
+   0,
    57
   ],
   "sLadder": [
@@ -18711,9 +18580,9 @@
    10
   ],
   "sNBA": [
-   -11.32,
+   -14.32,
    70,
-   99,
+   102,
    0,
    197
   ],
@@ -18760,14 +18629,14 @@
    2
   ],
   "y2026": [
-   59.86,
+   56.86,
    295,
-   401,
-   72,
+   404,
+   69,
    772
   ]
  },
- "prune_cutoff": "2026-10-15",
+ "prune_cutoff": "2026-10-16",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18785,14 +18654,14 @@
     "units": {
      "NFL": -6.13,
      "NHL": -1.06,
-     "NBA": -2.69,
+     "NBA": -5.69,
      "WNBA": 0,
      "Soccer": -9.62,
      "NCAAF": 0.62,
      "MLB": 0,
      "Multi": 17.74
     },
-    "total": -1.14
+    "total": -4.14
    },
    {
     "period": "November 2026",
@@ -18827,14 +18696,14 @@
     "units": {
      "NFL": -5.68,
      "NHL": -6.49,
-     "NBA": -11.32,
+     "NBA": -14.32,
      "WNBA": -1.0,
      "Soccer": 18.77,
      "NCAAF": -0.83,
      "MLB": 0,
      "Multi": 66.41
     },
-    "total": 59.86
+    "total": 56.86
    }
   ]
  }
