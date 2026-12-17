@@ -14,40 +14,40 @@
  "records": [
   [
    "All picks",
-   "295-404-1",
+   "298-408-1",
    "46-76",
-   "49-62",
+   "49-63",
    "11-10",
    "12-17",
-   "70-103-1",
-   "107-136"
+   "72-105-1",
+   "108-137"
   ],
   [
    "Favorites",
-   "47-35",
+   "48-35",
    "5-6",
    "8-7",
    "0-0",
    "4-3",
-   "15-7",
+   "16-7",
    "15-12"
   ],
   [
    "Tony played",
-   "138-238-1",
+   "141-242-1",
    "19-52",
-   "15-27",
+   "15-28",
    "0-0",
    "9-13",
-   "16-47-1",
-   "79-99"
+   "18-49-1",
+   "80-100"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-4.14u",
-   "settled": 57,
+   "net": "-1.55u",
+   "settled": 64,
    "pending": 0
   },
   {
@@ -64,18 +64,265 @@
   },
   {
    "period": "Year 2026",
-   "net": "+56.86u",
-   "settled": 289,
+   "net": "+59.45u",
+   "settled": 296,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+56.86u",
-   "settled": 289,
+   "net": "+59.45u",
+   "settled": 296,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Wednesday, Dec 16   |   Day: 3-4   |   Tony played: 3-4   |   Net +2.59u   |   Running +59.45u",
+   "label": "Wednesday, Dec 16",
+   "tickets": [
+    {
+     "date": "2026-12-16",
+     "sport": "NBA",
+     "game": "NY @ NO 6:00 PM AZ",
+     "pick": "Zion points straight (Tony 'I took ur zion straight for 1 unit' Dec 16 10.50 AM AZ in Sal's chat, -118 FanDuel card price from Sal's 8.15 AM card, slip unconfirmed): Zion Williamson Over 20.5 Points -118",
+     "book": "FanDuel",
+     "odds": "-118",
+     "implied": "54.1%",
+     "est": "68.0%",
+     "result": "W",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.85,
+     "title": "Zion points straight (Tony 'I took ur zion straight for 1 unit' Dec 16 10.50 AM AZ in Sal's chat, -118 FanDuel card price from Sal's 8.15 AM card, slip unconfirmed): Zion Williamson Over 20.5 Points -118",
+     "legs": []
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "Soccer",
+     "game": "SUN @ CRY 12:30 PM / BOU @ LIV 1:00 PM AZ (Carabao Cup)",
+     "pick": "Carabao Cup 3-leg SGP+ (Tony 'i added evanilson soa' 12.12 PM and '+406' '1 unit' 12.13 PM AZ Dec 16 in Sal's chat, +406 FanDuel slip price per Tony, Sal suggested 0.25u-0.5u action size, SGP legs Bournemouth And Draw and Evanilson SOA are correlated in BOU @ LIV):\n✅ Under 2.5 Goals +104\n❌ Double Chance Bournemouth And Draw -145\n❌ Evanilson To Score Or Assist -120",
+     "book": "FanDuel",
+     "odds": "+406",
+     "implied": "19.8%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Carabao Cup 3-leg SGP+",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Under 2.5 Goals +104"
+      },
+      {
+       "mark": "miss",
+       "text": "Double Chance Bournemouth And Draw -145"
+      },
+      {
+       "mark": "miss",
+       "text": "Evanilson To Score Or Assist -120"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "NBA",
+     "game": "LAC @ CHA 5:00 PM / PHX @ DET 5:00 PM / GS @ IND 5:00 PM / CLE @ ORL 5:00 PM / DAL @ BKN 5:30 PM / SA @ TOR 5:30 PM AZ",
+     "pick": "Ticket B 6-leg parlay (Tony 'Both for one unit' Dec 16 4.49 PM AZ in Sal's chat, ~+456 multiplied out by Sal from FanDuel prices, slip unconfirmed, Sal suggested 0.5u, shares Robinson Lendeborg Randle and Barnes legs with Ticket A):\n❌ Grayson Allen 2+ Threes -280\n✅ Duncan Robinson 10+ Points -500\n❌ Yaxel Lendeborg 6+ Rebounds -340\n✅ James Harden 2+ Threes -320\n✅ Julius Randle 25+ Pts\n- Reb -250\n❌ Scottie Barnes 30+ Pts\n- Ast -230",
+     "book": "FanDuel",
+     "odds": "+456",
+     "implied": "18.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Ticket B 6-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Grayson Allen 2+ Threes -280"
+      },
+      {
+       "mark": "hit",
+       "text": "Duncan Robinson 10+ Points -500"
+      },
+      {
+       "mark": "miss",
+       "text": "Yaxel Lendeborg 6+ Rebounds -340"
+      },
+      {
+       "mark": "hit",
+       "text": "James Harden 2+ Threes -320"
+      },
+      {
+       "mark": "hit",
+       "text": "Julius Randle 25+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb -250"
+      },
+      {
+       "mark": "miss",
+       "text": "Scottie Barnes 30+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Ast -230"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "NBA",
+     "game": "LAC @ CHA 5:00 PM / PHX @ DET 5:00 PM / GS @ IND 5:00 PM / CLE @ ORL 5:00 PM / DAL @ BKN 5:30 PM / SA @ TOR 5:30 PM / MIL @ HOU 6:30 PM AZ",
+     "pick": "Ticket A 7-leg parlay (Tony 'Both for one unit' Dec 16 4.49 PM AZ in Sal's chat, ~+448 multiplied out by Sal from FanDuel prices, slip unconfirmed, Sal verdict pass so Tony's own call, shares Robinson Lendeborg Randle and Barnes legs with Ticket B):\n✅ Moussa Diabate 10+ Reb\n- Ast -400\n✅ Duncan Robinson 10+ Points -500\n❌ Yaxel Lendeborg 6+ Rebounds -340\n✅ Wendell Carter Jr. 6+ Rebounds -520\n✅ Julius Randle 25+ Pts\n- Reb -250\n❌ Scottie Barnes 30+ Pts\n- Ast -230\n✅ Jabari Smith Jr. 15+ Pts\n- Reb -560",
+     "book": "FanDuel",
+     "odds": "+448",
+     "implied": "18.2%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Ticket A 7-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Moussa Diabate 10+ Reb"
+      },
+      {
+       "mark": "none",
+       "text": "Ast -400"
+      },
+      {
+       "mark": "hit",
+       "text": "Duncan Robinson 10+ Points -500"
+      },
+      {
+       "mark": "miss",
+       "text": "Yaxel Lendeborg 6+ Rebounds -340"
+      },
+      {
+       "mark": "hit",
+       "text": "Wendell Carter Jr. 6+ Rebounds -520"
+      },
+      {
+       "mark": "hit",
+       "text": "Julius Randle 25+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb -250"
+      },
+      {
+       "mark": "miss",
+       "text": "Scottie Barnes 30+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Ast -230"
+      },
+      {
+       "mark": "hit",
+       "text": "Jabari Smith Jr. 15+ Pts"
+      },
+      {
+       "mark": "none",
+       "text": "Reb -560"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "NHL",
+     "game": "NYI @ COL 7:00 PM / VAN @ ANA 7:00 PM / SJ @ VGK 8:00 PM AZ",
+     "pick": "NHL 3-leg parlay (Tony '1 unit' Dec 16 6.44 PM AZ in Sal's chat replying to Sal's 6.39 PM card, ~+411 FanDuel card price, slip unconfirmed, Sal suggested 0.5u, Lehkonen shares COL game with ladder Makar leg per Sal and Stenberg plays on Celebrini line):\n✅ Artturi Lehkonen 2+ Shots on Goal -240\n❌ Linus Karlsson 2+ Shots on Goal +108\n✅ Ivar Stenberg 1+ Point -136",
+     "book": "FanDuel",
+     "odds": "+411",
+     "implied": "19.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NHL 3-leg parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Artturi Lehkonen 2+ Shots on Goal -240"
+      },
+      {
+       "mark": "miss",
+       "text": "Linus Karlsson 2+ Shots on Goal +108"
+      },
+      {
+       "mark": "hit",
+       "text": "Ivar Stenberg 1+ Point -136"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "NBA",
+     "game": "SA @ TOR 5:30 PM AZ (live at halftime)",
+     "pick": "Spurs live spread straight (Tony '1 unit on spurs' Dec 16 6.45 PM AZ in Sal's chat, -108 FanDuel live price from Sal's 6.42 PM halftime card with SA up 56-50 and live fill unconfirmed, Sal suggested 0.5u, same game as Barnes 30+ Pts + Ast on Tickets A and B and works against them): San Antonio Spurs -6.5 full game -108",
+     "book": "FanDuel",
+     "odds": "-108",
+     "implied": "51.9%",
+     "est": "58.0%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.93,
+     "title": "Spurs live spread straight (Tony '1 unit on spurs' Dec 16 6.45 PM AZ in Sal's chat, -108 FanDuel live price from Sal's 6.42 PM halftime card with SA up 56-50 and live fill unconfirmed, Sal suggested 0.5u, same game as Barnes 30+ Pts + Ast on Tickets A and B and works against them): San Antonio Spurs -6.5 full game -108",
+     "legs": []
+    },
+    {
+     "date": "2026-12-16",
+     "sport": "Ladder",
+     "game": "SA @ TOR 5:30 PM / NYI @ COL 7:00 PM / SJ @ VGK 8:00 PM AZ",
+     "pick": "Day 3 Ladder (~-104 FanDuel card price per Sal, slip built pregame but confirmed after SA @ TOR tip so placement time and price unconfirmed, ladder stake exempt from 2u cap, Makar shares COL game with NHL parlay Lehkonen leg and Celebrini shares SJ line with Stenberg leg):\n✅ Stephon Castle To Score 15+ Points -265\n✅ Cale Makar 2+ Shots on Goal -520\n✅ Macklin Celebrini 2+ Shots on Goal -520",
+     "book": "FanDuel",
+     "odds": "-104",
+     "implied": "51.0%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": 4.81,
+     "title": "Day 3 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Stephon Castle To Score 15+ Points -265"
+      },
+      {
+       "mark": "hit",
+       "text": "Cale Makar 2+ Shots on Goal -520"
+      },
+      {
+       "mark": "hit",
+       "text": "Macklin Celebrini 2+ Shots on Goal -520"
+      }
+     ]
+    }
+   ],
+   "day": "3-4",
+   "tony_played": "3-4",
+   "net": "+2.59u",
+   "running": "+59.45u",
+   "date": "2026-12-16"
+  },
   {
    "banner": "Tuesday, Dec 15   |   Day: 3-3   |   Tony played: 3-3   |   Net +7.14u   |   Running +56.86u",
    "label": "Tuesday, Dec 15",
@@ -18360,37 +18607,37 @@
    "rows": [
     [
      "All picks",
-     "20-37",
+     "23-41",
      "1-3",
-     "2-4",
+     "2-5",
      "0-0",
      "1-0",
-     "3-10",
-     "13-20"
+     "5-12",
+     "14-21"
     ],
     [
      "Favorites",
-     "3-9",
+     "4-9",
      "1-1",
      "1-2",
      "0-0",
      "1-0",
-     "0-3",
+     "1-3",
      "0-3"
     ],
     [
      "Tony played",
-     "20-37",
+     "23-41",
      "1-3",
-     "2-4",
+     "2-5",
      "0-0",
      "1-0",
-     "3-10",
-     "13-20"
+     "5-12",
+     "14-21"
     ]
    ],
    "units": {
-    "net": "-4.14u",
+    "net": "-1.55u",
     "pending": ""
    }
   },
@@ -18492,8 +18739,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 772,
- "version": "672202db2d",
+ "ticket_count": 779,
+ "version": "92016b8056",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -18528,14 +18775,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 745,
+ "live_ticket_count": 752,
  "totals": {
   "grand": [
-   56.86,
-   295,
-   404,
+   59.45,
+   298,
+   408,
    69,
-   772
+   779
   ],
   "m2026-10": [
    14.32,
@@ -18552,18 +18799,18 @@
    307
   ],
   "m2026-12": [
-   -4.14,
-   20,
-   37,
+   -1.55,
+   23,
+   41,
    0,
-   57
+   64
   ],
   "sLadder": [
-   31.05,
-   29,
+   35.86,
+   30,
    19,
    0,
-   49
+   50
   ],
   "sMLB": [
    0.0,
@@ -18580,11 +18827,11 @@
    10
   ],
   "sNBA": [
-   -14.32,
-   70,
-   102,
+   -14.54,
+   72,
+   104,
    0,
-   197
+   201
   ],
   "sNCAAF": [
    -0.83,
@@ -18608,18 +18855,18 @@
    128
   ],
   "sNHL": [
-   -6.49,
+   -7.49,
    49,
-   62,
+   63,
    0,
-   133
+   134
   ],
   "sSoccer": [
-   18.77,
+   17.77,
    72,
-   98,
+   99,
    0,
-   179
+   180
   ],
   "sWNBA": [
    -1.0,
@@ -18629,11 +18876,11 @@
    2
   ],
   "y2026": [
-   56.86,
-   295,
-   404,
+   59.45,
+   298,
+   408,
    69,
-   772
+   779
   ]
  },
  "prune_cutoff": "2026-10-16",
@@ -18653,15 +18900,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -6.13,
-     "NHL": -1.06,
-     "NBA": -5.69,
+     "NHL": -2.06,
+     "NBA": -5.91,
      "WNBA": 0,
-     "Soccer": -9.62,
+     "Soccer": -10.62,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 17.74
+     "Multi": 22.55
     },
-    "total": -4.14
+    "total": -1.55
    },
    {
     "period": "November 2026",
@@ -18695,15 +18942,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -5.68,
-     "NHL": -6.49,
-     "NBA": -14.32,
+     "NHL": -7.49,
+     "NBA": -14.54,
      "WNBA": -1.0,
-     "Soccer": 18.77,
+     "Soccer": 17.77,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 66.41
+     "Multi": 71.22
     },
-    "total": 56.86
+    "total": 59.45
    }
   ]
  }
