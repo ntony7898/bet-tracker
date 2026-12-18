@@ -14,19 +14,19 @@
  "records": [
   [
    "All picks",
-   "298-408-1",
-   "46-76",
-   "49-63",
+   "303-414-1",
+   "48-77",
+   "50-64",
    "11-10",
    "12-17",
-   "72-105-1",
-   "108-137"
+   "72-108-1",
+   "110-138"
   ],
   [
    "Favorites",
-   "48-35",
+   "49-35",
    "5-6",
-   "8-7",
+   "9-7",
    "0-0",
    "4-3",
    "16-7",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "141-242-1",
-   "19-52",
-   "15-28",
+   "146-248-1",
+   "21-53",
+   "16-29",
    "0-0",
    "9-13",
-   "18-49-1",
-   "80-100"
+   "18-52-1",
+   "82-101"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-1.55u",
-   "settled": 64,
+   "net": "+1.21u",
+   "settled": 75,
    "pending": 0
   },
   {
@@ -64,18 +64,317 @@
   },
   {
    "period": "Year 2026",
-   "net": "+59.45u",
-   "settled": 296,
+   "net": "+62.21u",
+   "settled": 307,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+59.45u",
-   "settled": 296,
+   "net": "+62.21u",
+   "settled": 307,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Thursday, Dec 17   |   Day: 5-6   |   Tony played: 5-6   |   Net +2.76u   |   Running +62.21u",
+   "label": "Thursday, Dec 17",
+   "tickets": [
+    {
+     "date": "2026-12-17",
+     "sport": "Ladder",
+     "game": "LA @ PIT 5:00 PM / POR @ IND 5:00 PM / DAL @ EDM 6:00 PM AZ",
+     "pick": "Day 4 Ladder (~-103 FanDuel card price per Sal and slip unconfirmed, ladder stake exempt from 2u cap):\n✅ Alex Laferriere 2+ Shots on Goal -450\n✅ Deni Avdija 20+ Points -440\n✅ Wyatt Johnston 2+ Shots on Goal -320",
+     "book": "FanDuel",
+     "odds": "-103",
+     "implied": "50.7%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": 4.85,
+     "title": "Day 4 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Alex Laferriere 2+ Shots on Goal -450"
+      },
+      {
+       "mark": "hit",
+       "text": "Deni Avdija 20+ Points -440"
+      },
+      {
+       "mark": "hit",
+       "text": "Wyatt Johnston 2+ Shots on Goal -320"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NHL",
+     "game": "TOR @ NJ 5:30 PM AZ",
+     "pick": "Favorite straight (Tony '1 unit for the favorite' Dec 17 8.27 AM AZ in Sal's chat, -106 FanDuel card price and slip unconfirmed): Arseny Gritsyuk 1+ Points -106",
+     "book": "FanDuel",
+     "odds": "-106",
+     "implied": "51.5%",
+     "est": "64.7%",
+     "result": "W",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.94,
+     "title": "Favorite straight (Tony '1 unit for the favorite' Dec 17 8.27 AM AZ in Sal's chat, -106 FanDuel card price and slip unconfirmed): Arseny Gritsyuk 1+ Points -106",
+     "legs": []
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "Soccer",
+     "game": "EVE @ FLT 1:00 PM / GET @ AJA 1:00 PM / BHA @ PAO 1:00 PM AZ",
+     "pick": "Soccer 3-leg SOA parlay (payout 232.50 USD, Tony '+365 on bet365 with subs on i put 50' Dec 17 12.29 PM AZ in Sal's chat, +365 bet365 Sub On Play On, Sal action-only 0.25u and 0.5u over 2u per-bet cap):\n✅ Thierno Barry To Score or Assist\n❌ Tolu Arokodare To Score or Assist\n❌ Ibrahim Osman To Score or Assist",
+     "book": "bet365",
+     "odds": "+365",
+     "implied": "21.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Soccer 3-leg SOA parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Thierno Barry To Score or Assist"
+      },
+      {
+       "mark": "miss",
+       "text": "Tolu Arokodare To Score or Assist"
+      },
+      {
+       "mark": "miss",
+       "text": "Ibrahim Osman To Score or Assist"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NHL",
+     "game": "DAL @ EDM 6:00 PM / CAR @ UTA 7:00 PM AZ",
+     "pick": "NHL 3-leg Builder (Tony 'NHL 1 unit CBB .5 unit' Dec 17 4.12 PM AZ in Sal's chat, ~+156 straight product from FanDuel 4.03 PM card and SGP slip price unconfirmed, Sal suggested 0.5u, Blake and Jarvis share CAR @ UTA and McDavid shares DAL @ EDM with ladder Johnston leg):\n✅ Connor McDavid 1+ Points -520\n❌ Jackson Blake 1+ Points -205\n❌ Seth Jarvis 2+ Shots on Goal -225",
+     "book": "FanDuel",
+     "odds": "+156",
+     "implied": "39.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NHL 3-leg Builder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Connor McDavid 1+ Points -520"
+      },
+      {
+       "mark": "miss",
+       "text": "Jackson Blake 1+ Points -205"
+      },
+      {
+       "mark": "miss",
+       "text": "Seth Jarvis 2+ Shots on Goal -225"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NCAAM",
+     "game": "MAN @ WAG 5:00 PM AZ",
+     "pick": "CBB straight (Tony 'NHL 1 unit CBB .5 unit' Dec 17 4.12 PM AZ in Sal's chat, -110 FanDuel 4.03 PM card price and slip unconfirmed, matches Sal 0.5u sizing): Manhattan @ Wagner Over 135.5 -110",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "59.3%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": 0.45,
+     "title": "CBB straight (Tony 'NHL 1 unit CBB .5 unit' Dec 17 4.12 PM AZ in Sal's chat, -110 FanDuel 4.03 PM card price and slip unconfirmed, matches Sal 0.5u sizing): Manhattan @ Wagner Over 135.5 -110",
+     "legs": []
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NBA",
+     "game": "POR @ IND 5:00 PM / DAL @ PHI 5:00 PM AZ",
+     "pick": "NBA 4-leg Builder (Tony 'Ill do 2 units' Dec 17 4.13 PM AZ in Sal's chat, ~+178 straight product from FanDuel 4.03 PM card and SGP slip price unconfirmed, at 2u builder cap and above Sal 0.5u sizing, three rebound legs share POR @ IND which also holds ladder Avdija leg):\n✅ Toumani Camara 4+ Rebounds -280\n✅ Andrew Nembhard Alt Rebounds Over 1.5 -300\n❌ Scoot Henderson Alt Rebounds Over 1.5 -400\n✅ LeBron James Alt Points Over 11.5 -440",
+     "book": "FanDuel",
+     "odds": "+178",
+     "implied": "36.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": -2,
+     "title": "NBA 4-leg Builder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Toumani Camara 4+ Rebounds -280"
+      },
+      {
+       "mark": "hit",
+       "text": "Andrew Nembhard Alt Rebounds Over 1.5 -300"
+      },
+      {
+       "mark": "miss",
+       "text": "Scoot Henderson Alt Rebounds Over 1.5 -400"
+      },
+      {
+       "mark": "hit",
+       "text": "LeBron James Alt Points Over 11.5 -440"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NBA",
+     "game": "POR @ IND 5:00 PM AZ",
+     "pick": "NBA straight (Tony '1 unit' Dec 17 4.22 PM AZ in Sal's chat, -108 FanDuel 4.21 PM card price and slip unconfirmed, matches Sal 1u sizing, shares POR @ IND with ladder Avdija leg and NBA 4-leg builder):\n- Kelly Oubre Jr. Over 13.5 Points -108",
+     "book": "FanDuel",
+     "odds": "-108",
+     "implied": "51.9%",
+     "est": "61.8%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NBA straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Kelly Oubre Jr. Over 13.5 Points -108"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NBA",
+     "game": "POR @ IND 5:10 PM / DAL @ PHI 5:10 PM / ATL @ DEN 7:10 PM AZ",
+     "pick": "NBA 3-leg Lotto (payout 155.00 USD, Tony '10 USD' Dec 17 4.57 PM AZ in Sal's chat, +1450 FanDuel 4.50 PM card price and slip unconfirmed, Sal suggested 0.25u, zero player overlap though Zubac shares POR @ IND and Flagg shares DAL @ PHI):\n❌ Ivica Zubac Alt Rebounds Over 11.5 +130\n✅ Cooper Flagg Alt Rebounds Over 5.5 -215\n✅ Jamal Murray Alt Points Over 30.5 +360",
+     "book": "FanDuel",
+     "odds": "+1450",
+     "implied": "6.5%",
+     "est": "11.8%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": -0.5,
+     "title": "NBA 3-leg Lotto",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Ivica Zubac Alt Rebounds Over 11.5 +130"
+      },
+      {
+       "mark": "hit",
+       "text": "Cooper Flagg Alt Rebounds Over 5.5 -215"
+      },
+      {
+       "mark": "hit",
+       "text": "Jamal Murray Alt Points Over 30.5 +360"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NFL",
+     "game": "SF @ LAC 6:15 PM AZ",
+     "pick": "NFL TNF 2-leg SGP (payout 70.35 USD, Tony '35 USD' and slip screenshot Dec 17 5.08 PM AZ in Sal's chat, +101 FanDuel slip confirmed, user pick within 2u cap):\n✅ Los Angeles Chargers +14.5 Alternate Spread\n✅ Under 57.5 Alternate Total Points",
+     "book": "FanDuel",
+     "odds": "+101",
+     "implied": "49.8%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.75,
+     "Profit (u)": 1.77,
+     "title": "NFL TNF 2-leg SGP",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Los Angeles Chargers +14.5 Alternate Spread"
+      },
+      {
+       "mark": "hit",
+       "text": "Under 57.5 Alternate Total Points"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NFL",
+     "game": "SF @ LAC 6:15 PM AZ",
+     "pick": "NFL TNF straight (payout 105.00 USD, Tony 'Threw 50 USD on Kittle' Dec 17 5.12 PM AZ in Sal's chat, +110 FanDuel 5.01 PM card price and slip unconfirmed, 0.5u over 2u per-bet cap and above Sal 1u sizing, same game as TNF 2-leg SGP):\n- George Kittle Any Time Touchdown Scorer +110",
+     "book": "FanDuel",
+     "odds": "+110",
+     "implied": "47.6%",
+     "est": "53.3%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.75,
+     "title": "NFL TNF straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "George Kittle Any Time Touchdown Scorer +110"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "sport": "NFL",
+     "game": "SF @ LAC 6:15 PM AZ",
+     "pick": "NFL TNF 3-leg SGP (Tony '1unit' Dec 17 5.24 PM AZ in Sal's chat, ~+272 straight product from FanDuel 5.22 PM card and SGP slip price unconfirmed, within 2u cap and above Sal 0.25u action-only sizing, third ticket on SF @ LAC with no player overlap):\n✅ Deebo Samuel Alt Receiving Yds 20+ -420\n❌ Christian McCaffrey Alt Rushing Yds 50+ -225\n❌ Brock Purdy Alt Rushing Yds 20+ +108",
+     "book": "FanDuel",
+     "odds": "+272",
+     "implied": "26.9%",
+     "est": "32.3%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NFL TNF 3-leg SGP",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Deebo Samuel Alt Receiving Yds 20+ -420"
+      },
+      {
+       "mark": "miss",
+       "text": "Christian McCaffrey Alt Rushing Yds 50+ -225"
+      },
+      {
+       "mark": "miss",
+       "text": "Brock Purdy Alt Rushing Yds 20+ +108"
+      }
+     ]
+    }
+   ],
+   "day": "5-6",
+   "tony_played": "5-6",
+   "net": "+2.76u",
+   "running": "+62.21u",
+   "date": "2026-12-17"
+  },
   {
    "banner": "Wednesday, Dec 16   |   Day: 3-4   |   Tony played: 3-4   |   Net +2.59u   |   Running +59.45u",
    "label": "Wednesday, Dec 16",
@@ -18395,183 +18694,10 @@
    "date": "2026-10-17"
   },
   {
+   "date": "2026-10-16",
    "banner": "Friday, Oct 16   |   Day: 7-2 (1 pending)   |   Tony played: 0-0",
-   "label": "Friday, Oct 16",
-   "tickets": [
-    {
-     "date": "2026-10-16",
-     "sport": "MLB",
-     "game": "ALCS G4 TB @ CLE",
-     "pick": "Under 6.5",
-     "book": "",
-     "odds": "-106",
-     "implied": "51",
-     "est": "",
-     "result": "void",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 6.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NHL",
-     "game": "BOS @ ANA",
-     "pick": "BOS ML",
-     "book": "",
-     "odds": "-112",
-     "implied": "53",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "BOS ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NCAAF",
-     "game": "WASH-PUR",
-     "pick": "Over 49.5",
-     "book": "",
-     "odds": "-112",
-     "implied": "53",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 49.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NCAAF",
-     "game": "App St-Coastal",
-     "pick": "App St -1.5",
-     "book": "",
-     "odds": "-108",
-     "implied": "52",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "App St -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NHL",
-     "game": "COL-PIT",
-     "pick": "MacKinnon o1.5 pts",
-     "book": "",
-     "odds": "-125",
-     "implied": "56",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MacKinnon o1.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NHL",
-     "game": "COL-PIT",
-     "pick": "Makar o0.5 pts",
-     "book": "",
-     "odds": "-240",
-     "implied": "71",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Makar o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NHL",
-     "game": "E. Karlsson game",
-     "pick": "E. Karlsson o0.5 pts",
-     "book": "",
-     "odds": "-115",
-     "implied": "53",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "E. Karlsson o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "NHL",
-     "game": "BOS @ ANA",
-     "pick": "Pastrnak o1.5 pts",
-     "book": "",
-     "odds": "+165",
-     "implied": "38",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Pastrnak o1.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "Soccer",
-     "game": "Burnley-Wolves",
-     "pick": "Draw",
-     "book": "",
-     "odds": "+260",
-     "implied": "28",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Draw",
-     "legs": []
-    },
-    {
-     "date": "2026-10-16",
-     "sport": "Soccer",
-     "game": "Ramazani game",
-     "pick": "Ramazani AGS",
-     "book": "",
-     "odds": "+300",
-     "implied": "25",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Ramazani AGS",
-     "legs": []
-    }
-   ],
-   "day": "7-2 (1 pending)",
-   "tony_played": "0-0",
-   "date": "2026-10-16"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-15",
@@ -18607,19 +18733,19 @@
    "rows": [
     [
      "All picks",
-     "23-41",
-     "1-3",
-     "2-5",
+     "28-47",
+     "3-4",
+     "3-6",
      "0-0",
      "1-0",
-     "5-12",
-     "14-21"
+     "5-15",
+     "16-22"
     ],
     [
      "Favorites",
-     "4-9",
+     "5-9",
      "1-1",
-     "1-2",
+     "2-2",
      "0-0",
      "1-0",
      "1-3",
@@ -18627,17 +18753,17 @@
     ],
     [
      "Tony played",
-     "23-41",
-     "1-3",
-     "2-5",
+     "28-47",
+     "3-4",
+     "3-6",
      "0-0",
      "1-0",
-     "5-12",
-     "14-21"
+     "5-15",
+     "16-22"
     ]
    ],
    "units": {
-    "net": "-1.55u",
+    "net": "+1.21u",
     "pending": ""
    }
   },
@@ -18739,31 +18865,31 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 779,
- "version": "92016b8056",
+ "ticket_count": 790,
+ "version": "9311e72152",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
    "W": 4,
    "L": 3,
-   "v": 0,
-   "n": 7,
+   "v": 1,
+   "n": 8,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 5,
+   "W": 10,
    "L": 4,
    "v": 1,
-   "n": 10,
+   "n": 15,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
    "W": 4,
-   "L": 4,
+   "L": 6,
    "v": 0,
-   "n": 8,
+   "n": 10,
    "h": 0
   },
   "NFL": {
@@ -18773,16 +18899,24 @@
    "v": 0,
    "n": 2,
    "h": 0
+  },
+  "NCAAF": {
+   "u": 0.0,
+   "W": 2,
+   "L": 0,
+   "v": 0,
+   "n": 2,
+   "h": 0
   }
  },
- "live_ticket_count": 752,
+ "live_ticket_count": 753,
  "totals": {
   "grand": [
-   59.45,
-   298,
-   408,
+   62.21,
+   303,
+   414,
    69,
-   779
+   790
   ],
   "m2026-10": [
    14.32,
@@ -18799,18 +18933,18 @@
    307
   ],
   "m2026-12": [
-   -1.55,
-   23,
-   41,
+   1.21,
+   28,
+   47,
    0,
-   64
+   75
   ],
   "sLadder": [
-   35.86,
-   30,
+   40.71,
+   31,
    19,
    0,
-   50
+   51
   ],
   "sMLB": [
    0.0,
@@ -18827,11 +18961,11 @@
    10
   ],
   "sNBA": [
-   -14.54,
+   -18.04,
    72,
-   104,
+   107,
    0,
-   201
+   204
   ],
   "sNCAAF": [
    -0.83,
@@ -18841,32 +18975,32 @@
    38
   ],
   "sNCAAM": [
-   -4.97,
-   3,
+   -4.52,
+   4,
    11,
    0,
-   14
+   15
   ],
   "sNFL": [
-   -5.68,
-   46,
-   76,
+   -2.16,
+   48,
+   77,
    0,
-   128
+   131
   ],
   "sNHL": [
-   -7.49,
-   49,
-   63,
+   -7.55,
+   50,
+   64,
    0,
-   134
+   136
   ],
   "sSoccer": [
-   17.77,
+   15.27,
    72,
-   99,
+   100,
    0,
-   180
+   181
   ],
   "sWNBA": [
    -1.0,
@@ -18876,14 +19010,14 @@
    2
   ],
   "y2026": [
-   59.45,
-   298,
-   408,
+   62.21,
+   303,
+   414,
    69,
-   779
+   790
   ]
  },
- "prune_cutoff": "2026-10-16",
+ "prune_cutoff": "2026-10-17",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18899,16 +19033,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -6.13,
-     "NHL": -2.06,
-     "NBA": -5.91,
+     "NFL": -2.61,
+     "NHL": -2.12,
+     "NBA": -9.41,
      "WNBA": 0,
-     "Soccer": -10.62,
+     "Soccer": -13.12,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 22.55
+     "Multi": 27.85
     },
-    "total": -1.55
+    "total": 1.21
    },
    {
     "period": "November 2026",
@@ -18941,16 +19075,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -5.68,
-     "NHL": -7.49,
-     "NBA": -14.54,
+     "NFL": -2.16,
+     "NHL": -7.55,
+     "NBA": -18.04,
      "WNBA": -1.0,
-     "Soccer": 17.77,
+     "Soccer": 15.27,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 71.22
+     "Multi": 76.52
     },
-    "total": 59.45
+    "total": 62.21
    }
   ]
  }
