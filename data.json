@@ -14,40 +14,40 @@
  "records": [
   [
    "All picks",
-   "303-414-1",
+   "305-420-1",
    "48-77",
-   "50-64",
+   "51-66",
    "11-10",
    "12-17",
-   "72-108-1",
-   "110-138"
+   "72-109-1",
+   "111-141"
   ],
   [
    "Favorites",
-   "49-35",
+   "49-37",
    "5-6",
-   "9-7",
+   "9-8",
    "0-0",
    "4-3",
-   "16-7",
+   "16-8",
    "15-12"
   ],
   [
    "Tony played",
-   "146-248-1",
+   "148-254-1",
    "21-53",
-   "16-29",
+   "17-31",
    "0-0",
    "9-13",
-   "18-52-1",
-   "82-101"
+   "18-53-1",
+   "83-104"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+1.21u",
-   "settled": 75,
+   "net": "+1.75u",
+   "settled": 83,
    "pending": 0
   },
   {
@@ -64,18 +64,192 @@
   },
   {
    "period": "Year 2026",
-   "net": "+62.21u",
-   "settled": 307,
+   "net": "+62.75u",
+   "settled": 315,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+62.21u",
-   "settled": 307,
+   "net": "+62.75u",
+   "settled": 315,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Friday, Dec 18   |   Day: 2-6   |   Tony played: 2-6   |   Net +0.54u   |   Running +62.75u",
+   "label": "Friday, Dec 18",
+   "tickets": [
+    {
+     "date": "2026-12-18",
+     "sport": "Ladder",
+     "game": "CAR @ COL 7:00 PM / HOU @ MEM 6:00 PM / ORL @ BKN 5:30 PM AZ",
+     "pick": "Max Day 4 Ladder (payout 281.58 USD, ~-114 FanDuel card price at 8.18 AM AZ, ladder stake is Tony's call above the 5u flat and exempt from 2u cap):\n✅ Cale Makar 2+ Shots on Goal -305\n✅ Alperen Sengun 15+ Points -480\n✅ Julius Randle 15+ Points -590",
+     "book": "FanDuel",
+     "odds": "-114",
+     "implied": "53.3%",
+     "est": "70.2%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 7.5,
+     "Profit (u)": 6.58,
+     "title": "Max Day 4 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Cale Makar 2+ Shots on Goal -305"
+      },
+      {
+       "mark": "hit",
+       "text": "Alperen Sengun 15+ Points -480"
+      },
+      {
+       "mark": "hit",
+       "text": "Julius Randle 15+ Points -590"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "NBA",
+     "game": "CLE @ DET 5:30 PM AZ",
+     "pick": "Favorite straight (payout 49.04 USD, -104 FanDuel 8.18 AM card price, within 2u cap and above Sal 1u sizing): James Harden Over 17.5 Points -104",
+     "book": "FanDuel",
+     "odds": "-104",
+     "implied": "51.0%",
+     "est": "58.2%",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": -1.25,
+     "title": "Favorite straight (payout 49.04 USD, -104 FanDuel 8.18 AM card price, within 2u cap and above Sal 1u sizing): James Harden Over 17.5 Points -104",
+     "legs": []
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "NHL",
+     "game": "CHI @ OTT 11:00 AM AZ",
+     "pick": "Favorite straight (payout 49.04 USD, -104 FanDuel 8.18 AM card price, within 2u cap and above Sal 1u sizing): Tyler Bertuzzi 2+ Shots on Goal -104",
+     "book": "FanDuel",
+     "odds": "-104",
+     "implied": "51.0%",
+     "est": "58.1%",
+     "result": "L",
+     "favorite": "Y",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": -1.25,
+     "title": "Favorite straight (payout 49.04 USD, -104 FanDuel 8.18 AM card price, within 2u cap and above Sal 1u sizing): Tyler Bertuzzi 2+ Shots on Goal -104",
+     "legs": []
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "NHL",
+     "game": "CHI @ OTT 11:00 AM AZ",
+     "pick": "NHL straight (Tony '1 unit' Dec 18 10.10 AM AZ in Sal's chat, -104 FanDuel 10.06 AM card price, within 2u cap and matches Sal 1u sizing, same game as Bertuzzi favorite CHI @ OTT): Thomas Chabot Under 1.5 Shots on Goal -104",
+     "book": "FanDuel",
+     "odds": "-104",
+     "implied": "51.0%",
+     "est": "67.1%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.96,
+     "title": "NHL straight (Tony '1 unit' Dec 18 10.10 AM AZ in Sal's chat, -104 FanDuel 10.06 AM card price, within 2u cap and matches Sal 1u sizing, same game as Bertuzzi favorite CHI @ OTT): Thomas Chabot Under 1.5 Shots on Goal -104",
+     "legs": []
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "NHL",
+     "game": "CHI @ OTT 11:00 AM AZ",
+     "pick": "NHL straight (Tony 'Ok small amount. Half unit. With boost its +650' Dec 18 11.58 AM AZ in Sal's chat and 'Michael Amadio??? i told u i took the boost with him' Dec 18 3.02 PM AZ in Sophie's chat, +650 boosted FanDuel price, within 2u cap, same game as Bertuzzi and Chabot CHI @ OTT): Michael Amadio Anytime Goal Scorer +650",
+     "book": "FanDuel",
+     "odds": "+650",
+     "implied": "13.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": -0.5,
+     "title": "NHL straight (Tony 'Ok small amount. Half unit. With boost its +650' Dec 18 11.58 AM AZ in Sal's chat and 'Michael Amadio??? i told u i took the boost with him' Dec 18 3.02 PM AZ in Sophie's chat, +650 boosted FanDuel price, within 2u cap, same game as Bertuzzi and Chabot CHI @ OTT): Michael Amadio Anytime Goal Scorer +650",
+     "legs": []
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "Soccer",
+     "game": "Werder Bremen @ Bayern Munich 12:30 PM AZ (Bundesliga)",
+     "pick": "Soccer straight (payout 33.30 USD, +122 FanDuel AZ price, within 2u cap and below Sal 1u sizing): Werder Bremen +1.5 Goals +122",
+     "book": "FanDuel",
+     "odds": "+122",
+     "implied": "45.0%",
+     "est": "53.6%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": -0.75,
+     "title": "Soccer straight (payout 33.30 USD, +122 FanDuel AZ price, within 2u cap and below Sal 1u sizing): Werder Bremen +1.5 Goals +122",
+     "legs": []
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "Soccer",
+     "game": "Werder Bremen @ Bayern Munich 12:30 PM AZ (Bundesliga)",
+     "pick": "Soccer straight (payout 137.50 USD, +175 FanDuel AZ price, 0.5u over 2u per-bet cap, same match as Werder Bremen +1.5 straight and the Bremen +1.5 and Füllkrug same-game parlay):\n- Niclas Füllkrug Anytime Goalscorer +175",
+     "book": "FanDuel",
+     "odds": "+175",
+     "implied": "36.4%",
+     "est": "43.2%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Soccer straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Niclas Füllkrug Anytime Goalscorer +175"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "sport": "Soccer",
+     "game": "Werder Bremen @ Bayern Munich 12:30 PM AZ (Bundesliga)",
+     "pick": "Soccer 2-leg SGP (Tony did not give the same-game parlay price and no FanDuel same-game parlay quote is available so ticket price is left blank, within 2u cap, shares Werder Bremen +1.5 Goals with the Bremen straight and Niclas Füllkrug Anytime Goalscorer with the Füllkrug straight):\n❌ Werder Bremen +1.5 Goals +122\n❌ Niclas Füllkrug Anytime Goalscorer +175",
+     "book": "FanDuel",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": -0.75,
+     "title": "Soccer 2-leg SGP",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Werder Bremen +1.5 Goals +122"
+      },
+      {
+       "mark": "miss",
+       "text": "Niclas Füllkrug Anytime Goalscorer +175"
+      }
+     ]
+    }
+   ],
+   "day": "2-6",
+   "tony_played": "2-6",
+   "net": "+0.54u",
+   "running": "+62.75u",
+   "date": "2026-12-18"
+  },
   {
    "banner": "Thursday, Dec 17   |   Day: 5-6   |   Tony played: 5-6   |   Net +2.76u   |   Running +62.21u",
    "label": "Thursday, Dec 17",
@@ -18379,319 +18553,10 @@
    "date": "2026-10-18"
   },
   {
+   "date": "2026-10-17",
    "banner": "Saturday, Oct 17   |   Day: 7-9 (2 pending)   |   Tony played: 0-0",
-   "label": "Saturday, Oct 17",
-   "tickets": [
-    {
-     "date": "2026-10-17",
-     "sport": "MLB",
-     "game": "ALCS G4 TB @ CLE",
-     "pick": "CLE ML (small)",
-     "book": "",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "CLE ML (small)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "MLB",
-     "game": "ALCS G4 TB @ CLE",
-     "pick": "N. Martinez o2.5 K",
-     "book": "",
-     "odds": "+121",
-     "implied": "45",
-     "est": "49",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "N. Martinez o2.5 K",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "MLB",
-     "game": "ALCS G4 TB @ CLE",
-     "pick": "J. Ramirez o1.5 H+R+RBI",
-     "book": "",
-     "odds": "+107",
-     "implied": "48",
-     "est": "50",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "J. Ramirez o1.5 H+R+RBI",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "NHL",
-     "game": "UTA-EDM",
-     "pick": "McDavid o0.5 pts",
-     "book": "",
-     "odds": "-500",
-     "implied": "83",
-     "est": "85",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "McDavid o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "NHL",
-     "game": "PHI-OTT",
-     "pick": "B. Tkachuk prop (line not saved)",
-     "book": "",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "void",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "B. Tkachuk prop (line not saved)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "EVE-CHE",
-     "pick": "Over 2.5",
-     "book": "FD",
-     "odds": "-158",
-     "implied": "61",
-     "est": "62",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "EVE-CHE",
-     "pick": "Palmer score or assist",
-     "book": "FD",
-     "odds": "+110",
-     "implied": "48",
-     "est": "51",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Palmer score or assist",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "BRE-LIV",
-     "pick": "Salah SOA",
-     "book": "",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "void",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Salah SOA",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "PHI-CLT",
-     "pick": "CLT +1.5",
-     "book": "",
-     "odds": "-130",
-     "implied": "57",
-     "est": "64",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "CLT +1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "PHI-CLT",
-     "pick": "Under 3.5",
-     "book": "",
-     "odds": "+100",
-     "implied": "50",
-     "est": "54",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "NE-CHI",
-     "pick": "Over 3.5",
-     "book": "",
-     "odds": "+115",
-     "implied": "47",
-     "est": "50",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "NYC-LAFC",
-     "pick": "Over 2.5",
-     "book": "",
-     "odds": "-140",
-     "implied": "58",
-     "est": "61",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "NYC-LAFC",
-     "pick": "Bouanga AGS",
-     "book": "MGM",
-     "odds": "+145",
-     "implied": "41",
-     "est": "45",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Bouanga AGS",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "VAN-ATX",
-     "pick": "Over 3.5",
-     "book": "",
-     "odds": "+110",
-     "implied": "48",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "HOU-DAL",
-     "pick": "Over 2.5",
-     "book": "",
-     "odds": "-130",
-     "implied": "57",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "SJ-NSH",
-     "pick": "Under 3.5",
-     "book": "",
-     "odds": "-160",
-     "implied": "62",
-     "est": "67",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "SEA-MTL",
-     "pick": "Under 3.5",
-     "book": "",
-     "odds": "-135",
-     "implied": "57",
-     "est": "65",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-17",
-     "sport": "Soccer",
-     "game": "POR-COL",
-     "pick": "Under 2.5",
-     "book": "",
-     "odds": "+130",
-     "implied": "43",
-     "est": "46",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 2.5",
-     "legs": []
-    }
-   ],
-   "day": "7-9 (2 pending)",
-   "tony_played": "0-0",
-   "date": "2026-10-17"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-16",
@@ -18733,37 +18598,37 @@
    "rows": [
     [
      "All picks",
-     "28-47",
+     "30-53",
      "3-4",
-     "3-6",
+     "4-8",
      "0-0",
      "1-0",
-     "5-15",
-     "16-22"
+     "5-16",
+     "17-25"
     ],
     [
      "Favorites",
-     "5-9",
+     "5-11",
      "1-1",
-     "2-2",
+     "2-3",
      "0-0",
      "1-0",
-     "1-3",
+     "1-4",
      "0-3"
     ],
     [
      "Tony played",
-     "28-47",
+     "30-53",
      "3-4",
-     "3-6",
+     "4-8",
      "0-0",
      "1-0",
-     "5-15",
-     "16-22"
+     "5-16",
+     "17-25"
     ]
    ],
    "units": {
-    "net": "+1.21u",
+    "net": "+1.75u",
     "pending": ""
    }
   },
@@ -18865,31 +18730,31 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 790,
- "version": "9311e72152",
+ "ticket_count": 798,
+ "version": "125f11f96f",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
-   "W": 4,
-   "L": 3,
+   "W": 5,
+   "L": 5,
    "v": 1,
-   "n": 8,
+   "n": 11,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 10,
+   "W": 11,
    "L": 4,
-   "v": 1,
-   "n": 15,
+   "v": 2,
+   "n": 17,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 4,
-   "L": 6,
-   "v": 0,
-   "n": 10,
+   "W": 9,
+   "L": 13,
+   "v": 1,
+   "n": 23,
    "h": 0
   },
   "NFL": {
@@ -18909,14 +18774,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 753,
+ "live_ticket_count": 743,
  "totals": {
   "grand": [
-   62.21,
-   303,
-   414,
+   62.75,
+   305,
+   420,
    69,
-   790
+   798
   ],
   "m2026-10": [
    14.32,
@@ -18933,18 +18798,18 @@
    307
   ],
   "m2026-12": [
-   1.21,
-   28,
-   47,
+   1.75,
+   30,
+   53,
    0,
-   75
+   83
   ],
   "sLadder": [
-   40.71,
-   31,
+   47.29,
+   32,
    19,
    0,
-   51
+   52
   ],
   "sMLB": [
    0.0,
@@ -18961,11 +18826,11 @@
    10
   ],
   "sNBA": [
-   -18.04,
+   -19.29,
    72,
-   107,
+   108,
    0,
-   204
+   205
   ],
   "sNCAAF": [
    -0.83,
@@ -18989,18 +18854,18 @@
    131
   ],
   "sNHL": [
-   -7.55,
-   50,
-   64,
+   -8.34,
+   51,
+   66,
    0,
-   136
+   139
   ],
   "sSoccer": [
-   15.27,
+   11.27,
    72,
-   100,
+   103,
    0,
-   181
+   184
   ],
   "sWNBA": [
    -1.0,
@@ -19010,14 +18875,14 @@
    2
   ],
   "y2026": [
-   62.21,
-   303,
-   414,
+   62.75,
+   305,
+   420,
    69,
-   790
+   798
   ]
  },
- "prune_cutoff": "2026-10-17",
+ "prune_cutoff": "2026-10-18",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -19034,15 +18899,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -2.61,
-     "NHL": -2.12,
-     "NBA": -9.41,
+     "NHL": -2.91,
+     "NBA": -10.66,
      "WNBA": 0,
-     "Soccer": -13.12,
+     "Soccer": -17.12,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 27.85
+     "Multi": 34.43
     },
-    "total": 1.21
+    "total": 1.75
    },
    {
     "period": "November 2026",
@@ -19076,15 +18941,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -2.16,
-     "NHL": -7.55,
-     "NBA": -18.04,
+     "NHL": -8.34,
+     "NBA": -19.29,
      "WNBA": -1.0,
-     "Soccer": 15.27,
+     "Soccer": 11.27,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 76.52
+     "Multi": 83.1
     },
-    "total": 62.21
+    "total": 62.75
    }
   ]
  }
