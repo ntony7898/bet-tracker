@@ -14,12 +14,12 @@
  "records": [
   [
    "All picks",
-   "307-421-1",
-   "48-77",
+   "308-424-1",
+   "48-79",
    "52-67",
    "11-10",
    "12-17",
-   "72-109-1",
+   "73-110-1",
    "112-141"
   ],
   [
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "150-255-1",
-   "21-53",
+   "151-258-1",
+   "21-55",
    "18-32",
    "0-0",
    "9-13",
-   "18-53-1",
+   "19-54-1",
    "84-104"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+10.68u",
-   "settled": 86,
+   "net": "+6.69u",
+   "settled": 90,
    "pending": 0
   },
   {
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+71.68u",
-   "settled": 318,
+   "net": "+67.69u",
+   "settled": 322,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+71.68u",
-   "settled": 318,
+   "net": "+67.69u",
+   "settled": 322,
    "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Saturday, Dec 19   |   Day: 2-1   |   Tony played: 2-1   |   Net +8.93u   |   Running +71.68u",
+   "banner": "Saturday, Dec 19   |   Day: 3-4   |   Tony played: 3-4   |   Net +4.94u   |   Running +67.69u",
    "label": "Saturday, Dec 19",
    "tickets": [
     {
@@ -143,12 +143,114 @@
      "Profit (u)": -1.5,
      "title": "NHL straight (payout 60.60 USD, Tony '30 USD' Dec 19 10.54 AM AZ in Sal's chat as a direct reply to the Cooley slip, +102 FanDuel AZ 10.40 AM price, within 2u cap and above Sal 1u sizing): Devin Cooley 27+ Saves +102",
      "legs": []
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "NBA",
+     "game": "ORL @ ATL 5:00 PM AZ",
+     "pick": "NBA straight (payout 50.27 USD, Tony '30 USD' and 'But it was -148' Dec 19 4.58 PM AZ in Sal's chat, -148 FanDuel fill price past -119 min floor from -113 slip, within 2u cap and above Sal 1u sizing): Jalen Suggs Over 4.5 Rebounds -148",
+     "book": "FanDuel",
+     "odds": "-148",
+     "implied": "59.7%",
+     "est": "59.3%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": 1.01,
+     "title": "NBA straight (payout 50.27 USD, Tony '30 USD' and 'But it was -148' Dec 19 4.58 PM AZ in Sal's chat, -148 FanDuel fill price past -119 min floor from -113 slip, within 2u cap and above Sal 1u sizing): Jalen Suggs Over 4.5 Rebounds -148",
+     "legs": []
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "NFL",
+     "game": "CHI @ BUF 6:20 PM AZ",
+     "pick": "NFL Action-only 5-leg SGP (Tony '2 u it's on both' Dec 19 5.16 PM AZ in Sal's chat, FanDuel SGP slip price not provided so ticket price is left blank, yellow action-only play after Sal pass, at 2u per-bet cap, shares James Cook and D'Andre Swift with the 3-leg TD parlay on CHI @ BUF):\n✅ James Cook 70+ Rushing Yards -290\n✅ Rome Odunze 40+ Receiving Yards -350\n❌ D'Andre Swift 30+ Rushing Yards -360\n❌ Dawson Knox 1+ Reception -390\n✅ Ty Johnson 1+ Reception -670",
+     "book": "FanDuel",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": -2,
+     "title": "NFL Action-only 5-leg SGP",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "James Cook 70+ Rushing Yards -290"
+      },
+      {
+       "mark": "hit",
+       "text": "Rome Odunze 40+ Receiving Yards -350"
+      },
+      {
+       "mark": "miss",
+       "text": "D'Andre Swift 30+ Rushing Yards -360"
+      },
+      {
+       "mark": "miss",
+       "text": "Dawson Knox 1+ Reception -390"
+      },
+      {
+       "mark": "hit",
+       "text": "Ty Johnson 1+ Reception -670"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "NFL",
+     "game": "CHI @ BUF 6:20 PM AZ",
+     "pick": "NFL Action-only 3-leg TD Parlay (Tony '2 u it's on both' Dec 19 5.16 PM AZ in Sal's chat, FanDuel SGP slip price not provided so ticket price is left blank, yellow action-only play after Sal pass, at 2u per-bet cap, shares James Cook and D'Andre Swift with the 5-leg SGP on CHI @ BUF):\n❌ James Cook Anytime TD -240\n✅ D'Andre Swift Anytime TD -125\n✅ D.J. Moore Anytime TD +140",
+     "book": "FanDuel",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2,
+     "Profit (u)": -2,
+     "title": "NFL Action-only 3-leg TD Parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "James Cook Anytime TD -240"
+      },
+      {
+       "mark": "hit",
+       "text": "D'Andre Swift Anytime TD -125"
+      },
+      {
+       "mark": "hit",
+       "text": "D.J. Moore Anytime TD +140"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "NBA",
+     "game": "LAL @ DEN 7:00 PM AZ",
+     "pick": "NBA straight (payout 38.02 USD, Tony '20 USD' Dec 19 7.25 PM AZ in Sal's chat, -111 FanDuel 6.43 PM price, within 2u cap and matches Sal 1u sizing): Walker Kessler Under 24.5 Points + Rebounds -111",
+     "book": "FanDuel",
+     "odds": "-111",
+     "implied": "52.6%",
+     "est": "64.9%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NBA straight (payout 38.02 USD, Tony '20 USD' Dec 19 7.25 PM AZ in Sal's chat, -111 FanDuel 6.43 PM price, within 2u cap and matches Sal 1u sizing): Walker Kessler Under 24.5 Points + Rebounds -111",
+     "legs": []
     }
    ],
-   "day": "2-1",
-   "tony_played": "2-1",
-   "net": "+8.93u",
-   "running": "+71.68u",
+   "day": "3-4",
+   "tony_played": "3-4",
+   "net": "+4.94u",
+   "running": "+67.69u",
    "date": "2026-12-19"
   },
   {
@@ -18330,12 +18432,12 @@
    "rows": [
     [
      "All picks",
-     "32-54",
-     "3-4",
+     "33-57",
+     "3-6",
      "5-9",
      "0-0",
      "1-0",
-     "5-16",
+     "6-17",
      "18-25"
     ],
     [
@@ -18350,17 +18452,17 @@
     ],
     [
      "Tony played",
-     "32-54",
-     "3-4",
+     "33-57",
+     "3-6",
      "5-9",
      "0-0",
      "1-0",
-     "5-16",
+     "6-17",
      "18-25"
     ]
    ],
    "units": {
-    "net": "+10.68u",
+    "net": "+6.69u",
     "pending": ""
    }
   },
@@ -18462,8 +18564,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 801,
- "version": "70e7727da1",
+ "ticket_count": 805,
+ "version": "830f3b08fa",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -18506,14 +18608,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 726,
+ "live_ticket_count": 730,
  "totals": {
   "grand": [
-   71.68,
-   307,
-   421,
+   67.69,
+   308,
+   424,
    69,
-   801
+   805
   ],
   "m2026-10": [
    14.32,
@@ -18530,11 +18632,11 @@
    307
   ],
   "m2026-12": [
-   10.68,
-   32,
-   54,
+   6.69,
+   33,
+   57,
    0,
-   86
+   90
   ],
   "sLadder": [
    56.59,
@@ -18558,11 +18660,11 @@
    10
   ],
   "sNBA": [
-   -19.29,
-   72,
-   108,
+   -19.28,
+   73,
+   109,
    0,
-   205
+   207
   ],
   "sNCAAF": [
    -0.83,
@@ -18579,11 +18681,11 @@
    15
   ],
   "sNFL": [
-   -2.16,
+   -6.16,
    48,
-   77,
+   79,
    0,
-   131
+   133
   ],
   "sNHL": [
    -8.71,
@@ -18607,11 +18709,11 @@
    2
   ],
   "y2026": [
-   71.68,
-   307,
-   421,
+   67.69,
+   308,
+   424,
    69,
-   801
+   805
   ]
  },
  "prune_cutoff": "2026-10-19",
@@ -18630,16 +18732,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -2.61,
+     "NFL": -6.61,
      "NHL": -3.28,
-     "NBA": -10.66,
+     "NBA": -10.65,
      "WNBA": 0,
      "Soccer": -17.12,
      "NCAAF": 0.62,
      "MLB": 0,
      "Multi": 43.73
     },
-    "total": 10.68
+    "total": 6.69
    },
    {
     "period": "November 2026",
@@ -18672,16 +18774,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -2.16,
+     "NFL": -6.16,
      "NHL": -8.71,
-     "NBA": -19.29,
+     "NBA": -19.28,
      "WNBA": -1.0,
      "Soccer": 11.27,
      "NCAAF": -0.83,
      "MLB": 0,
      "Multi": 92.4
     },
-    "total": 71.68
+    "total": 67.69
    }
   ]
  }
