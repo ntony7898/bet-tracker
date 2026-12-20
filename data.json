@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "305-420-1",
+   "307-421-1",
    "48-77",
-   "51-66",
+   "52-67",
    "11-10",
    "12-17",
    "72-109-1",
-   "111-141"
+   "112-141"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "148-254-1",
+   "150-255-1",
    "21-53",
-   "17-31",
+   "18-32",
    "0-0",
    "9-13",
    "18-53-1",
-   "83-104"
+   "84-104"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+1.75u",
-   "settled": 83,
+   "net": "+10.68u",
+   "settled": 86,
    "pending": 0
   },
   {
@@ -64,18 +64,93 @@
   },
   {
    "period": "Year 2026",
-   "net": "+62.75u",
-   "settled": 315,
+   "net": "+71.68u",
+   "settled": 318,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+62.75u",
-   "settled": 315,
+   "net": "+71.68u",
+   "settled": 318,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Dec 19   |   Day: 2-1   |   Tony played: 2-1   |   Net +8.93u   |   Running +71.68u",
+   "label": "Saturday, Dec 19",
+   "tickets": [
+    {
+     "date": "2026-12-19",
+     "sport": "NHL",
+     "game": "BOS @ NJ 10:00 AM AZ",
+     "pick": "NHL straight (payout 47.52 USD, Tony '25 USD' Dec 19 9.00 AM AZ in Sal's chat as a direct reply to the Gritsyuk slip, -111 FanDuel AZ 8.10 AM price, within 2u cap and above Sal 1u sizing): Arseny Gritsyuk 1+ Points -111",
+     "book": "FanDuel",
+     "odds": "-111",
+     "implied": "52.6%",
+     "est": "58.4%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": 1.13,
+     "title": "NHL straight (payout 47.52 USD, Tony '25 USD' Dec 19 9.00 AM AZ in Sal's chat as a direct reply to the Gritsyuk slip, -111 FanDuel AZ 8.10 AM price, within 2u cap and above Sal 1u sizing): Arseny Gritsyuk 1+ Points -111",
+     "legs": []
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "Ladder",
+     "game": "DAL @ WPG 5:00 PM / LA @ CBJ 5:00 PM / SJ @ VAN 8:00 PM AZ",
+     "pick": "Max Day 5 Ladder (payout 336.00 USD, Tony '150 USD' Dec 19 9.05 AM AZ in Sal's chat as a direct reply to the Max Day 5 slip, +124 FanDuel AZ 9.00 AM price, ladder stake is Tony's call above the 5u flat and exempt from 2u cap):\n✅ Wyatt Johnston 2+ Shots on Goal -420\n✅ Alex Laferriere 2+ Shots on Goal -460\n✅ Ivar Stenberg 1+ Points -205",
+     "book": "FanDuel",
+     "odds": "+124",
+     "implied": "44.6%",
+     "est": "54.4%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 7.5,
+     "Profit (u)": 9.3,
+     "title": "Max Day 5 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Wyatt Johnston 2+ Shots on Goal -420"
+      },
+      {
+       "mark": "hit",
+       "text": "Alex Laferriere 2+ Shots on Goal -460"
+      },
+      {
+       "mark": "hit",
+       "text": "Ivar Stenberg 1+ Points -205"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "sport": "NHL",
+     "game": "CGY @ FLA 11:00 AM AZ",
+     "pick": "NHL straight (payout 60.60 USD, Tony '30 USD' Dec 19 10.54 AM AZ in Sal's chat as a direct reply to the Cooley slip, +102 FanDuel AZ 10.40 AM price, within 2u cap and above Sal 1u sizing): Devin Cooley 27+ Saves +102",
+     "book": "FanDuel",
+     "odds": "+102",
+     "implied": "49.5%",
+     "est": "58.3%",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "NHL straight (payout 60.60 USD, Tony '30 USD' Dec 19 10.54 AM AZ in Sal's chat as a direct reply to the Cooley slip, +102 FanDuel AZ 10.40 AM price, within 2u cap and above Sal 1u sizing): Devin Cooley 27+ Saves +102",
+     "legs": []
+    }
+   ],
+   "day": "2-1",
+   "tony_played": "2-1",
+   "net": "+8.93u",
+   "running": "+71.68u",
+   "date": "2026-12-19"
+  },
   {
    "banner": "Friday, Dec 18   |   Day: 2-6   |   Tony played: 2-6   |   Net +0.54u   |   Running +62.75u",
    "label": "Friday, Dec 18",
@@ -18204,353 +18279,10 @@
    "date": "2026-10-19"
   },
   {
+   "date": "2026-10-18",
    "banner": "Sunday, Oct 18   |   Day: 13-7   |   Tony played: 0-0",
-   "label": "Sunday, Oct 18",
-   "tickets": [
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "CHI @ ATL",
-     "pick": "Bears ML",
-     "book": "DK",
-     "odds": "-120",
-     "implied": "55",
-     "est": "60",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Bears ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "PIT @ TB",
-     "pick": "Steelers -1.5",
-     "book": "DK",
-     "odds": "-115",
-     "implied": "53",
-     "est": "57",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Steelers -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "CAR @ PHI",
-     "pick": "Under 39.5",
-     "book": "DK",
-     "odds": "-108",
-     "implied": "52",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 39.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "MLB",
-     "game": "ALCS G5 TB-CLE",
-     "pick": "Guardians ML",
-     "book": "DK",
-     "odds": "+110",
-     "implied": "48",
-     "est": "51",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Guardians ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NHL",
-     "game": "CAR @ CGY",
-     "pick": "Aho o0.5 pts",
-     "book": "DK",
-     "odds": "-240",
-     "implied": "71",
-     "est": "75",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Aho o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NHL",
-     "game": "CBJ @ MIN",
-     "pick": "Q. Hughes o0.5 ast",
-     "book": "DK",
-     "odds": "-225",
-     "implied": "69",
-     "est": "76",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Q. Hughes o0.5 ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "PIT @ TB",
-     "pick": "J. Warren o29.5 rec yds",
-     "book": "DK",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "J. Warren o29.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NHL",
-     "game": "CBJ @ MIN",
-     "pick": "Q. Hughes o1.5 pts",
-     "book": "DK",
-     "odds": "+150",
-     "implied": "40",
-     "est": "46",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Q. Hughes o1.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "ARI @ LAR",
-     "pick": "Kyren Williams ATD",
-     "book": "FD",
-     "odds": "-190",
-     "implied": "66",
-     "est": "70",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kyren Williams ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "BUF @ LV",
-     "pick": "James Cook ATD",
-     "book": "FD",
-     "odds": "-165",
-     "implied": "62",
-     "est": "66",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "James Cook ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "LAC @ KC",
-     "pick": "K. Walker III ATD",
-     "book": "FD",
-     "odds": "-165",
-     "implied": "62",
-     "est": "65",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "K. Walker III ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "LAC @ KC",
-     "pick": "Travis Kelce ATD",
-     "book": "FD",
-     "odds": "+135",
-     "implied": "43",
-     "est": "46",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Travis Kelce ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "GB ML",
-     "book": "DK",
-     "odds": "-108",
-     "implied": "52",
-     "est": "54",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "GB ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "Under 53.5",
-     "book": "DK",
-     "odds": "-108",
-     "implied": "52",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 53.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "MarShawn Lloyd u42.5 rush yds",
-     "book": "DK",
-     "odds": "-109",
-     "implied": "52",
-     "est": "64",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MarShawn Lloyd u42.5 rush yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "Javonte Williams u69.5 rush yds",
-     "book": "DK",
-     "odds": "-112",
-     "implied": "53",
-     "est": "60",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Javonte Williams u69.5 rush yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "Jake Ferguson u3.5 rec",
-     "book": "DK",
-     "odds": "-153",
-     "implied": "60",
-     "est": "70",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jake Ferguson u3.5 rec",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "Dak Prescott o23.5 comp",
-     "book": "DK",
-     "odds": "-128",
-     "implied": "56",
-     "est": "62",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Dak Prescott o23.5 comp",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "Ryan Flournoy u32.5 rec yds",
-     "book": "DK",
-     "odds": "-112",
-     "implied": "53",
-     "est": "57",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Ryan Flournoy u32.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-18",
-     "sport": "NFL",
-     "game": "DAL @ GB",
-     "pick": "George Pickens o5.5 rec",
-     "book": "FD",
-     "odds": "+128",
-     "implied": "44",
-     "est": "49",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "George Pickens o5.5 rec",
-     "legs": []
-    }
-   ],
-   "day": "13-7",
-   "tony_played": "0-0",
-   "date": "2026-10-18"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-17",
@@ -18598,13 +18330,13 @@
    "rows": [
     [
      "All picks",
-     "30-53",
+     "32-54",
      "3-4",
-     "4-8",
+     "5-9",
      "0-0",
      "1-0",
      "5-16",
-     "17-25"
+     "18-25"
     ],
     [
      "Favorites",
@@ -18618,17 +18350,17 @@
     ],
     [
      "Tony played",
-     "30-53",
+     "32-54",
      "3-4",
-     "4-8",
+     "5-9",
      "0-0",
      "1-0",
      "5-16",
-     "17-25"
+     "18-25"
     ]
    ],
    "units": {
-    "net": "+1.75u",
+    "net": "+10.68u",
     "pending": ""
    }
   },
@@ -18730,23 +18462,23 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 798,
- "version": "125f11f96f",
+ "ticket_count": 801,
+ "version": "70e7727da1",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
    "W": 5,
-   "L": 5,
+   "L": 6,
    "v": 1,
-   "n": 11,
+   "n": 12,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 11,
-   "L": 4,
+   "W": 12,
+   "L": 6,
    "v": 2,
-   "n": 17,
+   "n": 20,
    "h": 0
   },
   "Soccer": {
@@ -18759,10 +18491,10 @@
   },
   "NFL": {
    "u": 0.0,
-   "W": 2,
-   "L": 0,
+   "W": 14,
+   "L": 4,
    "v": 0,
-   "n": 2,
+   "n": 18,
    "h": 0
   },
   "NCAAF": {
@@ -18774,14 +18506,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 743,
+ "live_ticket_count": 726,
  "totals": {
   "grand": [
-   62.75,
-   305,
-   420,
+   71.68,
+   307,
+   421,
    69,
-   798
+   801
   ],
   "m2026-10": [
    14.32,
@@ -18798,18 +18530,18 @@
    307
   ],
   "m2026-12": [
-   1.75,
-   30,
-   53,
+   10.68,
+   32,
+   54,
    0,
-   83
+   86
   ],
   "sLadder": [
-   47.29,
-   32,
+   56.59,
+   33,
    19,
    0,
-   52
+   53
   ],
   "sMLB": [
    0.0,
@@ -18854,11 +18586,11 @@
    131
   ],
   "sNHL": [
-   -8.34,
-   51,
-   66,
+   -8.71,
+   52,
+   67,
    0,
-   139
+   141
   ],
   "sSoccer": [
    11.27,
@@ -18875,14 +18607,14 @@
    2
   ],
   "y2026": [
-   62.75,
-   305,
-   420,
+   71.68,
+   307,
+   421,
    69,
-   798
+   801
   ]
  },
- "prune_cutoff": "2026-10-18",
+ "prune_cutoff": "2026-10-19",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18899,15 +18631,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -2.61,
-     "NHL": -2.91,
+     "NHL": -3.28,
      "NBA": -10.66,
      "WNBA": 0,
      "Soccer": -17.12,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 34.43
+     "Multi": 43.73
     },
-    "total": 1.75
+    "total": 10.68
    },
    {
     "period": "November 2026",
@@ -18941,15 +18673,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -2.16,
-     "NHL": -8.34,
+     "NHL": -8.71,
      "NBA": -19.29,
      "WNBA": -1.0,
      "Soccer": 11.27,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 83.1
+     "Multi": 92.4
     },
-    "total": 62.75
+    "total": 71.68
    }
   ]
  }
