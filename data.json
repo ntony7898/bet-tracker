@@ -14,12 +14,12 @@
  "records": [
   [
    "All picks",
-   "308-424-1",
-   "48-79",
-   "52-67",
+   "309-427-1",
+   "49-79",
+   "52-68",
    "11-10",
    "12-17",
-   "73-110-1",
+   "73-112-1",
    "112-141"
   ],
   [
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "151-258-1",
-   "21-55",
-   "18-32",
+   "152-261-1",
+   "22-55",
+   "18-33",
    "0-0",
    "9-13",
-   "19-54-1",
+   "19-56-1",
    "84-104"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+6.69u",
-   "settled": 90,
+   "net": "+4.29u",
+   "settled": 94,
    "pending": 0
   },
   {
@@ -64,18 +64,123 @@
   },
   {
    "period": "Year 2026",
-   "net": "+67.69u",
-   "settled": 322,
+   "net": "+65.29u",
+   "settled": 326,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+67.69u",
-   "settled": 322,
+   "net": "+65.29u",
+   "settled": 326,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Sunday, Dec 20   |   Day: 1-3   |   Tony played: 1-3   |   Net -2.40u   |   Running +65.29u",
+   "label": "Sunday, Dec 20",
+   "tickets": [
+    {
+     "date": "2026-12-20",
+     "sport": "NFL",
+     "game": "DEN @ LV 2:25 PM / NYJ @ ARI 2:05 PM AZ",
+     "pick": "NFL 3-leg Builder (2.5u as placed; profit 2.60u; payout 5.10u; Tony stake reply at 1.15 PM AZ in Sal's chat after Sal revised the ticket to drop Braelon Allen; about +104 from Sal's leg prices, slip price not provided; 0.5u over 2u per-bet cap):\n✅ Ashton Jeanty 3+ Receptions -320\n✅ Pat Bryant 30+ Receiving Yards -270\n✅ Trey McBride 30+ Receiving Yards -750",
+     "book": "FanDuel",
+     "odds": "+104",
+     "implied": "49.0%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.6,
+     "title": "NFL 3-leg Builder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Ashton Jeanty 3+ Receptions -320"
+      },
+      {
+       "mark": "hit",
+       "text": "Pat Bryant 30+ Receiving Yards -270"
+      },
+      {
+       "mark": "hit",
+       "text": "Trey McBride 30+ Receiving Yards -750"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "sport": "NBA",
+     "game": "SAC @ MIA 4:00 PM / UTAH @ CLE 4:00 PM AZ",
+     "pick": "NBA 2-leg Builder (2.5u as placed; Tony stake reply at 4.02 PM AZ in Sal's chat; about -148 from Sal's leg prices, slip price not provided; 0.5u over 2u per-bet cap):\n❌ Davion Mitchell 19+ Points\n- Assists -320\n✅ James Harden 2+ Threes -360",
+     "book": "FanDuel",
+     "odds": "-148",
+     "implied": "59.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "NBA 2-leg Builder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Davion Mitchell 19+ Points"
+      },
+      {
+       "mark": "none",
+       "text": "Assists -320"
+      },
+      {
+       "mark": "hit",
+       "text": "James Harden 2+ Threes -360"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "sport": "NHL",
+     "game": "NSH @ NJ 5:00 PM AZ",
+     "pick": "NHL straight (1u as placed; Tony stake reply at 4.53 PM AZ in Sal's chat; -125 FanDuel AZ price; within 2u cap): Arseny Gritsyuk 1+ Points -125",
+     "book": "FanDuel",
+     "odds": "-125",
+     "implied": "55.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NHL straight (1u as placed; Tony stake reply at 4.53 PM AZ in Sal's chat; -125 FanDuel AZ price; within 2u cap): Arseny Gritsyuk 1+ Points -125",
+     "legs": []
+    },
+    {
+     "date": "2026-12-20",
+     "sport": "NBA",
+     "game": "IND @ LAC 8:00 PM AZ",
+     "pick": "NBA straight (1.5u as placed; Tony 'In for' 1.5u at 7.43 PM AZ in Sal's chat; -108 FanDuel AZ price; within 2u cap): Andrew Nembhard Under 24.5 Points + Rebounds + Assists -108",
+     "book": "FanDuel",
+     "odds": "-108",
+     "implied": "51.9%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "NBA straight (1.5u as placed; Tony 'In for' 1.5u at 7.43 PM AZ in Sal's chat; -108 FanDuel AZ price; within 2u cap): Andrew Nembhard Under 24.5 Points + Rebounds + Assists -108",
+     "legs": []
+    }
+   ],
+   "day": "1-3",
+   "tony_played": "1-3",
+   "net": "-2.40u",
+   "running": "+65.29u",
+   "date": "2026-12-20"
+  },
   {
    "banner": "Saturday, Dec 19   |   Day: 3-4   |   Tony played: 3-4   |   Net +4.94u   |   Running +67.69u",
    "label": "Saturday, Dec 19",
@@ -18432,12 +18537,12 @@
    "rows": [
     [
      "All picks",
-     "33-57",
-     "3-6",
-     "5-9",
+     "34-60",
+     "4-6",
+     "5-10",
      "0-0",
      "1-0",
-     "6-17",
+     "6-19",
      "18-25"
     ],
     [
@@ -18452,17 +18557,17 @@
     ],
     [
      "Tony played",
-     "33-57",
-     "3-6",
-     "5-9",
+     "34-60",
+     "4-6",
+     "5-10",
      "0-0",
      "1-0",
-     "6-17",
+     "6-19",
      "18-25"
     ]
    ],
    "units": {
-    "net": "+6.69u",
+    "net": "+4.29u",
     "pending": ""
    }
   },
@@ -18564,8 +18669,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 805,
- "version": "830f3b08fa",
+ "ticket_count": 809,
+ "version": "b58698e56a",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -18608,14 +18713,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 730,
+ "live_ticket_count": 734,
  "totals": {
   "grand": [
-   67.69,
-   308,
-   424,
+   65.29,
+   309,
+   427,
    69,
-   805
+   809
   ],
   "m2026-10": [
    14.32,
@@ -18632,11 +18737,11 @@
    307
   ],
   "m2026-12": [
-   6.69,
-   33,
-   57,
+   4.29,
+   34,
+   60,
    0,
-   90
+   94
   ],
   "sLadder": [
    56.59,
@@ -18660,11 +18765,11 @@
    10
   ],
   "sNBA": [
-   -19.28,
+   -23.28,
    73,
-   109,
+   111,
    0,
-   207
+   209
   ],
   "sNCAAF": [
    -0.83,
@@ -18681,18 +18786,18 @@
    15
   ],
   "sNFL": [
-   -6.16,
-   48,
+   -3.56,
+   49,
    79,
    0,
-   133
+   134
   ],
   "sNHL": [
-   -8.71,
+   -9.71,
    52,
-   67,
+   68,
    0,
-   141
+   142
   ],
   "sSoccer": [
    11.27,
@@ -18709,14 +18814,14 @@
    2
   ],
   "y2026": [
-   67.69,
-   308,
-   424,
+   65.29,
+   309,
+   427,
    69,
-   805
+   809
   ]
  },
- "prune_cutoff": "2026-10-19",
+ "prune_cutoff": "2026-10-20",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18732,16 +18837,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -6.61,
-     "NHL": -3.28,
-     "NBA": -10.65,
+     "NFL": -4.01,
+     "NHL": -4.28,
+     "NBA": -14.65,
      "WNBA": 0,
      "Soccer": -17.12,
      "NCAAF": 0.62,
      "MLB": 0,
      "Multi": 43.73
     },
-    "total": 6.69
+    "total": 4.29
    },
    {
     "period": "November 2026",
@@ -18774,16 +18879,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -6.16,
-     "NHL": -8.71,
-     "NBA": -19.28,
+     "NFL": -3.56,
+     "NHL": -9.71,
+     "NBA": -23.28,
      "WNBA": -1.0,
      "Soccer": 11.27,
      "NCAAF": -0.83,
      "MLB": 0,
      "Multi": 92.4
     },
-    "total": 67.69
+    "total": 65.29
    }
   ]
  }
