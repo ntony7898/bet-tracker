@@ -218,7 +218,50 @@
      "tickets": 3
     }
    }
+  },
+  "2026-10-20": {
+   "banner": "Tuesday, Oct 20   |   Day: 10-14   |   Tony played: 0-0",
+   "units": 0.0,
+   "W": 10,
+   "L": 14,
+   "void": 0,
+   "pending": 0,
+   "tickets": 24,
+   "sports": {
+    "NHL": {
+     "units": 0.0,
+     "W": 2,
+     "L": 4,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 6
+    },
+    "NCAAF": {
+     "units": 0.0,
+     "W": 0,
+     "L": 1,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 1
+    },
+    "NBA": {
+     "units": 0.0,
+     "W": 4,
+     "L": 6,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 10
+    },
+    "Soccer": {
+     "units": 0.0,
+     "W": 4,
+     "L": 3,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 7
+    }
+   }
   }
  },
- "updated": "2026-12-19T22:53:16-07:00"
+ "updated": "2026-12-21T22:50:52-07:00"
 }
