@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "310-429-1",
+   "311-435-1",
    "49-79",
-   "52-69",
+   "52-72",
    "11-10",
    "12-17",
-   "73-113-1",
-   "113-141"
+   "73-114-1",
+   "114-143"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "153-263-1",
+   "154-269-1",
    "22-55",
-   "18-34",
+   "18-37",
    "0-0",
    "9-13",
-   "19-57-1",
-   "85-104"
+   "19-58-1",
+   "86-106"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+21.39u",
-   "settled": 97,
+   "net": "+0.49u",
+   "settled": 104,
    "pending": 0
   },
   {
@@ -64,18 +64,188 @@
   },
   {
    "period": "Year 2026",
-   "net": "+82.39u",
-   "settled": 329,
+   "net": "+61.49u",
+   "settled": 336,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+82.39u",
-   "settled": 329,
+   "net": "+61.49u",
+   "settled": 336,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Tuesday, Dec 22   |   Day: 1-6   |   Tony played: 1-6   |   Net -20.90u   |   Running +61.49u",
+   "label": "Tuesday, Dec 22",
+   "tickets": [
+    {
+     "date": "2026-12-22",
+     "sport": "Soccer",
+     "game": "Lazio @ Inter 1:00 PM AZ",
+     "pick": "Soccer 4-leg SOA parlay (payout 252.60 USD, Tony '30 USD' Dec 22 12.33 PM AZ in Sal's chat and 'I'll take him straight too for 20 USD' Dec 22 12.38 PM AZ, Sal read the 30 USD as this parlay and Tony did not correct it, +742 Tony slip price, within 2u cap and above Sal 0.5u sizing, same match as Zaccagni straight and shares Mattia Zaccagni To Score or Assist):\n❌ Marcus Thuram To Score or Assist -145\n✅ Mattia Zaccagni To Score or Assist +115\n❌ Tijjani Noslin To Score or Assist +145\n✅ Gustav Isaksen To Score or Assist +175",
+     "book": "FanDuel",
+     "odds": "+742",
+     "implied": "11.9%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "Soccer 4-leg SOA parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Marcus Thuram To Score or Assist -145"
+      },
+      {
+       "mark": "hit",
+       "text": "Mattia Zaccagni To Score or Assist +115"
+      },
+      {
+       "mark": "miss",
+       "text": "Tijjani Noslin To Score or Assist +145"
+      },
+      {
+       "mark": "hit",
+       "text": "Gustav Isaksen To Score or Assist +175"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "Soccer",
+     "game": "Lazio @ Inter 1:00 PM AZ",
+     "pick": "Soccer straight (payout 42.00 USD, Tony 'I'll take him straight too for 20 USD' Dec 22 12.38 PM AZ in Sal's chat, +110 FanDuel AZ 12.36 PM price, within 2u cap and matches Sal 1u sizing, same match as the SOA parlay and shares Mattia Zaccagni To Score or Assist):\n- Mattia Zaccagni To Score or Assist +110",
+     "book": "FanDuel",
+     "odds": "+110",
+     "implied": "47.6%",
+     "est": "57.7%",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 1.1,
+     "title": "Soccer straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Mattia Zaccagni To Score or Assist +110"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "Ladder",
+     "game": "NJ @ NYR 5.07 PM / LA @ MIN 6.08 PM / DET @ OKC 6.10 PM AZ",
+     "pick": "Max Day 2 Ladder (payout 639.00 USD, payout 31.95u, Tony '300 USD' Dec 22 8.35 AM AZ in Sal's chat after the Max Day 2 slip, Sal read it as 15u on Max Day 2 and Tony did not correct it, +113 FanDuel AZ price quoted by Sal, slip price not provided, ladder stake is Tony's call and exempt from 2u cap, shares NJ @ NYR with Gritsyuk 1+ Points straight):\n❌ Luke Hughes 2+ Shots on Goal -290\n✅ Alex Laferriere 2+ Shots on Goal -380\n✅ Duncan Robinson 10+ Points -390",
+     "book": "FanDuel",
+     "odds": "+113",
+     "implied": "46.9%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 15,
+     "Profit (u)": -15,
+     "title": "Max Day 2 Ladder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Luke Hughes 2+ Shots on Goal -290"
+      },
+      {
+       "mark": "hit",
+       "text": "Alex Laferriere 2+ Shots on Goal -380"
+      },
+      {
+       "mark": "hit",
+       "text": "Duncan Robinson 10+ Points -390"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "NHL",
+     "game": "NJ @ NYR 5.00 PM AZ",
+     "pick": "NHL straight (payout 56.09 USD, Tony '30 USD' Dec 22 4.33 PM AZ in Sal's chat right after the Gritsyuk slip, -115 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap and above Sal 1u sizing, same game as Max Day 2 leg Luke Hughes 2+ Shots on Goal):\n- Arseny Gritsyuk 1+ Points -115",
+     "book": "FanDuel",
+     "odds": "-115",
+     "implied": "53.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "NHL straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Arseny Gritsyuk 1+ Points -115"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "NBA",
+     "game": "TOR @ WSH 5.00 PM AZ",
+     "pick": "NBA straight (payout 50.00 USD, Tony 'I did both those plays that you just sent me. 25 bucks each' Dec 22 4.43 PM AZ on a call in Sal's chat, +100 FanDuel 2+ Assists price quoted by Sal, Over 1.5 assists was -102, slip price not provided, within 2u cap): Alex Sarr 2+ Assists +100",
+     "book": "FanDuel",
+     "odds": "+100",
+     "implied": "50.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": -1.25,
+     "title": "NBA straight (payout 50.00 USD, Tony 'I did both those plays that you just sent me. 25 bucks each' Dec 22 4.43 PM AZ on a call in Sal's chat, +100 FanDuel 2+ Assists price quoted by Sal, Over 1.5 assists was -102, slip price not provided, within 2u cap): Alex Sarr 2+ Assists +100",
+     "legs": []
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "NHL",
+     "game": "BUF @ PIT 5.00 PM AZ",
+     "pick": "NHL straight (payout 49.04 USD, Tony 'I did both those plays that you just sent me. 25 bucks each' Dec 22 4.43 PM AZ on a call in Sal's chat, -104 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap): Zach Benson 1+ Assists -104",
+     "book": "FanDuel",
+     "odds": "-104",
+     "implied": "51.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": -1.25,
+     "title": "NHL straight (payout 49.04 USD, Tony 'I did both those plays that you just sent me. 25 bucks each' Dec 22 4.43 PM AZ on a call in Sal's chat, -104 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap): Zach Benson 1+ Assists -104",
+     "legs": []
+    },
+    {
+     "date": "2026-12-22",
+     "sport": "NHL",
+     "game": "WPG @ NSH 6.00 PM AZ",
+     "pick": "NHL straight (payout 55.00 USD, Tony '30 USD on the assis nhl' Dec 22 6.08 PM AZ in Sal's chat, Sal read it as Filip Forsberg 1+ Assists and told Tony, -120 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap and above Sal 1u sizing, separate ticket from Zach Benson 1+ Assists): Filip Forsberg 1+ Assists -120",
+     "book": "FanDuel",
+     "odds": "-120",
+     "implied": "54.5%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "NHL straight (payout 55.00 USD, Tony '30 USD on the assis nhl' Dec 22 6.08 PM AZ in Sal's chat, Sal read it as Filip Forsberg 1+ Assists and told Tony, -120 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap and above Sal 1u sizing, separate ticket from Zach Benson 1+ Assists): Filip Forsberg 1+ Assists -120",
+     "legs": []
+    }
+   ],
+   "day": "1-6",
+   "tony_played": "1-6",
+   "net": "-20.90u",
+   "running": "+61.49u",
+   "date": "2026-12-22"
+  },
   {
    "banner": "Monday, Dec 21   |   Day: 1-2   |   Tony played: 1-2   |   Net +17.10u   |   Running +82.39u",
    "label": "Monday, Dec 21",
@@ -16840,939 +17010,10 @@
    "date": "2026-10-22"
   },
   {
+   "date": "2026-10-21",
    "banner": "Wednesday, Oct 21   |   Day: 28-20   |   Tony played: 7-4",
-   "label": "Wednesday, Oct 21",
-   "tickets": [
-    {
-     "date": "2026-10-21",
-     "sport": "NHL",
-     "game": "FLA @ OTT",
-     "pick": "OTT ML",
-     "book": "DK",
-     "odds": "-108",
-     "implied": "52",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "OTT ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "Arsenal @ Bayern",
-     "pick": "Arsenal +0.5",
-     "book": "DK",
-     "odds": "-180",
-     "implied": "64.3",
-     "est": "66",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Arsenal +0.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "CHA @ BKN",
-     "pick": "BKN +1.5",
-     "book": "DK",
-     "odds": "-112",
-     "implied": "53",
-     "est": "55",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "BKN +1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NHL",
-     "game": "FLA @ OTT",
-     "pick": "Brady Tkachuk o0.5 pts",
-     "book": "DK",
-     "odds": "-165",
-     "implied": "62",
-     "est": "66",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Brady Tkachuk o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "MIN @ MIA",
-     "pick": "Anthony Edwards o27.5 pts",
-     "book": "DK",
-     "odds": "-113",
-     "implied": "53",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Anthony Edwards o27.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NHL",
-     "game": "PHI @ BUF",
-     "pick": "Josh Norris o0.5 pts (sleeper)",
-     "book": "DK",
-     "odds": "+105",
-     "implied": "49",
-     "est": "52",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Josh Norris o0.5 pts (sleeper)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "UTA @ MEM",
-     "pick": "Markkanen o21.5 pts",
-     "book": "DK",
-     "odds": "-115",
-     "implied": "53.5",
-     "est": "62",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Markkanen o21.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "UTA @ MEM",
-     "pick": "Edey o10.5 reb",
-     "book": "DK",
-     "odds": "-109",
-     "implied": "52.2",
-     "est": "58",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Edey o10.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NHL",
-     "game": "FLA @ OTT",
-     "pick": "Matthew Tkachuk o0.5 pts",
-     "book": "DK",
-     "odds": "-165",
-     "implied": "62.3",
-     "est": "66",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Matthew Tkachuk o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "GAL @ LIL",
-     "pick": "Over 2.5",
-     "book": "DK",
-     "odds": "-150",
-     "implied": "60",
-     "est": "64",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "GAL @ LIL",
-     "pick": "Osimhen 3+ shots",
-     "book": "DK",
-     "odds": "-160",
-     "implied": "62",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Osimhen 3+ shots",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "MUN @ COMO",
-     "pick": "Man Utd +0.5",
-     "book": "DK",
-     "odds": "-175",
-     "implied": "64",
-     "est": "66",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Man Utd +0.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "MUN @ COMO",
-     "pick": "Bruno 3+ shots",
-     "book": "DK",
-     "odds": "+120",
-     "implied": "45",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Bruno 3+ shots",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "MUN @ COMO + GAL @ LIL",
-     "pick": "4-leg SGP+:\n✅ Man Utd o0.5 goals  (1)\n❌ Bruno 2+ shots  (1)\n✅ Over 2.5  (5 goals MUN-COMO)\n✅ Osimhen 3+ shots  (4)",
-     "book": "DK",
-     "odds": "+216",
-     "implied": "32",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "4-leg SGP+:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Man Utd o0.5 goals  (1)"
-      },
-      {
-       "mark": "miss",
-       "text": "Bruno 2+ shots  (1)"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 2.5  (5 goals MUN-COMO)"
-      },
-      {
-       "mark": "hit",
-       "text": "Osimhen 3+ shots  (4)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "LENS @ BRU",
-     "pick": "Club Brugge ML",
-     "book": "DK",
-     "odds": "-120",
-     "implied": "54.5",
-     "est": "58",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Club Brugge ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "LENS @ BRU",
-     "pick": "Tresoldi o0.5 SOT",
-     "book": "DK",
-     "odds": "",
-     "implied": "",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tresoldi o0.5 SOT",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "ARS @ BAY",
-     "pick": "Saka o0.5 SOT",
-     "book": "DK",
-     "odds": "",
-     "implied": "",
-     "est": "58",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Saka o0.5 SOT",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "FEY @ BET",
-     "pick": "Feyenoord +0.5 (sleeper)",
-     "book": "DK",
-     "odds": "+120",
-     "implied": "45.5",
-     "est": "47",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Feyenoord +0.5 (sleeper)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "ARS @ BAY + LENS @ BRU",
-     "pick": "3-leg SGP+:\n✅ Arsenal +1.5  (2-2)\n✅ Eze (sub-in for Saka) 1+ SOT  (2)\n✅ Brugge or draw  (3-0)",
-     "book": "DK",
-     "odds": "+122",
-     "implied": "45",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "3-leg SGP+:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Arsenal +1.5  (2-2)"
-      },
-      {
-       "mark": "hit",
-       "text": "Eze (sub-in for Saka) 1+ SOT  (2)"
-      },
-      {
-       "mark": "hit",
-       "text": "Brugge or draw  (3-0)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "RBL @ RMA",
-     "pick": "Real Madrid -2.5",
-     "book": "DK",
-     "odds": "+125",
-     "implied": "44.4",
-     "est": "46",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Real Madrid -2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "LASK @ SCP",
-     "pick": "Sporting -1.5",
-     "book": "DK",
-     "odds": "-125",
-     "implied": "55.6",
-     "est": "57",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sporting -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "Noon UCL slate",
-     "pick": "5-leg parlay:\n❌ Sporting ML -340  (2-3 L)\n✅ Arsenal or draw -175  (2-2)\n✅ Brugge or draw  (3-0)\n✅ Real Madrid -1.5 -188  (4-1)\n❌ Feyenoord o0.5 goals -400  (0)",
-     "book": "",
-     "odds": "",
-     "implied": "20",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "5-leg parlay:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Sporting ML -340  (2-3 L)"
-      },
-      {
-       "mark": "hit",
-       "text": "Arsenal or draw -175  (2-2)"
-      },
-      {
-       "mark": "hit",
-       "text": "Brugge or draw  (3-0)"
-      },
-      {
-       "mark": "hit",
-       "text": "Real Madrid -1.5 -188  (4-1)"
-      },
-      {
-       "mark": "miss",
-       "text": "Feyenoord o0.5 goals -400  (0)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "Noon UCL slate",
-     "pick": "Lotto 5-leg SOA:\n❌ Saka  (0 SOT)\n✅ Tresoldi  (1 SOT)\n❌ Bellingham  (0 SOT)\n❌ Irankunda  (0 SOT)\n✅ Parrott  (1 SOT)",
-     "book": "DK",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Lotto 5-leg SOA:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Saka  (0 SOT)"
-      },
-      {
-       "mark": "hit",
-       "text": "Tresoldi  (1 SOT)"
-      },
-      {
-       "mark": "miss",
-       "text": "Bellingham  (0 SOT)"
-      },
-      {
-       "mark": "miss",
-       "text": "Irankunda  (0 SOT)"
-      },
-      {
-       "mark": "hit",
-       "text": "Parrott  (1 SOT)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "RBL @ RMA + ARS @ BAY",
-     "pick": "Bellingham 1+ SOT + Eze (sub-in for Saka) 1+ SOT",
-     "book": "DK",
-     "odds": "+100",
-     "implied": "50",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Bellingham 1+ SOT + Eze (sub-in for Saka) 1+ SOT",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "ATL @ ORL",
-     "pick": "Hawks +2.5",
-     "book": "FD",
-     "odds": "-115",
-     "implied": "53.5",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Hawks +2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "ATL @ ORL",
-     "pick": "Jalen Johnson o10.5 reb",
-     "book": "DK",
-     "odds": "+104",
-     "implied": "49.0",
-     "est": "53",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jalen Johnson o10.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "MIL @ WSH",
-     "pick": "Wizards -4.5",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9",
-     "est": "54",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Wizards -4.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "MIL @ WSH",
-     "pick": "Anthony Davis o11.5 reb",
-     "book": "DK",
-     "odds": "-108",
-     "implied": "51.9",
-     "est": "61",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Anthony Davis o11.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "MIN @ MIA",
-     "pick": "Heat ML",
-     "book": "FD",
-     "odds": "-118",
-     "implied": "54.1",
-     "est": "56",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Heat ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "MIN @ MIA",
-     "pick": "Edwards o27.5 pts",
-     "book": "DK",
-     "odds": "-119",
-     "implied": "54.3",
-     "est": "58",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Edwards o27.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "CHA @ BKN",
-     "pick": "Under 219.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 219.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "CHA @ BKN",
-     "pick": "Brandon Miller o24.5 pts",
-     "book": "DK",
-     "odds": "-117",
-     "implied": "53.9",
-     "est": "58",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Brandon Miller o24.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "CHI @ TOR",
-     "pick": "Raptors -10.5",
-     "book": "FD",
-     "odds": "-112",
-     "implied": "52.8",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Raptors -10.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "CHI @ TOR",
-     "pick": "Kawhi Leonard o25.5 pts",
-     "book": "DK",
-     "odds": "-111",
-     "implied": "52.6",
-     "est": "56",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kawhi Leonard o25.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "UTA @ MEM",
-     "pick": "Grizzlies ML",
-     "book": "FD",
-     "odds": "-124",
-     "implied": "55.4",
-     "est": "58",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Grizzlies ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "IND @ NO",
-     "pick": "Pelicans +3.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Pelicans +3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "IND @ NO",
-     "pick": "Zion Williamson o20.5 pts",
-     "book": "DK",
-     "odds": "-103",
-     "implied": "50.7",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Zion Williamson o20.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "DAL @ HOU",
-     "pick": "Rockets -9.5",
-     "book": "FD",
-     "odds": "-115",
-     "implied": "53.5",
-     "est": "55",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Rockets -9.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "DAL @ HOU",
-     "pick": "Kevin Durant o23.5 pts",
-     "book": "DK",
-     "odds": "-117",
-     "implied": "53.9",
-     "est": "57",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kevin Durant o23.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "GS @ LAL",
-     "pick": "Lakers -6.5",
-     "book": "FD",
-     "odds": "-114",
-     "implied": "53.3",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Lakers -6.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "GS @ LAL",
-     "pick": "Luka Doncic o32.5 pts",
-     "book": "DK",
-     "odds": "-118",
-     "implied": "54.1",
-     "est": "57",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Luka Doncic o32.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "PHX @ POR",
-     "pick": "Suns +2.5",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9",
-     "est": "55",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Suns +2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "PHX @ POR",
-     "pick": "Clingan o11.5 reb",
-     "book": "DK",
-     "odds": "-113",
-     "implied": "53.1",
-     "est": "57",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Clingan o11.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "SAC @ LAC",
-     "pick": "Kings +4.5",
-     "book": "FD",
-     "odds": "-102",
-     "implied": "50.5",
-     "est": "54",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kings +4.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "SAC @ LAC",
-     "pick": "Sabonis o12.5 reb",
-     "book": "DK",
-     "odds": "-126",
-     "implied": "55.8",
-     "est": "60",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sabonis o12.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NBA",
-     "game": "Parlay",
-     "pick": "Tony 6-leg NBA parlay:\n✅ J.Johnson 8+ reb  (14)\n❌ Miller 20+  (B.Miller 18)\n✅ Edey 8+ reb  (9)\n✅ Zion 20+  (22)\n❌ Clingan 10+ reb  (7)\n✅ Sabonis 12+ reb  (18) (50% boost\n- Bet Protect+)",
-     "book": "FD",
-     "odds": "898",
-     "implied": "10.0",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 6-leg NBA parlay:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "J.Johnson 8+ reb  (14)"
-      },
-      {
-       "mark": "miss",
-       "text": "Miller 20+  (B.Miller 18)"
-      },
-      {
-       "mark": "hit",
-       "text": "Edey 8+ reb  (9)"
-      },
-      {
-       "mark": "hit",
-       "text": "Zion 20+  (22)"
-      },
-      {
-       "mark": "miss",
-       "text": "Clingan 10+ reb  (7)"
-      },
-      {
-       "mark": "hit",
-       "text": "Sabonis 12+ reb  (18) (50% boost"
-      },
-      {
-       "mark": "none",
-       "text": "Bet Protect+)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "NHL",
-     "game": "FLA @ OTT",
-     "pick": "Tony parlay:\n✅ Brady Tkachuk o0.5 pts  (1G)\n✅ Matthew Tkachuk o0.5 pts  (1A)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony parlay:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Brady Tkachuk o0.5 pts  (1G)"
-      },
-      {
-       "mark": "hit",
-       "text": "Matthew Tkachuk o0.5 pts  (1A)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "sport": "Soccer",
-     "game": "MUN @ COMO",
-     "pick": "FanDuel bet (Man Utd goal leg, Zirkzee 90+1)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "FanDuel bet (Man Utd goal leg, Zirkzee 90+1)",
-     "legs": []
-    }
-   ],
-   "day": "28-20",
-   "tony_played": "7-4",
-   "date": "2026-10-21"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-20",
@@ -18215,13 +17456,13 @@
    "rows": [
     [
      "All picks",
-     "35-62",
+     "36-68",
      "4-6",
-     "5-11",
+     "5-14",
      "0-0",
      "1-0",
-     "6-20",
-     "19-25"
+     "6-21",
+     "20-27"
     ],
     [
      "Favorites",
@@ -18235,17 +17476,17 @@
     ],
     [
      "Tony played",
-     "35-62",
+     "36-68",
      "4-6",
-     "5-11",
+     "5-14",
      "0-0",
      "1-0",
-     "6-20",
-     "19-25"
+     "6-21",
+     "20-27"
     ]
    ],
    "units": {
-    "net": "+21.39u",
+    "net": "+0.49u",
     "pending": ""
    }
   },
@@ -18347,8 +17588,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 812,
- "version": "560f076b2a",
+ "ticket_count": 819,
+ "version": "dac2220bd2",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -18360,18 +17601,18 @@
   },
   "NHL": {
    "u": 0.0,
-   "W": 14,
-   "L": 10,
+   "W": 18,
+   "L": 11,
    "v": 2,
-   "n": 26,
+   "n": 31,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 13,
-   "L": 16,
+   "W": 22,
+   "L": 24,
    "v": 1,
-   "n": 30,
+   "n": 47,
    "h": 0
   },
   "NFL": {
@@ -18392,21 +17633,21 @@
   },
   "NBA": {
    "u": 0.0,
-   "W": 4,
-   "L": 6,
+   "W": 19,
+   "L": 17,
    "v": 0,
-   "n": 10,
+   "n": 36,
    "h": 0
   }
  },
- "live_ticket_count": 713,
+ "live_ticket_count": 672,
  "totals": {
   "grand": [
-   82.39,
-   310,
-   429,
+   61.49,
+   311,
+   435,
    69,
-   812
+   819
   ],
   "m2026-10": [
    14.32,
@@ -18423,18 +17664,18 @@
    307
   ],
   "m2026-12": [
-   21.39,
-   35,
-   62,
+   0.49,
+   36,
+   68,
    0,
-   97
+   104
   ],
   "sLadder": [
-   76.69,
+   61.69,
    34,
-   19,
+   20,
    0,
-   54
+   55
   ],
   "sMLB": [
    0.0,
@@ -18451,11 +17692,11 @@
    10
   ],
   "sNBA": [
-   -24.78,
+   -26.03,
    73,
-   112,
+   113,
    0,
-   210
+   211
   ],
   "sNCAAF": [
    -0.83,
@@ -18479,18 +17720,18 @@
    134
   ],
   "sNHL": [
-   -11.21,
+   -15.46,
    52,
-   69,
+   72,
    0,
-   143
+   146
   ],
   "sSoccer": [
-   11.27,
-   72,
-   103,
+   10.87,
+   73,
+   104,
    0,
-   184
+   186
   ],
   "sWNBA": [
    -1.0,
@@ -18500,14 +17741,14 @@
    2
   ],
   "y2026": [
-   82.39,
-   310,
-   429,
+   61.49,
+   311,
+   435,
    69,
-   812
+   819
   ]
  },
- "prune_cutoff": "2026-10-21",
+ "prune_cutoff": "2026-10-22",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -18524,15 +17765,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -4.01,
-     "NHL": -5.78,
-     "NBA": -16.15,
+     "NHL": -10.03,
+     "NBA": -17.4,
      "WNBA": 0,
-     "Soccer": -17.12,
+     "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 63.83
+     "Multi": 48.83
     },
-    "total": 21.39
+    "total": 0.49
    },
    {
     "period": "November 2026",
@@ -18566,15 +17807,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -3.56,
-     "NHL": -11.21,
-     "NBA": -24.78,
+     "NHL": -15.46,
+     "NBA": -26.03,
      "WNBA": -1.0,
-     "Soccer": 11.27,
+     "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 112.5
+     "Multi": 97.5
     },
-    "total": 82.39
+    "total": 61.49
    }
   ]
  }

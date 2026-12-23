@@ -261,7 +261,42 @@
      "tickets": 7
     }
    }
+  },
+  "2026-10-21": {
+   "banner": "Wednesday, Oct 21   |   Day: 28-20   |   Tony played: 7-4",
+   "units": 0.0,
+   "W": 28,
+   "L": 20,
+   "void": 0,
+   "pending": 0,
+   "tickets": 48,
+   "sports": {
+    "NHL": {
+     "units": 0.0,
+     "W": 4,
+     "L": 1,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 5
+    },
+    "Soccer": {
+     "units": 0.0,
+     "W": 9,
+     "L": 8,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 17
+    },
+    "NBA": {
+     "units": 0.0,
+     "W": 15,
+     "L": 11,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 26
+    }
+   }
   }
  },
- "updated": "2026-12-21T22:50:52-07:00"
+ "updated": "2026-12-22T22:57:05-07:00"
 }
