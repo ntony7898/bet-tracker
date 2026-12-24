@@ -2395,22 +2395,22 @@
    "weight": null,
    "workout": {
     "status": "done",
-    "title": "Driving range + pickleball",
-    "duration": "1 hr driving range + 2 hr pickleball (taking turns, ~1 hr active play)",
+    "title": "Golf (VR + range) + pickleball",
+    "duration": "45 min VR golf + ~10 min range + ~1 hr 15 min active pickleball (2 hr taking turns + 15 min added)",
     "items": [
      {
-      "name": "Driving range",
-      "detail": "1 hour"
+      "name": "Golf (VR + range)",
+      "detail": "45 min VR golf with a friend + ~10 min steady ball hitting (~70–100 kcal, midpoint ~85)"
      },
      {
       "name": "Pickleball",
-      "detail": "2 hours total, taking turns (counted as ~1 hour active play)"
+      "detail": "~1 hr 15 min active play (2 hr taking turns + 15 min added; ~375–525 kcal, midpoint ~450)"
      }
     ],
     "burn": {
-     "low": 450,
-     "high": 650,
-     "mid": 550,
+     "low": 445,
+     "high": 625,
+     "mid": 535,
      "label": "rough estimate, not measured"
     },
     "notes": [
