@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "311-435-1",
+   "313-439-1",
    "49-79",
    "52-72",
    "11-10",
    "12-17",
-   "73-114-1",
-   "114-143"
+   "74-116-1",
+   "115-145"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "154-269-1",
+   "156-273-1",
    "22-55",
    "18-37",
    "0-0",
    "9-13",
-   "19-58-1",
-   "86-106"
+   "20-60-1",
+   "87-108"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "+0.49u",
-   "settled": 104,
+   "net": "-10.67u",
+   "settled": 110,
    "pending": 0
   },
   {
@@ -64,18 +64,144 @@
   },
   {
    "period": "Year 2026",
-   "net": "+61.49u",
-   "settled": 336,
+   "net": "+50.33u",
+   "settled": 342,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+61.49u",
-   "settled": 336,
+   "net": "+50.33u",
+   "settled": 342,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Wednesday, Dec 23   |   Day: 2-4   |   Tony played: 2-4   |   Net -11.16u   |   Running +50.33u",
+   "label": "Wednesday, Dec 23",
+   "tickets": [
+    {
+     "date": "2026-12-23",
+     "sport": "Ladder",
+     "game": "CHA @ ORL 5.00 PM / SA @ BKN 5.30 PM / TOR @ MEM 6.00 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 420.00 USD, payout 21.00u, Tony '200 USD' Dec 23 8.28 AM AZ in Sal's chat as a direct reply to the Max Day 1 slip, +110 FanDuel AZ price quoted by Sal, slip price not provided, ladder stake is Tony's call above the 5u flat and exempt from 2u cap):\n✅ Desmond Bane 15+ Points -330\n✅ Victor Wembanyama 25+ Points -390\n❌ Cameron Boozer 10+ Points -350",
+     "book": "FanDuel",
+     "odds": "+110",
+     "implied": "47.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 10,
+     "Profit (u)": -10,
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Desmond Bane 15+ Points -330"
+      },
+      {
+       "mark": "hit",
+       "text": "Victor Wembanyama 25+ Points -390"
+      },
+      {
+       "mark": "miss",
+       "text": "Cameron Boozer 10+ Points -350"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "sport": "NCAAM",
+     "game": "Georgetown @ UConn 1.00 PM AZ",
+     "pick": "CBB straight (payout 36.39 USD, payout 1.82u, Tony '20 USD i took it late but its +17.5 for -122' Dec 23 1.13 PM AZ in Sal's chat as a direct reply to the Georgetown +12.5 -102 slip, -122 price from Tony's own message, recommended line was Georgetown +12.5 -102 which is not logged as played, within 2u cap and matches Sal 1u sizing): Georgetown +17.5 -122",
+     "book": "FanDuel",
+     "odds": "-122",
+     "implied": "55.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "CBB straight (payout 36.39 USD, payout 1.82u, Tony '20 USD i took it late but its +17.5 for -122' Dec 23 1.13 PM AZ in Sal's chat as a direct reply to the Georgetown +12.5 -102 slip, -122 price from Tony's own message, recommended line was Georgetown +12.5 -102 which is not logged as played, within 2u cap and matches Sal 1u sizing): Georgetown +17.5 -122",
+     "legs": []
+    },
+    {
+     "date": "2026-12-23",
+     "sport": "NBA",
+     "game": "CLE @ WSH 5.00 PM AZ",
+     "pick": "NBA straight (payout 38.18 USD, payout 1.91u, Tony '20 USD at 11.5' Dec 23 5.13 PM AZ in Sal's chat as a direct reply to the Washington +10.5 -112 slip, price not given by Tony, logged at -110 under Tony's Dec 23 5.52 PM AZ rule 'Remember this if I don't reply. Make all straight bets -110', live FanDuel later showed Washington +11.5 at -108 which is not his price, recommended line was Washington +10.5 -112 which is not logged as played, within 2u cap and matches Sal 1u sizing): Washington +11.5 -110",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NBA straight (payout 38.18 USD, payout 1.91u, Tony '20 USD at 11.5' Dec 23 5.13 PM AZ in Sal's chat as a direct reply to the Washington +10.5 -112 slip, price not given by Tony, logged at -110 under Tony's Dec 23 5.52 PM AZ rule 'Remember this if I don't reply. Make all straight bets -110', live FanDuel later showed Washington +11.5 at -108 which is not his price, recommended line was Washington +10.5 -112 which is not logged as played, within 2u cap and matches Sal 1u sizing): Washington +11.5 -110",
+     "legs": []
+    },
+    {
+     "date": "2026-12-23",
+     "sport": "NBA",
+     "game": "POR @ BOS 5.30 PM AZ",
+     "pick": "NBA straight (payout 36.00 USD, payout 1.80u, Tony '20 USD but I did 21.5' Dec 23 5.50 PM AZ in Sal's chat as a direct reply to the Derrick White Over 18.5 Pts + Ast -110 slip, -125 from Tony '-125' Dec 23 5.51 PM AZ and his 'It was' Dec 23 5.52 PM AZ replying to whether -125 was meant for White, recommended line was Derrick White Over 18.5 Pts + Ast -110 which is not logged as played, within 2u cap and matches Sal 1u sizing): Derrick White Over 21.5 Pts + Ast -125",
+     "book": "FanDuel",
+     "odds": "-125",
+     "implied": "55.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NBA straight (payout 36.00 USD, payout 1.80u, Tony '20 USD but I did 21.5' Dec 23 5.50 PM AZ in Sal's chat as a direct reply to the Derrick White Over 18.5 Pts + Ast -110 slip, -125 from Tony '-125' Dec 23 5.51 PM AZ and his 'It was' Dec 23 5.52 PM AZ replying to whether -125 was meant for White, recommended line was Derrick White Over 18.5 Pts + Ast -110 which is not logged as played, within 2u cap and matches Sal 1u sizing): Derrick White Over 21.5 Pts + Ast -125",
+     "legs": []
+    },
+    {
+     "date": "2026-12-23",
+     "sport": "NBA",
+     "game": "MIN @ MIL 6.00 PM AZ",
+     "pick": "NBA straight (payout 38.52 USD, payout 1.93u, Tony '20 USD' Dec 23 5.51 PM AZ in Sal's chat as a direct reply to the Bones Hyland Over 2.5 Made Threes -108 slip, -108 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap and matches Sal 1u sizing): Bones Hyland Over 2.5 Made Threes -108",
+     "book": "FanDuel",
+     "odds": "-108",
+     "implied": "51.9%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.93,
+     "title": "NBA straight (payout 38.52 USD, payout 1.93u, Tony '20 USD' Dec 23 5.51 PM AZ in Sal's chat as a direct reply to the Bones Hyland Over 2.5 Made Threes -108 slip, -108 FanDuel AZ price quoted by Sal, slip price not provided, within 2u cap and matches Sal 1u sizing): Bones Hyland Over 2.5 Made Threes -108",
+     "legs": []
+    },
+    {
+     "date": "2026-12-23",
+     "sport": "NCAAM",
+     "game": "St. John's @ Seton Hall 6.00 PM AZ",
+     "pick": "CBB straight (payout 38.18 USD, payout 1.91u, Tony '20 USD' Dec 23 6.09 PM AZ in Sal's chat as a direct reply to the Seton Hall +7.5 -110 slip, -110 FanDuel AZ price quoted by Sal, slip price not provided, Tony did not change the line or price, within 2u cap and matches Sal 1u sizing): Seton Hall +7.5 -110",
+     "book": "FanDuel",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": 0.91,
+     "title": "CBB straight (payout 38.18 USD, payout 1.91u, Tony '20 USD' Dec 23 6.09 PM AZ in Sal's chat as a direct reply to the Seton Hall +7.5 -110 slip, -110 FanDuel AZ price quoted by Sal, slip price not provided, Tony did not change the line or price, within 2u cap and matches Sal 1u sizing): Seton Hall +7.5 -110",
+     "legs": []
+    }
+   ],
+   "day": "2-4",
+   "tony_played": "2-4",
+   "net": "-11.16u",
+   "running": "+50.33u",
+   "date": "2026-12-23"
+  },
   {
    "banner": "Tuesday, Dec 22   |   Day: 1-6   |   Tony played: 1-6   |   Net -20.90u   |   Running +61.49u",
    "label": "Tuesday, Dec 22",
@@ -16199,815 +16325,10 @@
    "date": "2026-10-23"
   },
   {
+   "date": "2026-10-22",
    "banner": "Thursday, Oct 22   |   Day: 17-21   |   Tony played: 12-15",
-   "label": "Thursday, Oct 22",
-   "tickets": [
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Under 50.5",
-     "book": "FanDuel",
-     "odds": "-105",
-     "implied": "51.2",
-     "est": "57",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 50.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "WPG @ DAL",
-     "pick": "Under 5.5",
-     "book": "FanDuel",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 5.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "MIN @ CGY",
-     "pick": "MIN -1.5",
-     "book": "FanDuel",
-     "odds": "+124",
-     "implied": "44.6",
-     "est": "48",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MIN -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "DEN @ OKC",
-     "pick": "OKC -8.5",
-     "book": "FanDuel",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "54",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "OKC -8.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Colston Loveland U43.5 rec yds",
-     "book": "FanDuel",
-     "odds": "-113",
-     "implied": "53.1",
-     "est": "60",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Colston Loveland U43.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "FLA @ PIT",
-     "pick": "Matthew Tkachuk o0.5 pts",
-     "book": "FanDuel",
-     "odds": "-265",
-     "implied": "72.6",
-     "est": "78",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Matthew Tkachuk o0.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "DEN @ OKC",
-     "pick": "Nikola Jokic o12.5 reb",
-     "book": "FanDuel",
-     "odds": "-128",
-     "implied": "56.1",
-     "est": "58",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Nikola Jokic o12.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "MIN @ CGY",
-     "pick": "Kirill Kaprizov 2+ pts (sleeper)",
-     "book": "FanDuel",
-     "odds": "+132",
-     "implied": "43.1",
-     "est": "47",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kirill Kaprizov 2+ pts (sleeper)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "D'Andre Swift u60.5 rush yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1",
-     "est": "57",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "D'Andre Swift u60.5 rush yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Rome Odunze u44.5 rec yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1",
-     "est": "58",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Rome Odunze u44.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Hunter Henry o33.5 rec yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1",
-     "est": "57",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Hunter Henry o33.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Sunderland @ Lech Poznan",
-     "pick": "Over 2.5 goals",
-     "book": "DK",
-     "odds": "-145",
-     "implied": "59.2",
-     "est": "63",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5 goals",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "AC Milan @ Bournemouth",
-     "pick": "Over 2.5 goals",
-     "book": "DK",
-     "odds": "-135",
-     "implied": "57.4",
-     "est": "60",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 2.5 goals",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Lyon @ Hoffenheim",
-     "pick": "Over 3.5 goals",
-     "book": "DK",
-     "odds": "+115",
-     "implied": "46.5",
-     "est": "49",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 3.5 goals",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Lyon @ Hoffenheim",
-     "pick": "Andrej Kramaric 2+ SOT (tentative)",
-     "book": "DK",
-     "odds": "+185",
-     "implied": "35.1",
-     "est": "38",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Andrej Kramaric 2+ SOT (tentative)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Sunderland @ Lech Poznan",
-     "pick": "Tony SGP:\n❌ Over 2.5  (1-1)\n✅ BTTS  (1-1)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony SGP:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Over 2.5  (1-1)"
-      },
-      {
-       "mark": "hit",
-       "text": "BTTS  (1-1)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Marseille @ Sturm Graz",
-     "pick": "Sturm Graz +0.5",
-     "book": "DK",
-     "odds": "-105",
-     "implied": "51.2",
-     "est": "56",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sturm Graz +0.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "CLE @ PHI",
-     "pick": "POTD: Embiid o7.5 reb",
-     "book": "FD",
-     "odds": "-154",
-     "implied": "60.6",
-     "est": "62",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "POTD: Embiid o7.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "CLE @ PHI",
-     "pick": "Jaylen Brown o6.5 reb",
-     "book": "FD",
-     "odds": "116",
-     "implied": "46.3",
-     "est": "52",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jaylen Brown o6.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "DEN @ OKC",
-     "pick": "Jared McCain o10.5 pts",
-     "book": "DK",
-     "odds": "-105",
-     "implied": "51.2",
-     "est": "54",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jared McCain o10.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "Parlay",
-     "pick": "Tony 2-leg:\n❌ Embiid o7.5 reb  (7)\n❌ McCain o10.5 pts  (4)",
-     "book": "FD",
-     "odds": "193",
-     "implied": "34.1",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 2-leg:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Embiid o7.5 reb  (7)"
-      },
-      {
-       "mark": "miss",
-       "text": "McCain o10.5 pts  (4)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "AC Milan @ Bournemouth",
-     "pick": "Bournemouth ML",
-     "book": "DK",
-     "odds": "-125",
-     "implied": "55.6",
-     "est": "60",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Bournemouth ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Crystal Palace @ Besiktas",
-     "pick": "Crystal Palace +0.5 (double chance)",
-     "book": "DK",
-     "odds": "",
-     "implied": "",
-     "est": "62",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Crystal Palace +0.5 (double chance)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Parlay",
-     "pick": "Tony 4-leg SGP+:\n✅ Bournemouth or draw  (3-0)\n✅ Over 2.5 (BOU-MIL)  (3)\n✅ Kramaric 1+ SOT  (2)\n✅ Crystal Palace or draw  (2-2)",
-     "book": "FD",
-     "odds": "261",
-     "implied": "27.7",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 4-leg SGP+:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Bournemouth or draw  (3-0)"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 2.5 (BOU-MIL)  (3)"
-      },
-      {
-       "mark": "hit",
-       "text": "Kramaric 1+ SOT  (2)"
-      },
-      {
-       "mark": "hit",
-       "text": "Crystal Palace or draw  (2-2)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Lyon @ TSG Hoffenheim",
-     "pick": "Kramaric score or assist (lotto)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kramaric score or assist (lotto)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "AC Milan @ Bournemouth",
-     "pick": "Evanilson score or assist (lotto)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Evanilson score or assist (lotto)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Benfica @ Omonia Nicosia",
-     "pick": "Pavlidis score or assist (lotto)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Pavlidis score or assist (lotto)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "Crystal Palace @ Besiktas",
-     "pick": "Mateta score or assist (lotto)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Mateta score or assist (lotto)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "NYR @ TOR",
-     "pick": "TOR ML",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "55",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "TOR ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "WPG @ DAL",
-     "pick": "Over 5.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4",
-     "est": "55",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 5.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NHL",
-     "game": "MIN @ CGY",
-     "pick": "MIN -1.5",
-     "book": "FD",
-     "odds": "+118",
-     "implied": "45.9",
-     "est": "47",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MIN -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NBA",
-     "game": "CLE @ PHI + DEN @ OKC",
-     "pick": "Tony SGPx:\n❌ Harden 6+ ast  (5)\n✅ Mitchell 25+  (32)\n✅ J.Brown 20+  (21)\n✅ Embiid 6+ reb  (7)\n- adjusted SGA/Jokic legs ⏳ (lines unknown\n- SGA 17p/2r/3a\n- Jokic 13p/7r/5a)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony SGPx:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Harden 6+ ast  (5)"
-      },
-      {
-       "mark": "hit",
-       "text": "Mitchell 25+  (32)"
-      },
-      {
-       "mark": "hit",
-       "text": "J.Brown 20+  (21)"
-      },
-      {
-       "mark": "hit",
-       "text": "Embiid 6+ reb  (7)"
-      },
-      {
-       "mark": "none",
-       "text": "adjusted SGA/Jokic legs ⏳ (lines unknown"
-      },
-      {
-       "mark": "none",
-       "text": "SGA 17p/2r/3a"
-      },
-      {
-       "mark": "none",
-       "text": "Jokic 13p/7r/5a)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "Soccer",
-     "game": "UEL/UECL",
-     "pick": "Tony 4-leg SOA parlay:\n✅ Kramaric  (2 SOT)\n✅ Mateta  (2 SOT)\n✅ Evanilson SOA  (1)\n✅ Pavlidis ATG  (1G)",
-     "book": "FD",
-     "odds": "+1046",
-     "implied": "8.7",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 4-leg SOA parlay:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Kramaric  (2 SOT)"
-      },
-      {
-       "mark": "hit",
-       "text": "Mateta  (2 SOT)"
-      },
-      {
-       "mark": "hit",
-       "text": "Evanilson SOA  (1)"
-      },
-      {
-       "mark": "hit",
-       "text": "Pavlidis ATG  (1G)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Patriots +3 (Tony straight)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Patriots +3 (Tony straight)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Luther Burden o56.5 rec yds (Tony straight)",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Luther Burden o56.5 rec yds (Tony straight)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Tony SGP:\n❌ Swift u60.5  (78 rush)\n✅ Henry o33.5  (71)\n❌ Pats +3  (L 24-30)\n✅ Burden o56.5  (130)",
-     "book": "FD",
-     "odds": "+711",
-     "implied": "12.3",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony SGP:",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Swift u60.5  (78 rush)"
-      },
-      {
-       "mark": "hit",
-       "text": "Henry o33.5  (71)"
-      },
-      {
-       "mark": "miss",
-       "text": "Pats +3  (L 24-30)"
-      },
-      {
-       "mark": "hit",
-       "text": "Burden o56.5  (130)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "Tony 8-leg SGP (30% boost):\n❌ AJ Brown 50+  (48)\n✅ Burden 40+  (130)\n✅ Henry 25+  (71)\n✅ U62.5  (54)\n✅ NE +10.5  (-6)\n✅ Swift 60+ rush+rec  (90)\n✅ Maye 225+ pass+rush  (347)\n✅ Caleb 225+ pass+rush  (326)",
-     "book": "FD",
-     "odds": "+1018",
-     "implied": "8.9",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 8-leg SGP",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "AJ Brown 50+  (48)"
-      },
-      {
-       "mark": "hit",
-       "text": "Burden 40+  (130)"
-      },
-      {
-       "mark": "hit",
-       "text": "Henry 25+  (71)"
-      },
-      {
-       "mark": "hit",
-       "text": "U62.5  (54)"
-      },
-      {
-       "mark": "hit",
-       "text": "NE +10.5  (-6)"
-      },
-      {
-       "mark": "hit",
-       "text": "Swift 60+ rush+rec  (90)"
-      },
-      {
-       "mark": "hit",
-       "text": "Maye 225+ pass+rush  (347)"
-      },
-      {
-       "mark": "hit",
-       "text": "Caleb 225+ pass+rush  (326)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-22",
-     "sport": "NFL",
-     "game": "NE @ CHI",
-     "pick": "TD parlay:\n✅ Rhamondre Stevenson ATD -110  (1 TD)\n❌ A.J. Brown ATD +140  (0)\n✅ Colston Loveland ATD +165  (1 TD) (bet365 safety net: stake back if it loses) [lost\n- Stevenson ATD hit\n- A.J. Brown no TD\n- bet365 safety net refunds stake]",
-     "book": "bet365",
-     "odds": "+1050",
-     "implied": "8.7",
-     "est": "",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "TD parlay:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Rhamondre Stevenson ATD -110  (1 TD)"
-      },
-      {
-       "mark": "miss",
-       "text": "A.J. Brown ATD +140  (0)"
-      },
-      {
-       "mark": "hit",
-       "text": "Colston Loveland ATD +165  (1 TD) (bet365 safety net: stake back if it loses) [lost"
-      },
-      {
-       "mark": "none",
-       "text": "Stevenson ATD hit"
-      },
-      {
-       "mark": "none",
-       "text": "A.J. Brown no TD"
-      },
-      {
-       "mark": "none",
-       "text": "bet365 safety net refunds stake]"
-      }
-     ]
-    }
-   ],
-   "day": "17-21",
-   "tony_played": "12-15",
-   "date": "2026-10-22"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-21",
@@ -17456,13 +16777,13 @@
    "rows": [
     [
      "All picks",
-     "36-68",
+     "38-72",
      "4-6",
      "5-14",
      "0-0",
      "1-0",
-     "6-21",
-     "20-27"
+     "7-23",
+     "21-29"
     ],
     [
      "Favorites",
@@ -17476,17 +16797,17 @@
     ],
     [
      "Tony played",
-     "36-68",
+     "38-72",
      "4-6",
      "5-14",
      "0-0",
      "1-0",
-     "6-21",
-     "20-27"
+     "7-23",
+     "21-29"
     ]
    ],
    "units": {
-    "net": "+0.49u",
+    "net": "-10.67u",
     "pending": ""
    }
   },
@@ -17588,8 +16909,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 819,
- "version": "dac2220bd2",
+ "ticket_count": 825,
+ "version": "ff2e4f5fb7",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -17601,26 +16922,26 @@
   },
   "NHL": {
    "u": 0.0,
-   "W": 18,
-   "L": 11,
+   "W": 20,
+   "L": 16,
    "v": 2,
-   "n": 31,
+   "n": 38,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 22,
-   "L": 24,
+   "W": 33,
+   "L": 27,
    "v": 1,
-   "n": 47,
+   "n": 61,
    "h": 0
   },
   "NFL": {
    "u": 0.0,
-   "W": 14,
-   "L": 4,
+   "W": 16,
+   "L": 12,
    "v": 0,
-   "n": 18,
+   "n": 28,
    "h": 0
   },
   "NCAAF": {
@@ -17633,21 +16954,21 @@
   },
   "NBA": {
    "u": 0.0,
-   "W": 19,
-   "L": 17,
+   "W": 21,
+   "L": 22,
    "v": 0,
-   "n": 36,
+   "n": 43,
    "h": 0
   }
  },
- "live_ticket_count": 672,
+ "live_ticket_count": 640,
  "totals": {
   "grand": [
-   61.49,
-   311,
-   435,
+   50.33,
+   313,
+   439,
    69,
-   819
+   825
   ],
   "m2026-10": [
    14.32,
@@ -17664,18 +16985,18 @@
    307
   ],
   "m2026-12": [
-   0.49,
-   36,
-   68,
+   -10.67,
+   38,
+   72,
    0,
-   104
+   110
   ],
   "sLadder": [
-   61.69,
+   51.69,
    34,
-   20,
+   21,
    0,
-   55
+   56
   ],
   "sMLB": [
    0.0,
@@ -17692,11 +17013,11 @@
    10
   ],
   "sNBA": [
-   -26.03,
-   73,
-   113,
+   -27.1,
+   74,
+   115,
    0,
-   211
+   214
   ],
   "sNCAAF": [
    -0.83,
@@ -17706,11 +17027,11 @@
    38
   ],
   "sNCAAM": [
-   -4.52,
-   4,
-   11,
+   -4.61,
+   5,
+   12,
    0,
-   15
+   17
   ],
   "sNFL": [
    -3.56,
@@ -17741,14 +17062,14 @@
    2
   ],
   "y2026": [
-   61.49,
-   311,
-   435,
+   50.33,
+   313,
+   439,
    69,
-   819
+   825
   ]
  },
- "prune_cutoff": "2026-10-22",
+ "prune_cutoff": "2026-10-23",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -17766,14 +17087,14 @@
     "units": {
      "NFL": -4.01,
      "NHL": -10.03,
-     "NBA": -17.4,
+     "NBA": -18.47,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 48.83
+     "Multi": 38.74
     },
-    "total": 0.49
+    "total": -10.67
    },
    {
     "period": "November 2026",
@@ -17808,14 +17129,14 @@
     "units": {
      "NFL": -3.56,
      "NHL": -15.46,
-     "NBA": -26.03,
+     "NBA": -27.1,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 97.5
+     "Multi": 87.41
     },
-    "total": 61.49
+    "total": 50.33
    }
   ]
  }
