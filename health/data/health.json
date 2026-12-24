@@ -2248,7 +2248,7 @@
      "sugar_g": 12.7,
      "potassium_mg": 1610,
      "approx": true,
-     "note": "No breakfast logged yet",
+     "note": "No breakfast logged",
      "fiber_approx": true,
      "sugar_approx": true
     },
@@ -2312,8 +2312,8 @@
     "potassium_mg": 2745,
     "potassium_note": "at least",
     "approx": true,
-    "status": "partial",
-    "note": "No breakfast logged yet. Hal's net (food minus Hank's burn of about 220): about 1,480 kcal.",
+    "status": "complete",
+    "note": "No breakfast logged. Hal closed the day on Dec 24 at 12:17 AM. Hal's net (food minus Hank's burn of about 220): about 1,480 kcal.",
     "fiber_g": 14.9,
     "sugar_g": 29.1,
     "fiber_approx": true,
@@ -2324,6 +2324,11 @@
      "name": "BoySea Shilajit (1) + Sea Moss (2)",
      "detail": "morning, thumbs-up, 0 kcal",
      "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "not confirmed"
     }
    ],
    "weight": null,
