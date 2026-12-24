@@ -1,0 +1,2371 @@
+{
+ "meta": {
+  "app": "Tony's health app (private prototype)",
+  "schema_version": 1,
+  "generated": "2026-12-23 (Arizona time)",
+  "notes": "Only values the bots recorded are stored. null means not recorded (shown as 'missing'). The bots' 'about'/'approximate' labels are kept via the approx flags.",
+  "sources": {
+   "hal": "Hal · Calorie Tracker chat (nightly food logs and later corrections) and sources/hal-dec23-2026.txt",
+   "hank": "Hank · Workout Coach chat and sources/hank-workouts-2026-12-23.txt",
+   "harper": "Harper · Food Prep chat (meal-prep recipes only; no daily intake records found)"
+  }
+ },
+ "profile": {
+  "name": "Tony",
+  "calorie_goal_kcal": 1500,
+  "calorie_goal_note": "About 1,500 kcal/day. Tony confirmed on Dec 14, 2026 that he wants to stay around 1,500 kcal.",
+  "weight_goal_lb": 150,
+  "start_weight": {
+   "lb": 165,
+   "date": "2026-12-01",
+   "approx": false,
+   "source": "Tony to Hal, Dec 1, 2026"
+  },
+  "height": "5 ft 6 in",
+  "shoulder_note": "Since Dec 22, 2026: back shoulder pinched. Workouts stay easy and shoulder-friendly until Tony says his shoulder is good."
+ },
+ "days": [
+  {
+   "date": "2026-12-01",
+   "meals": [
+    {
+     "slot": "Dinner",
+     "time": "6:13 PM",
+     "name": "Shrimp fettuccine in creamy sauce, 2 slices cheese garlic bread, sriracha drizzle",
+     "kcal": 1370,
+     "protein_g": 69,
+     "carbs_g": 150,
+     "fat_g": 54,
+     "sodium_mg": null,
+     "fiber_g": 9.3,
+     "sugar_g": 12,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "High end, approximate. Hal logged dinner at about 1,370 kcal: 850 pasta, 500 cheese garlic bread, 20 sriracha. Macros ~69 P / 150 C / 54 F from Hal's full history, approximate.",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:21 PM",
+     "name": "Equip Prime Protein Strawberry, 1 scoop",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1480,
+    "protein_g": 89,
+    "carbs_g": 150,
+    "fat_g": 56,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 10.3,
+    "sugar_g": 12,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "Pure Encapsulations Magnesium (glycinate)",
+     "detail": "before bed",
+     "status": "taken",
+     "note": "Confirmed the next morning (Dec 2, 8:36 AM)"
+    }
+   ],
+   "weight": {
+    "lb": 165,
+    "approx": false,
+    "note": "Tony: \"I weigh 165\""
+   },
+   "workout": null,
+   "notes": [
+    "Day macros are Hal's high-end approximate estimate for the whole day."
+   ],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "meals": [
+    {
+     "slot": "Lunch",
+     "time": "~12:30 PM",
+     "name": "Beef pho, regular bowl (Pho 32), plus hoisin and sriracha",
+     "kcal": 700,
+     "protein_g": 35,
+     "carbs_g": 102,
+     "fat_g": 16,
+     "sodium_mg": null,
+     "fiber_g": 4.4,
+     "sugar_g": 14.3,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "~5:54 PM",
+     "name": "Equip Prime Protein Strawberry, 1 scoop",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "~6:26 PM",
+     "name": "NY strip, 1 tbsp butter, Bob Evans mac & cheese, hot sauce (left some steak)",
+     "kcal": 745,
+     "protein_g": null,
+     "carbs_g": null,
+     "fat_g": null,
+     "sodium_mg": null,
+     "fiber_g": 0.8,
+     "sugar_g": 4.2,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1555,
+    "protein_g": 102,
+    "carbs_g": 133,
+    "fat_g": 65,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 6.2,
+    "sugar_g": 18.5,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 + BoySea Sea Moss",
+     "detail": "evening, reported 6:22 PM",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "rest",
+    "title": "No Muay Thai",
+    "items": [],
+    "notes": [
+     "Hank logged: no Muay Thai today because Tony was feeling under the weather. Tony said he might run or walk a couple of miles; that was never confirmed."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "meals": [
+    {
+     "slot": "Lunch",
+     "time": "1:17 PM",
+     "name": "1 box high-protein mapo tofu with green onions (no breakfast)",
+     "kcal": 705,
+     "protein_g": 49,
+     "carbs_g": 71,
+     "fat_g": 23,
+     "sodium_mg": null,
+     "fiber_g": 1.9,
+     "sugar_g": 2.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:08 PM",
+     "name": "Equip Prime Protein Strawberry, 1 scoop",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "6:19 PM",
+     "name": "Domino's medium thin crust, about 8 squares, pepperoni, sausage, jalapeño",
+     "kcal": 900,
+     "protein_g": 38,
+     "carbs_g": 70,
+     "fat_g": 52,
+     "sodium_mg": null,
+     "fiber_g": 6,
+     "sugar_g": 4,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1715,
+    "protein_g": 107,
+    "carbs_g": 141,
+    "fat_g": 77,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 8.9,
+    "sugar_g": 6.8,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit + Sea Moss",
+     "detail": "morning",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Light leg day",
+    "duration": null,
+    "items": [
+     {
+      "name": "Back squats",
+      "detail": "5×10, working up: bar, then 15, 25, 45, 45 lb plates per side (about 45, 75, 95, 135, 135 lb total)"
+     },
+     {
+      "name": "Incline walk",
+      "detail": "about 20 min, 9% incline, 2.7 mph"
+     }
+    ],
+    "burn": {
+     "low": 230,
+     "high": 300,
+     "mid": 265,
+     "label": "rough estimate, not measured"
+    },
+    "notes": [
+     "Hank noted this estimate assumed 165 lb, which Tony never gave him."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "meals": [
+    {
+     "slot": "Meal",
+     "time": null,
+     "name": "3 Taco Bell Beefy Potato Loaded Grillers",
+     "kcal": 1440,
+     "protein_g": 36,
+     "carbs_g": 168,
+     "fat_g": 69,
+     "sodium_mg": null,
+     "fiber_g": 15,
+     "sugar_g": 9,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "From Taco Bell's published numbers. Added the next morning (Dec 5).",
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Meal",
+     "time": null,
+     "name": "Rest of the steak, 1 egg, and Shin Ramyun without the soup",
+     "kcal": 720,
+     "protein_g": 39,
+     "carbs_g": 70,
+     "fat_g": 33,
+     "sodium_mg": null,
+     "fiber_g": 2.4,
+     "sugar_g": 2.4,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added the next morning (Dec 5).",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2160,
+    "protein_g": 75,
+    "carbs_g": 238,
+    "fat_g": 102,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "At the 9 PM summary nothing was logged; both meals were added on Dec 5 at 9:41 AM.",
+    "fiber_g": 17.4,
+    "sugar_g": 11.4,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit + Sea Moss",
+     "detail": null,
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "9:51 AM",
+     "name": "3 fried eggs, about 2 tsp butter, half of the second NY strip (about 5 oz raw)",
+     "kcal": 605,
+     "protein_g": 50,
+     "carbs_g": 1,
+     "fat_g": 45,
+     "sodium_mg": null,
+     "fiber_g": 0,
+     "sugar_g": 0.6,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 605,
+    "protein_g": 50,
+    "carbs_g": 1,
+    "fat_g": 45,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "partial",
+    "note": "Only breakfast was logged. Hal said no other meals were logged.",
+    "fiber_g": 0,
+    "sugar_g": 0.6,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit + Sea Moss",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "meals": [
+    {
+     "slot": "Lunch",
+     "time": "12:49 PM",
+     "name": "Pho Thuan Thanh 3A Pho Tai Nam (rare steak and brisket), regular",
+     "kcal": 650,
+     "protein_g": 38,
+     "carbs_g": 85,
+     "fat_g": 17,
+     "sodium_mg": null,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Hal reported fiber ~3.4 g and sugar ~3.8 g for the pho and chili oil together."
+    },
+    {
+     "slot": "Add-on",
+     "time": null,
+     "name": "Chili oil, about 1 tbsp",
+     "kcal": 120,
+     "protein_g": 0,
+     "carbs_g": 0,
+     "fat_g": 14,
+     "sodium_mg": null,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Hal reported fiber ~3.4 g and sugar ~3.8 g for the pho and chili oil together."
+    }
+   ],
+   "totals": {
+    "kcal": 770,
+    "protein_g": 38,
+    "carbs_g": 85,
+    "fat_g": 31,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "partial",
+    "note": "Only lunch was logged.",
+    "fiber_g": 3.4,
+    "sugar_g": 3.8,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 + BoySea Sea Moss",
+     "detail": null,
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "meals": [
+    {
+     "slot": "Lunch",
+     "time": "12:39 PM",
+     "name": "1 box high-protein mapo tofu meal prep with green onions",
+     "kcal": 705,
+     "protein_g": 49,
+     "carbs_g": 71,
+     "fat_g": 23,
+     "sodium_mg": null,
+     "fiber_g": 1.9,
+     "sugar_g": 2.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 705,
+    "protein_g": 49,
+    "carbs_g": 71,
+    "fat_g": 23,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "partial",
+    "note": "Only lunch was logged.",
+    "fiber_g": 1.9,
+    "sugar_g": 2.8,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "reported 9:07 AM",
+     "name": "QuikTrip Sausage, Egg & Cheese Croissant",
+     "kcal": 590,
+     "protein_g": 18,
+     "carbs_g": 28,
+     "fat_g": 46,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 5,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "QuikTrip standard build",
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Lunch",
+     "time": "1:25 PM",
+     "name": "1 box high-protein mapo tofu meal prep with green onions",
+     "kcal": 705,
+     "protein_g": 49,
+     "carbs_g": 71,
+     "fat_g": 23,
+     "sodium_mg": null,
+     "fiber_g": 1.9,
+     "sugar_g": 2.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "9:30 PM",
+     "name": "Bacon burger",
+     "kcal": 690,
+     "protein_g": 36,
+     "carbs_g": 41,
+     "fat_g": 41,
+     "sodium_mg": null,
+     "fiber_g": 1.4,
+     "sugar_g": 7.9,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added after the 9 PM summary",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": null,
+     "name": "Equip Prime Protein Strawberry, 1 scoop",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "Added the next day (Dec 9, 7:43 PM)",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2095,
+    "protein_g": 123,
+    "carbs_g": 140,
+    "fat_g": 112,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 1,295; the burger and protein drink were added later.",
+    "fiber_g": 5.3,
+    "sugar_g": 15.7,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
+   "weight": {
+    "lb": 162,
+    "approx": true,
+    "note": "About 162 lb with workout clothes on (Tony to Hank, 6:21 PM)"
+   },
+   "workout": {
+    "status": "done",
+    "title": "Back + biceps",
+    "duration": "about 40 min of lifting",
+    "items": [
+     {
+      "name": "Warm-up: incline walk",
+      "detail": "5 min, 9% incline, speed 3"
+     },
+     {
+      "name": "Seated cable row",
+      "detail": "4×10: 100, 100, 120, 120 lb"
+     },
+     {
+      "name": "Hammer curls",
+      "detail": "3×10 at 20 lb"
+     },
+     {
+      "name": "Single-arm DB row",
+      "detail": "3 sets at 50, 50, 60 lb; 10 per side on the 50 lb sets; reps on the 60 lb set not reported"
+     },
+     {
+      "name": "Lat pulldown",
+      "detail": "3×10 at 120 lb"
+     },
+     {
+      "name": "Straight-arm pulldown",
+      "detail": "50 lb ×10, 57.5 lb ×10, 57.5 lb ×8"
+     },
+     {
+      "name": "Standing DB curls",
+      "detail": "20 lb ×10; 3 sets logged"
+     },
+     {
+      "name": "Sauna",
+      "detail": "10 min"
+     }
+    ],
+    "burn": {
+     "low": 240,
+     "high": 320,
+     "mid": 280,
+     "label": "rough estimate, not measured"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "meals": [
+    {
+     "slot": "Protein drink",
+     "time": "7:43 PM",
+     "name": "Equip Prime Protein Strawberry, 1 scoop",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Meal",
+     "time": "eaten earlier",
+     "name": "1 box high-protein mapo tofu meal prep",
+     "kcal": 705,
+     "protein_g": 49,
+     "carbs_g": 71,
+     "fat_g": 23,
+     "sodium_mg": null,
+     "fiber_g": 1.9,
+     "sugar_g": 2.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "7:56 PM",
+     "name": "Sliced steak, Idahoan Loaded Baked mashed potatoes, soy/chili oil/sugar/Dijon sauce",
+     "kcal": 750,
+     "protein_g": 41,
+     "carbs_g": 55,
+     "fat_g": 41,
+     "sodium_mg": null,
+     "fiber_g": 2.7,
+     "sugar_g": 10.1,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1565,
+    "protein_g": 110,
+    "carbs_g": 126,
+    "fat_g": 66,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 5.6,
+    "sugar_g": 12.9,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 + BoySea Sea Moss",
+     "detail": null,
+     "status": "taken"
+    },
+    {
+     "name": "Pure Encapsulations Magnesium (glycinate)",
+     "detail": "night",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Muay Thai",
+    "duration": "about 1.5 hours",
+    "items": [
+     {
+      "name": "Muay Thai",
+      "detail": "about 1.5 hours, heavy intensity, lots of sweating"
+     }
+    ],
+    "burn": {
+     "low": 750,
+     "high": 1100,
+     "mid": 900,
+     "label": "rough estimate, not measured"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "8:32 AM",
+     "name": "Small chorizo, potato and egg burrito",
+     "kcal": 550,
+     "protein_g": 20,
+     "carbs_g": 45,
+     "fat_g": 32,
+     "sodium_mg": null,
+     "fiber_g": 4.1,
+     "sugar_g": 4.5,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": "1:08 PM",
+     "name": "Mapo tofu meal prep",
+     "kcal": 705,
+     "protein_g": 49,
+     "carbs_g": 71,
+     "fat_g": 23,
+     "sodium_mg": null,
+     "fiber_g": 1.9,
+     "sugar_g": 2.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:38 PM",
+     "name": "Equip Strawberry",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "6:38 PM",
+     "name": "1.5 servings leftover mash and lemongrass pork",
+     "kcal": 405,
+     "protein_g": 26,
+     "carbs_g": 35,
+     "fat_g": 18,
+     "sodium_mg": null,
+     "fiber_g": 1.5,
+     "sugar_g": 4,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1770,
+    "protein_g": 115,
+    "carbs_g": 151,
+    "fat_g": 75,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 8.5,
+    "sugar_g": 11.3,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit + Sea Moss",
+     "detail": "morning",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "skipped",
+    "title": "Skipped",
+    "items": [],
+    "notes": [
+     "Hank logged today as a skip; Tony said he'd try to make it up on the weekend."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "Shin Ramyun, soup not finished",
+     "kcal": 450,
+     "protein_g": 9,
+     "carbs_g": 70,
+     "fat_g": 16,
+     "sodium_mg": null,
+     "fiber_g": 2.4,
+     "sugar_g": 2.2,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "Beef pho from Pho 32",
+     "kcal": 600,
+     "protein_g": 35,
+     "carbs_g": 80,
+     "fat_g": 15,
+     "sodium_mg": null,
+     "fiber_g": 3.2,
+     "sugar_g": 3.5,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "8:48 PM",
+     "name": "KFC Dune meal, 4 tenders (skipped 2nd treat, few sips of lemonade)",
+     "kcal": 1265,
+     "protein_g": null,
+     "carbs_g": null,
+     "fat_g": null,
+     "sodium_mg": null,
+     "fiber_g": 4,
+     "sugar_g": 26.7,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Lowered from 1,510 after Tony said he skipped a treat and most of the drink.",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2315,
+    "protein_g": 100,
+    "carbs_g": 267,
+    "fat_g": 95,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 1,050; the KFC dinner was added at 8:51 PM.",
+    "fiber_g": 9.6,
+    "sugar_g": 32.4,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "taken",
+     "note": "Listed in Hal's full history (Dec 23)."
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "meals": [
+    {
+     "slot": "Meal",
+     "time": "reported 12:28 PM",
+     "name": "Egg tacos: 3 eggs, dash of fish sauce, about 1 oz mozzarella, 3 flour tortillas, about 1 tsp butter",
+     "kcal": 695,
+     "protein_g": 33,
+     "carbs_g": 62,
+     "fat_g": 34,
+     "sodium_mg": null,
+     "fiber_g": 3,
+     "sugar_g": 3.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 695,
+    "protein_g": 33,
+    "carbs_g": 62,
+    "fat_g": 34,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "partial",
+    "note": "Only the egg tacos were logged.",
+    "fiber_g": 3,
+    "sugar_g": 3.8,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 + Sea Moss",
+     "detail": "thumbs-up on morning reminder",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night of Dec 11",
+     "status": "taken",
+     "note": "Logged Dec 12 as \"last night's magnesium\""
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "12:20 PM",
+     "name": "Bacon breakfast burrito from Sabina's Taco Shop",
+     "kcal": 900,
+     "protein_g": 35,
+     "carbs_g": 75,
+     "fat_g": 50,
+     "sodium_mg": null,
+     "fiber_g": 6.7,
+     "sugar_g": 7.4,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Salsa cups not counted",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Meal",
+     "time": null,
+     "name": "Second breakfast burrito",
+     "kcal": 900,
+     "protein_g": 35,
+     "carbs_g": 75,
+     "fat_g": 50,
+     "sodium_mg": null,
+     "fiber_g": 6.7,
+     "sugar_g": 7.4,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added the next morning (Dec 14)",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Tom Yum Shin Ramyun (with soup) and about 2 oz char siu",
+     "kcal": 680,
+     "protein_g": 25,
+     "carbs_g": 88,
+     "fat_g": 26,
+     "sodium_mg": null,
+     "fiber_g": 3.2,
+     "sugar_g": 9.7,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added the next morning (Dec 14)",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2480,
+    "protein_g": 95,
+    "carbs_g": 238,
+    "fat_g": 126,
+    "sodium_mg": null,
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 900; two more meals were added on Dec 14.",
+    "fiber_g": 16.6,
+    "sugar_g": 24.5,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night of Dec 13",
+     "status": "taken",
+     "note": "Logged Dec 14, 8:34 AM as \"last night's magnesium\""
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "morning",
+     "name": "Sausage McMuffin with Egg (McDonald's)",
+     "kcal": 480,
+     "protein_g": 20,
+     "carbs_g": 30,
+     "fat_g": 31,
+     "sodium_mg": 830,
+     "fiber_g": 2,
+     "sugar_g": 2,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "McDonald's official numbers. Added the next morning (Dec 15).",
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Snack",
+     "time": "11:29 AM",
+     "name": "Chomps Original Turkey Stick",
+     "kcal": 80,
+     "protein_g": 12,
+     "carbs_g": 0,
+     "fat_g": 3.5,
+     "sodium_mg": 390,
+     "fiber_g": 0,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Snack",
+     "time": "11:36 AM",
+     "name": "Trader Joe's Nacho Cheese Rolled Chips, 1 oz",
+     "kcal": 140,
+     "protein_g": 2,
+     "carbs_g": 17,
+     "fat_g": 7,
+     "sodium_mg": 280,
+     "fiber_g": 2,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Lunch",
+     "time": "11:45 AM",
+     "name": "Small ahi poke bowl (half rice, half spring mix)",
+     "kcal": 785,
+     "protein_g": 38,
+     "carbs_g": 55,
+     "fat_g": 45,
+     "sodium_mg": null,
+     "fiber_g": 5.6,
+     "sugar_g": 8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "~7:20 PM",
+     "name": "Bolognese with parmesan",
+     "kcal": 585,
+     "protein_g": 51.5,
+     "carbs_g": 62,
+     "fat_g": 15.3,
+     "sodium_mg": 265,
+     "fiber_g": 10.3,
+     "sugar_g": 8.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "~7:25 PM",
+     "name": "Usual mix (Equip + BCAA + creatine)",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2180,
+    "protein_g": 143.5,
+    "carbs_g": 164,
+    "fat_g": 103.8,
+    "sodium_mg": 1765,
+    "sodium_note": "at least",
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 1,700; the McMuffin was added on Dec 15.",
+    "fiber_g": 20.9,
+    "sugar_g": 18.9,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 + Sea Moss",
+     "detail": "1 capsule of each, 0 kcal",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "taken",
+     "note": "Listed in Hal's full history (Dec 23)."
+    }
+   ],
+   "weight": {
+    "lb": 160,
+    "approx": true,
+    "note": "Tony to Hal: \"weight 160\""
+   },
+   "workout": {
+    "status": "done",
+    "title": "Chest + triceps",
+    "duration": "about 50 min, incl. 5-min incline-walk warm-up",
+    "items": [
+     {
+      "name": "Neutral-grip DB bench",
+      "detail": "40 lb ×10, 40 lb ×10, 50 lb ×8, 50 lb ×8"
+     },
+     {
+      "name": "Rope pushdowns",
+      "detail": "45 lb, 4×10 (paired with bench)"
+     },
+     {
+      "name": "Slight-incline press",
+      "detail": "3×10 at 35 lb"
+     },
+     {
+      "name": "Triceps extension",
+      "detail": "3×10 at 35 lb"
+     },
+     {
+      "name": "Pec fly machine",
+      "detail": "3×10 at 105 lb"
+     },
+     {
+      "name": "Incline walk",
+      "detail": "10 min (reported next morning)"
+     },
+     {
+      "name": "Sauna",
+      "detail": "10 min (reported next morning)"
+     }
+    ],
+    "burn": {
+     "low": 240,
+     "high": 410,
+     "mid": 325,
+     "label": "rough estimate, not measured"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "meals": [
+    {
+     "slot": "Snack",
+     "time": "10:58 AM",
+     "name": "Trader Joe's Nacho Cheese Rolled Chips, about 1.5 servings",
+     "kcal": 210,
+     "protein_g": 3,
+     "carbs_g": 25.5,
+     "fat_g": 10.5,
+     "sodium_mg": 420,
+     "fiber_g": 3,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "No breakfast. High end of \"1, maybe 1.5\".",
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Lunch",
+     "time": "12:51 PM",
+     "name": "1 box homemade bolognese topped with 1 tbsp Kraft parmesan",
+     "kcal": 585,
+     "protein_g": 51.5,
+     "carbs_g": 62,
+     "fat_g": 15.3,
+     "sodium_mg": 265,
+     "fiber_g": 10.3,
+     "sugar_g": 8.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "8:50 PM",
+     "name": "3 carne asada street tacos",
+     "kcal": 600,
+     "protein_g": 36,
+     "carbs_g": 54,
+     "fat_g": 27,
+     "sodium_mg": 1050,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added after the 9 PM summary Hal reported fiber ~7.5 g and sugar ~3 g for the 3 carne asada tacos and 2 chicken tacos together."
+    },
+    {
+     "slot": "Dinner",
+     "time": "8:50 PM",
+     "name": "2 chicken street tacos",
+     "kcal": 350,
+     "protein_g": 24,
+     "carbs_g": 36,
+     "fat_g": 12,
+     "sodium_mg": 600,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added after the 9 PM summary Hal reported fiber ~7.5 g and sugar ~3 g for the 3 carne asada tacos and 2 chicken tacos together."
+    },
+    {
+     "slot": "Drink",
+     "time": "8:50 PM",
+     "name": "2 Modelo Especial, 12 oz each",
+     "kcal": 288,
+     "protein_g": 2,
+     "carbs_g": 8,
+     "fat_g": 0,
+     "sodium_mg": null,
+     "fiber_g": 0,
+     "sugar_g": 0.5,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "Label numbers. Added after the 9 PM summary",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2033,
+    "protein_g": 116.7,
+    "carbs_g": 185.7,
+    "fat_g": 64.8,
+    "sodium_mg": 2335,
+    "sodium_note": "about",
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "Hal's full history (Dec 23) gives about 2,033 kcal and 116.7 P / 185.7 C / 64.8 F; the earlier day log said about 2,035.",
+    "fiber_g": 20.8,
+    "sugar_g": 12.3,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1 capsule) + Sea Moss (2 capsules)",
+     "detail": "confirmed 5:53 PM, 0 kcal",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Legs",
+    "duration": "about 45 min, incl. 5-min incline-walk warm-up",
+    "items": [
+     {
+      "name": "Squats",
+      "detail": "135 lb ×10, 155 lb ×8, 165 lb ×8, 165 lb ×6"
+     },
+     {
+      "name": "Romanian deadlift",
+      "detail": "3×8 at 135 lb"
+     },
+     {
+      "name": "Seated calf raises",
+      "detail": "45 lb ×15, 90 lb ×15, 90 lb ×12"
+     },
+     {
+      "name": "Bulgarian split squats",
+      "detail": "two 20 lb DBs, 3 sets; set 2 was 10 per leg; set 1 and set 3 reps not reported"
+     },
+     {
+      "name": "Leg curls",
+      "detail": "skipped"
+     },
+     {
+      "name": "Sauna",
+      "detail": "10 min"
+     }
+    ],
+    "burn": {
+     "low": 190,
+     "high": 330,
+     "mid": 260,
+     "label": "rough estimate, not measured"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "8:13 AM",
+     "name": "Smaller bacon, potato, egg and cheese burrito",
+     "kcal": 600,
+     "protein_g": 25,
+     "carbs_g": 50,
+     "fat_g": 32,
+     "sodium_mg": 1050,
+     "fiber_g": 4.5,
+     "sugar_g": 4.9,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "Bolognese box with parmesan",
+     "kcal": 585,
+     "protein_g": 51.5,
+     "carbs_g": 62,
+     "fat_g": 15.3,
+     "sodium_mg": 265,
+     "fiber_g": 10.3,
+     "sugar_g": 8.8,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Added the next morning (Dec 17, 7:39 AM)",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:08 PM",
+     "name": "Usual mix",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "6:28 PM",
+     "name": "BBQ plate: brisket, pulled pork, smoked sausage, mashed potatoes, gravy",
+     "kcal": 1270,
+     "protein_g": 67,
+     "carbs_g": 62,
+     "fat_g": 82,
+     "sodium_mg": 2800,
+     "fiber_g": 5.2,
+     "sugar_g": 17.5,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2565,
+    "protein_g": 163.5,
+    "carbs_g": 174,
+    "fat_g": 131,
+    "sodium_mg": 4115,
+    "sodium_note": "at least",
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 1,980; the bolognese lunch was added on Dec 17.",
+    "fiber_g": 21,
+    "sugar_g": 31.2,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1) + Sea Moss (2)",
+     "detail": "6:08 PM",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged from a thumbs-up"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "8:06 AM",
+     "name": "Bacon, potato, egg and cheese burrito",
+     "kcal": 600,
+     "protein_g": 25,
+     "carbs_g": 50,
+     "fat_g": 32,
+     "sodium_mg": 1050,
+     "fiber_g": 4.5,
+     "sugar_g": 4.9,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": "reported 6:52 PM",
+     "name": "1 bolognese box with parmesan",
+     "kcal": 585,
+     "protein_g": 51.5,
+     "carbs_g": 62,
+     "fat_g": 15.3,
+     "sodium_mg": 265,
+     "fiber_g": 10.3,
+     "sugar_g": 8.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:50 PM",
+     "name": "Usual mix",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Appetizer",
+     "time": "6:50 PM",
+     "name": "2 lettuce wraps with char siu pork and onion",
+     "kcal": 175,
+     "protein_g": 15,
+     "carbs_g": 10,
+     "fat_g": 8,
+     "sodium_mg": 500,
+     "fiber_g": 0.7,
+     "sugar_g": 6.5,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "7:16 PM",
+     "name": "Small bowl of rice and seasoned pork",
+     "kcal": 530,
+     "protein_g": 27,
+     "carbs_g": 39,
+     "fat_g": 28,
+     "sodium_mg": 750,
+     "fiber_g": 0.8,
+     "sugar_g": 10.6,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2000,
+    "protein_g": 138.5,
+    "carbs_g": 161,
+    "fat_g": 85.3,
+    "sodium_mg": 2565,
+    "sodium_note": "at least",
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 17.2,
+    "sugar_g": 30.9,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1) + Sea Moss (2)",
+     "detail": "confirmed 5:58 PM",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged Dec 18, 7:40 AM"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Back + biceps",
+    "duration": "about 40–45 min",
+    "items": [
+     {
+      "name": "Lat pulldown",
+      "detail": "3×8 at 125 lb"
+     },
+     {
+      "name": "Straight-arm pulldown",
+      "detail": "3×10 at 50 lb"
+     },
+     {
+      "name": "Seated cable row",
+      "detail": "4×10 at 120 lb"
+     },
+     {
+      "name": "Standing DB curls",
+      "detail": "3×10 at 20 lb"
+     },
+     {
+      "name": "Single-arm DB row",
+      "detail": "50, 55, 60 lb ×10"
+     },
+     {
+      "name": "Hammer curls",
+      "detail": "3×10 at 20 lb"
+     },
+     {
+      "name": "Incline walk",
+      "detail": "10 min, 6% incline, 2.7 mph"
+     },
+     {
+      "name": "Sauna",
+      "detail": "10 min"
+     }
+    ],
+    "burn": {
+     "low": 255,
+     "high": 415,
+     "mid": 335,
+     "label": "rough estimate, not measured"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "8:59 AM",
+     "name": "Whole cheese bagel with orange cheese spread",
+     "kcal": 600,
+     "protein_g": 20,
+     "carbs_g": 60,
+     "fat_g": 30,
+     "sodium_mg": 1200,
+     "fiber_g": 1.7,
+     "sugar_g": 9.2,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": "reported 6:32 PM",
+     "name": "1 regular bolognese box with parmesan",
+     "kcal": 585,
+     "protein_g": 51.5,
+     "carbs_g": 62,
+     "fat_g": 15.3,
+     "sodium_mg": 265,
+     "fiber_g": 10.3,
+     "sugar_g": 8.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "6:30 PM",
+     "name": "Domino's Crunchy Thin Crust, about 6 squares after taking 3 off",
+     "kcal": 715,
+     "protein_g": 23,
+     "carbs_g": 49,
+     "fat_g": 43.5,
+     "sodium_mg": 1580,
+     "fiber_g": 0,
+     "sugar_g": 6,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1900,
+    "protein_g": 94.5,
+    "carbs_g": 171,
+    "fat_g": 88.8,
+    "sodium_mg": 3045,
+    "sodium_note": "about",
+    "potassium_mg": null,
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 11.9,
+    "sugar_g": 24.1,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1) + Sea Moss (2)",
+     "detail": "morning",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "meals": [
+    {
+     "slot": "Meal",
+     "time": "reported 7:36 PM",
+     "name": "Shin Ramyun without soup, 2 large eggs, cottage cheese (about 1/2 cup 4% assumed)",
+     "kcal": 700,
+     "protein_g": 34,
+     "carbs_g": 75,
+     "fat_g": 31,
+     "sodium_mg": 1540,
+     "fiber_g": 2.4,
+     "sugar_g": 6.6,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Snack",
+     "time": "reported 7:36 PM",
+     "name": "Royal Asia Prawn Hacao with soy ginger sauce, 1 serving",
+     "kcal": 130,
+     "protein_g": 7,
+     "carbs_g": 17,
+     "fat_g": 4,
+     "sodium_mg": 413,
+     "fiber_g": 3,
+     "sugar_g": 3,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Meal",
+     "time": "reported 7:38 PM",
+     "name": "McDonald's McChicken",
+     "kcal": 390,
+     "protein_g": 14,
+     "carbs_g": 38,
+     "fat_g": 21,
+     "sodium_mg": 560,
+     "fiber_g": 1,
+     "sugar_g": 4,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Late night",
+     "time": null,
+     "name": "Taco Bell Cheesy Double Beef Burrito",
+     "kcal": 560,
+     "protein_g": 20,
+     "carbs_g": 64,
+     "fat_g": 25,
+     "sodium_mg": 1340,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": 450,
+     "approx": false,
+     "note": "Official Taco Bell numbers. Added the next morning (Dec 20). Hal reported fiber 12 g and sugar 7 g for the late-night Taco Bell items together."
+    },
+    {
+     "slot": "Late night",
+     "time": null,
+     "name": "Taco Bell Beefy Potato Loaded Griller",
+     "kcal": 480,
+     "protein_g": 12,
+     "carbs_g": 56,
+     "fat_g": 23,
+     "sodium_mg": 1120,
+     "fiber_g": null,
+     "sugar_g": null,
+     "potassium_mg": 500,
+     "approx": false,
+     "note": "Official Taco Bell numbers. Added the next morning (Dec 20). Hal reported fiber 12 g and sugar 7 g for the late-night Taco Bell items together."
+    }
+   ],
+   "totals": {
+    "kcal": 2260,
+    "protein_g": 87,
+    "carbs_g": 250,
+    "fat_g": 104,
+    "sodium_mg": 4975,
+    "sodium_note": "about",
+    "potassium_mg": 1845,
+    "potassium_note": "about",
+    "approx": true,
+    "status": "complete",
+    "note": "9 PM summary said about 1,220; late-night Taco Bell was added on Dec 20.",
+    "fiber_g": 18.4,
+    "sugar_g": 20.6,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1) + Sea Moss (2)",
+     "detail": "0 kcal",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged Dec 20, 8:15 AM from a thumbs-up"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "10:07 AM",
+     "name": "Bacon, potato, egg and cheese burrito (smaller size assumed)",
+     "kcal": 600,
+     "protein_g": 25,
+     "carbs_g": 50,
+     "fat_g": 32,
+     "sodium_mg": 1050,
+     "fiber_g": 4.5,
+     "sugar_g": 4.9,
+     "potassium_mg": 650,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "7:25 PM",
+     "name": "Seared steak, white rice, 2 fried eggs, homemade gravy with fish sauce",
+     "kcal": 1015,
+     "protein_g": 62,
+     "carbs_g": 74,
+     "fat_g": 50,
+     "sodium_mg": 750,
+     "fiber_g": 1.1,
+     "sugar_g": 0.7,
+     "potassium_mg": 750,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "7:28 PM",
+     "name": "2 Aidells Cajun Style Andouille links and 2 slices white bread",
+     "kcal": 560,
+     "protein_g": 29,
+     "carbs_g": 32,
+     "fat_g": 34,
+     "sodium_mg": 1480,
+     "fiber_g": 1.2,
+     "sugar_g": 4.6,
+     "potassium_mg": 520,
+     "approx": true,
+     "note": "Bread approximate",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "7:28 PM",
+     "name": "Usual mix",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 2285,
+    "protein_g": 136,
+    "carbs_g": 156,
+    "fat_g": 118,
+    "sodium_mg": 3280,
+    "sodium_note": "about",
+    "potassium_mg": 1920,
+    "potassium_note": "about",
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 7.8,
+    "sugar_g": 10.2,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not logged"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged 10:52 PM from a thumbs-up"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Shoulders + abs",
+    "duration": "about 11:50 AM–12:15 PM (about 35–40 min)",
+    "items": [
+     {
+      "name": "Cable lateral raises",
+      "detail": "5 lb, 15 reps; logged as 3×15 (sets 2–3 not separately confirmed)"
+     },
+     {
+      "name": "Cable crunches",
+      "detail": "70 lb, 15 reps; logged as 3×15 (sets 2–3 not separately confirmed)"
+     },
+     {
+      "name": "DB shoulder press",
+      "detail": "3×10 at 30 lb"
+     },
+     {
+      "name": "Cable face pulls",
+      "detail": "35 lb: 12, 15, 15"
+     },
+     {
+      "name": "Hanging knee raises",
+      "detail": "logged as 3×15 from \"15 all 3\" (uncertain)"
+     }
+    ],
+    "burn": {
+     "low": 150,
+     "high": 280,
+     "mid": 215,
+     "label": "rough estimate, not measured"
+    },
+    "notes": [
+     "No finisher reported.",
+     "Hank sent this to Hal late, on Dec 22."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "Sausage breakfast burrito (smaller size)",
+     "kcal": 650,
+     "protein_g": 26,
+     "carbs_g": 50,
+     "fat_g": 38,
+     "sodium_mg": 1150,
+     "fiber_g": 4.8,
+     "sugar_g": 5.4,
+     "potassium_mg": 650,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "Burger (single cheeseburger assumed, no sides)",
+     "kcal": 700,
+     "protein_g": 35,
+     "carbs_g": 45,
+     "fat_g": 42,
+     "sodium_mg": 1100,
+     "fiber_g": 1.5,
+     "sugar_g": 6.1,
+     "potassium_mg": 450,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1350,
+    "protein_g": 61,
+    "carbs_g": 95,
+    "fat_g": 80,
+    "sodium_mg": 2250,
+    "sodium_note": "about",
+    "potassium_mg": 1100,
+    "potassium_note": "about",
+    "approx": true,
+    "status": "incomplete",
+    "note": "Before alcohol. \"A lot of alcohol\" was noted but never counted.",
+    "fiber_g": 6.4,
+    "sugar_g": 11.4,
+    "fiber_approx": true,
+    "sugar_approx": true,
+    "fiber_note": "before alcohol",
+    "sugar_note": "before alcohol"
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not logged"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged Dec 22, 7:26 AM from a thumbs-up"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [
+    "Alcohol not counted yet."
+   ],
+   "sources": [
+    "Hal"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": "~7:26 AM",
+     "name": "Shin Ramyun Tom Yum with cottage cheese, garlic, 1 egg, Greek yogurt (left some broth)",
+     "kcal": 730,
+     "protein_g": 36,
+     "carbs_g": 90,
+     "fat_g": 26,
+     "sodium_mg": null,
+     "fiber_g": 3.2,
+     "sugar_g": 10.3,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": "12:51 PM",
+     "name": "Spicy pho",
+     "kcal": 770,
+     "protein_g": 38,
+     "carbs_g": 85,
+     "fat_g": 31,
+     "sodium_mg": null,
+     "fiber_g": 3.4,
+     "sugar_g": 3.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "6:53 PM",
+     "name": "Turkey lentil soup with Greek yogurt (ate about three quarters)",
+     "kcal": 370,
+     "protein_g": 36,
+     "carbs_g": 42.5,
+     "fat_g": 7.5,
+     "sodium_mg": null,
+     "fiber_g": 6.3,
+     "sugar_g": 8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1870,
+    "protein_g": 110,
+    "carbs_g": 217,
+    "fat_g": 64,
+    "sodium_mg": 5585,
+    "sodium_note": "about",
+    "potassium_mg": 1985,
+    "potassium_note": "at least",
+    "approx": true,
+    "status": "complete",
+    "fiber_g": 12.9,
+    "sugar_g": 22.1,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "Kre-Alkalyn creatine",
+     "detail": "6:25 PM, creatine only (not the usual protein drink), 0 kcal; scoops not stated",
+     "status": "taken"
+    },
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    },
+    {
+     "name": "Magnesium",
+     "detail": "night",
+     "status": "taken",
+     "note": "Logged Dec 23, 8:30 AM from a thumbs-up"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "note",
+    "title": "Shoulder pinched",
+    "items": [],
+    "notes": [
+     "Tony pinched his back shoulder; workouts stay easy and shoulder-friendly until he says it's good. No workout was confirmed for this day."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "meals": [
+    {
+     "slot": "Lunch",
+     "time": "12:47 PM",
+     "name": "1 container turkey lentil soup with Greek yogurt (about 3 scoops)",
+     "kcal": 520,
+     "protein_g": 53.5,
+     "carbs_g": 58.5,
+     "fat_g": 10,
+     "sodium_mg": 1975,
+     "fiber_g": 8.4,
+     "sugar_g": 12.7,
+     "potassium_mg": 1610,
+     "approx": true,
+     "note": "No breakfast logged yet",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": "6:16 PM",
+     "name": "Usual mix (Equip + N2S BCAA + Kre-Alkalyn)",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": "7:13 PM",
+     "name": "Homemade fried rice, 1 of 2 servings (trimmed steak, 1.5 eggs, mixed vegetables)",
+     "kcal": 1070,
+     "protein_g": 70,
+     "carbs_g": 96,
+     "fat_g": 43.5,
+     "sodium_mg": 2230,
+     "fiber_g": 5.5,
+     "sugar_g": 16.4,
+     "potassium_mg": 1135,
+     "approx": true,
+     "potassium_note": "at least",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Snack",
+     "time": "7:24 PM",
+     "name": "1 full Vlasic kosher dill pickle",
+     "kcal": 0,
+     "protein_g": 0,
+     "carbs_g": 2,
+     "fat_g": 0,
+     "sodium_mg": 440,
+     "fiber_g": 0,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    }
+   ],
+   "totals": {
+    "kcal": 1700,
+    "protein_g": 143.5,
+    "carbs_g": 156,
+    "fat_g": 55.5,
+    "sodium_mg": 4645,
+    "sodium_note": "about",
+    "potassium_mg": 2745,
+    "potassium_note": "at least",
+    "approx": true,
+    "status": "partial",
+    "note": "No breakfast logged yet. Hal's net (food minus Hank's burn of about 220): about 1,480 kcal.",
+    "fiber_g": 14.9,
+    "sugar_g": 29.1,
+    "fiber_approx": true,
+    "sugar_approx": true
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit (1) + Sea Moss (2)",
+     "detail": "morning, thumbs-up, 0 kcal",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Light session (shoulder-friendly)",
+    "duration": null,
+    "items": [
+     {
+      "name": "DB forearm curls",
+      "detail": "17.5 lb: 15, 20, 20 reps"
+     },
+     {
+      "name": "DB curls",
+      "detail": "17.5 lb, 3×10 per arm"
+     },
+     {
+      "name": "Abs, 3 rounds",
+      "detail": "reverse crunches 15, dead bugs 15, regular plank 30 sec"
+     },
+     {
+      "name": "Treadmill incline walk",
+      "detail": "20 min; treadmill showed 177 kcal (machine number); incline and speed not reported"
+     },
+     {
+      "name": "Sauna",
+      "detail": "10 min"
+     }
+    ],
+    "burn": {
+     "low": 165,
+     "high": 275,
+     "mid": 220,
+     "label": "rough estimate, not measured; sauna not counted"
+    },
+    "notes": []
+   },
+   "notes": [],
+   "sources": [
+    "Hal",
+    "Hank"
+   ]
+  }
+ ]
+}
