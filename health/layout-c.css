@@ -457,3 +457,9 @@ body, .bsub, .small-note, .note-box, .mname, .dmacros, .dgoal, .dsub, .hgrid, .l
 /* history nutrition: one aligned label/value line per nutrient */
 .nvals { display: grid; grid-template-columns: 1fr; gap: 1px 0; }
 .nvals .nv, .nvals .nv:nth-child(n) { grid-column: 1; display: grid; grid-template-columns: 78px 1fr; white-space: normal; }
+
+.sheettop { cursor: grab; }
+.sheettop .grab { touch-action: none; }
+
+.sheettop { touch-action: none; }
+.sheet .grab { width: 44px; height: 5px; }

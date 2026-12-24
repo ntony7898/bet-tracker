@@ -539,6 +539,64 @@
     if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
     writeHash();
   }
+  /* ---------- swipe down to close the slide-out ---------- */
+  (function enableSwipeDown() {
+    const sh = $("#sheet"), body = $("#sheetbody"), top = $(".sheettop");
+    if (!sh || !top) return;
+    let startY = 0, startX = 0, dy = 0, active = false, decided = false, fromBody = false, startT = 0;
+    function begin(y, x, isBody) {
+      if (!sheet) return;
+      startY = y; startX = x; dy = 0; active = true; decided = !isBody; fromBody = isBody; startT = performance.now();
+    }
+    // returns true when the drag owns this move and the page should not scroll
+    function move(y, x) {
+      if (!active) return false;
+      const my = y - startY, mx = x - startX;
+      if (!decided) {
+        if (Math.abs(my) < 8 && Math.abs(mx) < 8) return false;
+        if (my > 0 && Math.abs(my) > Math.abs(mx) && body.scrollTop <= 0) decided = true;
+        else { active = false; return false; }
+      }
+      dy = Math.max(0, my);
+      sh.style.transition = "none";
+      sh.style.transform = "translate(-50%, " + dy + "px)";
+      return true;
+    }
+    function end() {
+      if (!active) return;
+      active = false;
+      const moved = decided ? dy : 0;
+      const dt = performance.now() - startT;
+      const fast = moved > 40 && dt < 350 && moved / dt > 0.45;
+      sh.style.transition = "";
+      sh.style.transform = "";
+      if (moved > 80 || fast) closeSheet();
+    }
+    // Touch (phones): touch events keep coming even while the details can scroll
+    top.addEventListener("touchstart", (e) => { if (e.target.closest("button")) return; const t = e.touches[0]; begin(t.clientY, t.clientX, false); }, { passive: true });
+    body.addEventListener("touchstart", (e) => { const t = e.touches[0]; begin(t.clientY, t.clientX, true); }, { passive: true });
+    function tmove(e) { const t = e.touches[0]; if (move(t.clientY, t.clientX) && e.cancelable) e.preventDefault(); }
+    top.addEventListener("touchmove", tmove, { passive: false });
+    body.addEventListener("touchmove", tmove, { passive: false });
+    function cancel() {
+      // iPhone can cancel a touch when it takes over scrolling; still close if the panel was pulled far enough
+      if (!active) return;
+      const moved = decided ? dy : 0;
+      active = false;
+      sh.style.transition = "";
+      sh.style.transform = "";
+      if (moved > 80) closeSheet();
+    }
+    top.addEventListener("touchend", end); top.addEventListener("touchcancel", cancel);
+    body.addEventListener("touchend", end); body.addEventListener("touchcancel", cancel);
+    // Mouse (computer)
+    let pid = null;
+    top.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" || e.button !== 0 || e.target.closest("button")) return; pid = e.pointerId; begin(e.clientY, e.clientX, false); });
+    body.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" || e.button !== 0) return; pid = e.pointerId; begin(e.clientY, e.clientX, true); });
+    window.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse" && e.pointerId === pid) move(e.clientY, e.clientX); });
+    window.addEventListener("pointerup", (e) => { if (e.pointerType === "mouse" && e.pointerId === pid) { pid = null; end(); } });
+  })();
+
   function stepSheet(dir) {
     if (!sheet) return;
     const list = daysAsc();
