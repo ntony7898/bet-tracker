@@ -2372,6 +2372,55 @@
     "Hal",
     "Hank"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "meals": [],
+   "totals": {
+    "kcal": null,
+    "protein_g": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "sodium_mg": null,
+    "sodium_note": null,
+    "potassium_mg": null,
+    "potassium_note": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "approx": false,
+    "status": "partial",
+    "note": "Food not logged yet (Hal's nightly report pending)."
+   },
+   "supplements": [],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Driving range + pickleball",
+    "duration": "1 hr driving range + 2 hr pickleball (taking turns, ~1 hr active play)",
+    "items": [
+     {
+      "name": "Driving range",
+      "detail": "1 hour"
+     },
+     {
+      "name": "Pickleball",
+      "detail": "2 hours total, taking turns (counted as ~1 hour active play)"
+     }
+    ],
+    "burn": {
+     "low": 450,
+     "high": 650,
+     "mid": 550,
+     "label": "rough estimate, not measured"
+    },
+    "notes": [
+     "No gym lifting, incline walk, or sauna reported today."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hank"
+   ]
   }
  ]
 }
