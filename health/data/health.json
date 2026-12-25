@@ -2375,23 +2375,103 @@
   },
   {
    "date": "2026-12-24",
-   "meals": [],
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "Einstein Bros. Santa Fe Egg White Sandwich",
+     "kcal": 540,
+     "protein_g": 31,
+     "carbs_g": 59,
+     "fat_g": 20,
+     "sodium_mg": null,
+     "fiber_g": 2,
+     "sugar_g": 7,
+     "potassium_mg": null,
+     "approx": false,
+     "note": "Counted on the full Asiago bagel (high end)",
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "2 McDonald's McDoubles",
+     "kcal": 780,
+     "protein_g": 44,
+     "carbs_g": 64,
+     "fat_g": 40,
+     "sodium_mg": null,
+     "fiber_g": 4,
+     "sugar_g": 12,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": false,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Lunch side",
+     "time": null,
+     "name": "1/3 large McDonald's fries",
+     "kcal": 160,
+     "protein_g": 2.3,
+     "carbs_g": 21.7,
+     "fat_g": 7.7,
+     "sodium_mg": null,
+     "fiber_g": 2,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": false
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "3 steak fajita tacos",
+     "kcal": 1020,
+     "protein_g": 75.3,
+     "carbs_g": 57.5,
+     "fat_g": 54.9,
+     "sodium_mg": null,
+     "fiber_g": 8.2,
+     "sugar_g": 15.3,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "High end (full untrimmed NY strip, ~1.5 tbsp butter, small white corn tortillas); added salt, if any, not counted",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
    "totals": {
-    "kcal": null,
-    "protein_g": null,
-    "carbs_g": null,
-    "fat_g": null,
-    "sodium_mg": null,
-    "sodium_note": null,
-    "potassium_mg": null,
-    "potassium_note": null,
-    "fiber_g": null,
-    "sugar_g": null,
-    "approx": false,
-    "status": "partial",
-    "note": "Food not logged yet (Hal's nightly report pending)."
+    "kcal": 2500,
+    "protein_g": 152.6,
+    "carbs_g": 202.2,
+    "fat_g": 122.6,
+    "sodium_mg": 4060,
+    "sodium_note": "about (added salt at dinner, if any, not counted)",
+    "potassium_mg": 3196,
+    "potassium_note": "about",
+    "fiber_g": 16.2,
+    "sugar_g": 34.3,
+    "fiber_approx": true,
+    "sugar_approx": true,
+    "approx": true,
+    "status": "complete",
+    "note": "Protein drink not logged. Hal's net (food minus Hank's burn of about 535): about 1,965 kcal (about 465 over the 1,500 kcal goal)."
    },
-   "supplements": [],
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 (1) + Sea Moss (2)",
+     "detail": null,
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
    "weight": null,
    "workout": {
     "status": "done",
@@ -2419,6 +2499,7 @@
    },
    "notes": [],
    "sources": [
+    "Hal",
     "Hank"
    ]
   }
