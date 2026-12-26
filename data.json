@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-15.12u",
    "settled": 121,
-   "pending": 1
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+45.88u",
    "settled": 353,
-   "pending": 9
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+45.88u",
    "settled": 353,
-   "pending": 9
+   "pending": 10
   }
  ],
  "days": [
   {
-   "banner": "Saturday, Dec 26   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +45.88u",
+   "banner": "Saturday, Dec 26   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +45.88u",
    "label": "Saturday, Dec 26",
    "tickets": [
     {
@@ -109,11 +109,28 @@
        "text": "Alex Laferriere 2+ Shots on Goal -480"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "sport": "NBA",
+     "game": "POR @ WSH 11.00 AM AZ",
+     "pick": "NBA straight (payout 36.67 USD, payout 1.83u, Tony '20 USD' Dec 26 12.38 PM AZ in Sal's chat in direct reply to the Deni Avdija slip, -120 FanDuel price quoted by Sal, within 2u cap): Deni Avdija Over 7.5 Rebounds -120",
+     "book": "FanDuel",
+     "odds": "-120",
+     "implied": "54.5%",
+     "est": "59.7%",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": "",
+     "title": "NBA straight (payout 36.67 USD, payout 1.83u, Tony '20 USD' Dec 26 12.38 PM AZ in Sal's chat in direct reply to the Deni Avdija slip, -120 FanDuel price quoted by Sal, within 2u cap): Deni Avdija Over 7.5 Rebounds -120",
+     "legs": []
     }
    ],
-   "day": "0-0 (1 pending)",
+   "day": "0-0 (2 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (1 pending)",
+   "net": "+0.00u (2 pending)",
    "running": "+45.88u",
    "date": "2026-12-26"
   },
@@ -15469,7 +15486,7 @@
    ],
    "units": {
     "net": "-15.12u",
-    "pending": "1 pending"
+    "pending": "2 pending"
    }
   },
   {
@@ -15570,8 +15587,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 837,
- "version": "b087c30563",
+ "ticket_count": 838,
+ "version": "fbffca0691",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15630,14 +15647,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 570,
+ "live_ticket_count": 571,
  "totals": {
   "grand": [
    45.88,
    317,
    446,
-   70,
-   837
+   71,
+   838
   ],
   "m2026-10": [
    14.32,
@@ -15657,8 +15674,8 @@
    -15.12,
    42,
    79,
-   1,
-   122
+   2,
+   123
   ],
   "sLadder": [
    49.19,
@@ -15686,7 +15703,7 @@
    75,
    115,
    0,
-   215
+   216
   ],
   "sNCAAF": [
    -0.83,
@@ -15734,8 +15751,8 @@
    45.88,
    317,
    446,
-   70,
-   837
+   71,
+   838
   ]
  },
  "prune_cutoff": "2026-10-26",
