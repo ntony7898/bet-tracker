@@ -14,12 +14,12 @@
  "records": [
   [
    "All picks",
-   "317-446-1",
+   "318-446-1",
    "52-84",
    "52-72",
    "11-10",
    "12-17",
-   "75-116-1",
+   "76-116-1",
    "115-147"
   ],
   [
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "160-280-1",
+   "161-280-1",
    "25-60",
    "18-37",
    "0-0",
    "9-13",
-   "21-60-1",
+   "22-60-1",
    "87-110"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-15.12u",
-   "settled": 121,
+   "net": "-7.41u",
+   "settled": 122,
    "pending": 2
   },
   {
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+45.88u",
-   "settled": 353,
+   "net": "+53.59u",
+   "settled": 354,
    "pending": 10
   },
   {
    "period": "Grand total",
-   "net": "+45.88u",
-   "settled": 353,
+   "net": "+53.59u",
+   "settled": 354,
    "pending": 10
   }
  ],
  "days": [
   {
-   "banner": "Saturday, Dec 26   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +45.88u",
+   "banner": "Saturday, Dec 26   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +53.59u",
    "label": "Saturday, Dec 26",
    "tickets": [
     {
@@ -131,11 +131,11 @@
    "day": "0-0 (2 pending)",
    "tony_played": "0-0",
    "net": "+0.00u (2 pending)",
-   "running": "+45.88u",
+   "running": "+53.59u",
    "date": "2026-12-26"
   },
   {
-   "banner": "Friday, Dec 25   |   Day: 3-6   |   Tony played: 3-6   |   Net -4.50u   |   Running +45.88u",
+   "banner": "Friday, Dec 25   |   Day: 4-6   |   Tony played: 4-6   |   Net +3.21u   |   Running +53.59u",
    "label": "Friday, Dec 25",
    "tickets": [
     {
@@ -368,12 +368,46 @@
        "text": "LA Rams +3.5 -110"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NBA",
+     "game": "SA @ NY 10.00 AM / MIA @ BOS 12.30 PM / PHI @ LAL 3.00 PM / OKC @ MIN 6.00 PM AZ",
+     "pick": "NBA 4-leg boosted points parlay (payout 163.95 USD, payout 8.20u, Tony sent winning slip Dec 26 2.41 PM AZ in Sal's chat and said he cashed it yesterday Dec 25, sportsbook and overall odds not shown on slip, within 2u cap, Tony's own ticket):\n✅ Victor Wembanyama 30+ Points -102\n✅ Payton Pritchard 15+ Points -114\n✅ LeBron James 20+ Points +100\n✅ Jaden McDaniels 20+ Points +125",
+     "book": "",
+     "odds": "",
+     "implied": "",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.4855,
+     "Profit (u)": 7.71,
+     "title": "NBA 4-leg boosted points parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Victor Wembanyama 30+ Points -102"
+      },
+      {
+       "mark": "hit",
+       "text": "Payton Pritchard 15+ Points -114"
+      },
+      {
+       "mark": "hit",
+       "text": "LeBron James 20+ Points +100"
+      },
+      {
+       "mark": "hit",
+       "text": "Jaden McDaniels 20+ Points +125"
+      }
+     ]
     }
    ],
-   "day": "3-6",
-   "tony_played": "3-6",
-   "net": "-4.50u",
-   "running": "+45.88u",
+   "day": "4-6",
+   "tony_played": "4-6",
+   "net": "+3.21u",
+   "running": "+53.59u",
    "date": "2026-12-25"
   },
   {
@@ -15455,12 +15489,12 @@
    "rows": [
     [
      "All picks",
-     "42-79",
+     "43-79",
      "7-11",
      "5-14",
      "0-0",
      "1-0",
-     "8-23",
+     "9-23",
      "21-31"
     ],
     [
@@ -15475,17 +15509,17 @@
     ],
     [
      "Tony played",
-     "42-79",
+     "43-79",
      "7-11",
      "5-14",
      "0-0",
      "1-0",
-     "8-23",
+     "9-23",
      "21-31"
     ]
    ],
    "units": {
-    "net": "-15.12u",
+    "net": "-7.41u",
     "pending": "2 pending"
    }
   },
@@ -15587,8 +15621,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 838,
- "version": "fbffca0691",
+ "ticket_count": 839,
+ "version": "ebdd385bd0",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15647,14 +15681,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 571,
+ "live_ticket_count": 572,
  "totals": {
   "grand": [
-   45.88,
-   317,
+   53.59,
+   318,
    446,
    71,
-   838
+   839
   ],
   "m2026-10": [
    14.32,
@@ -15671,11 +15705,11 @@
    307
   ],
   "m2026-12": [
-   -15.12,
-   42,
+   -7.41,
+   43,
    79,
    2,
-   123
+   124
   ],
   "sLadder": [
    49.19,
@@ -15699,11 +15733,11 @@
    11
   ],
   "sNBA": [
-   -25.83,
-   75,
+   -18.12,
+   76,
    115,
    0,
-   216
+   217
   ],
   "sNCAAF": [
    -0.83,
@@ -15748,11 +15782,11 @@
    2
   ],
   "y2026": [
-   45.88,
-   317,
+   53.59,
+   318,
    446,
    71,
-   838
+   839
   ]
  },
  "prune_cutoff": "2026-10-26",
@@ -15773,14 +15807,14 @@
     "units": {
      "NFL": -6.23,
      "NHL": -10.03,
-     "NBA": -17.2,
+     "NBA": -9.49,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
      "Multi": 35.24
     },
-    "total": -15.12
+    "total": -7.41
    },
    {
     "period": "November 2026",
@@ -15815,14 +15849,14 @@
     "units": {
      "NFL": -5.78,
      "NHL": -15.46,
-     "NBA": -25.83,
+     "NBA": -18.12,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
      "Multi": 83.91
     },
-    "total": 45.88
+    "total": 53.59
    }
   ]
  }
