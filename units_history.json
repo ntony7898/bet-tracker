@@ -433,7 +433,50 @@
      "tickets": 1
     }
    }
+  },
+  "2026-10-25": {
+   "banner": "Sunday, Oct 25   |   Day: 7-10   |   Tony played: 1-2",
+   "units": 0.0,
+   "W": 7,
+   "L": 10,
+   "void": 0,
+   "pending": 0,
+   "tickets": 17,
+   "sports": {
+    "NFL": {
+     "units": 0.0,
+     "W": 4,
+     "L": 7,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 11
+    },
+    "Ladder": {
+     "units": 0.0,
+     "W": 1,
+     "L": 0,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 1
+    },
+    "NHL": {
+     "units": 0.0,
+     "W": 1,
+     "L": 1,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 2
+    },
+    "NBA": {
+     "units": 0.0,
+     "W": 1,
+     "L": 2,
+     "void": 0,
+     "hasu": 0,
+     "tickets": 3
+    }
+   }
   }
  },
- "updated": "2026-12-25T22:50:00-07:00"
+ "updated": "2026-12-26T08:40:44-07:00"
 }

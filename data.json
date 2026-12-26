@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-15.12u",
    "settled": 121,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,57 @@
    "period": "Year 2026",
    "net": "+45.88u",
    "settled": 353,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+45.88u",
    "settled": 353,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Dec 26   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +45.88u",
+   "label": "Saturday, Dec 26",
+   "tickets": [
+    {
+     "date": "2026-12-26",
+     "sport": "Ladder",
+     "game": "TB @ FLA 4.00 PM / WPG @ MIN 5.00 PM / UTA @ LA 8.00 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 140.70 USD, payout 7.04u, Tony '70 USD' Dec 26 8.38 AM AZ in Sal's chat after the Max Day 1 NHL slip, +101 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Brayden Point 2+ Shots on Goal -225\n⏳ Kyle Connor 2+ Shots on Goal -660\n⏳ Alex Laferriere 2+ Shots on Goal -480",
+     "book": "FanDuel",
+     "odds": "+101",
+     "implied": "49.8%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 3.5,
+     "Profit (u)": "",
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Brayden Point 2+ Shots on Goal -225"
+      },
+      {
+       "mark": "pending",
+       "text": "Kyle Connor 2+ Shots on Goal -660"
+      },
+      {
+       "mark": "pending",
+       "text": "Alex Laferriere 2+ Shots on Goal -480"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+45.88u",
+   "date": "2026-12-26"
+  },
   {
    "banner": "Friday, Dec 25   |   Day: 3-6   |   Tony played: 3-6   |   Net -4.50u   |   Running +45.88u",
    "label": "Friday, Dec 25",
@@ -14927,365 +14968,10 @@
    "date": "2026-10-26"
   },
   {
+   "date": "2026-10-25",
    "banner": "Sunday, Oct 25   |   Day: 7-10   |   Tony played: 1-2",
-   "label": "Sunday, Oct 25",
-   "tickets": [
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "GB @ DET",
-     "pick": "Tucker Kraft ATD",
-     "book": "FanDuel (via TSN 10/21)",
-     "odds": "+180",
-     "implied": "35.7",
-     "est": "40",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tucker Kraft ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "SF @ ATL",
-     "pick": "George Kittle ATD",
-     "book": "FanDuel (via TSN 10/21)",
-     "odds": "+130",
-     "implied": "43.5",
-     "est": "46",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "George Kittle ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "PIT vs NO (Paris)",
-     "pick": "Pat Freiermuth ATD",
-     "book": "FanDuel (via TSN 10/21)",
-     "odds": "+270",
-     "implied": "27.0",
-     "est": "30",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Pat Freiermuth ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "DEN @ ARI",
-     "pick": "Trey McBride ATD",
-     "book": "FanDuel (via TSN 10/21)",
-     "odds": "+135",
-     "implied": "42.6",
-     "est": "43",
-     "result": "W",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Trey McBride ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "KC @ SEA",
-     "pick": "AJ Barner ATD",
-     "book": "FanDuel (via TSN 10/21)",
-     "odds": "+280",
-     "implied": "26.3",
-     "est": "27",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "AJ Barner ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "LAR @ LV",
-     "pick": "Tyler Higbee ATD",
-     "book": "unpriced",
-     "odds": "",
-     "implied": "",
-     "est": "30",
-     "result": "L",
-     "favorite": "",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tyler Higbee ATD",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "Multi",
-     "game": "Multi",
-     "pick": "LADDER day 1 restart (Tony's actual 3-leg SGP+, replaced Vikings with Wagner):\n- Tyrese Maxey 20+ pts (29)\n- Cade Cunningham 8+ ast (8)\n- Franz Wagner 4+ ast (ORL@NYK)",
-     "book": "FD",
-     "odds": "+107",
-     "implied": "48.3%",
-     "est": "",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "LADDER day 1 restart",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Tyrese Maxey 20+ pts (29)"
-      },
-      {
-       "mark": "none",
-       "text": "Cade Cunningham 8+ ast (8)"
-      },
-      {
-       "mark": "none",
-       "text": "Franz Wagner 4+ ast (ORL@NYK)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "CIN @ BAL",
-     "pick": "CIN -2.5",
-     "book": "FD",
-     "odds": "-120",
-     "implied": "54.5%",
-     "est": "58%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "CIN -2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "CLE @ TEN",
-     "pick": "Under 37.5",
-     "book": "FD",
-     "odds": "-115",
-     "implied": "53.5%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 37.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "KC @ SEA",
-     "pick": "KC +3",
-     "book": "FD",
-     "odds": "-115",
-     "implied": "53.5%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "KC +3",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NHL",
-     "game": "MTL @ WPG",
-     "pick": "WPG ML",
-     "book": "FD",
-     "odds": "-102",
-     "implied": "50.5%",
-     "est": "54%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "WPG ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "KC @ SEA",
-     "pick": "Jaxon Smith-Njigba o92.5 rec yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1%",
-     "est": "60%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jaxon Smith-Njigba o92.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NBA",
-     "game": "MEM @ SAC",
-     "pick": "Domantas Sabonis o13.5 reb",
-     "book": "FD",
-     "odds": "-138",
-     "implied": "58.0%",
-     "est": "63%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Domantas Sabonis o13.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NHL",
-     "game": "NYI @ DAL",
-     "pick": "Mikko Rantanen 1+ pts",
-     "book": "FD",
-     "odds": "-295",
-     "implied": "74.7%",
-     "est": "78%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Mikko Rantanen 1+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NBA",
-     "game": "MEM @ SAC",
-     "pick": "Sleeper: Domantas Sabonis 8+ ast",
-     "book": "FD",
-     "odds": "+132",
-     "implied": "43.1%",
-     "est": "45%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Domantas Sabonis 8+ ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NFL",
-     "game": "KC @ SEA",
-     "pick": "Tony SGP (4-leg):\n- Jaxon Smith-Njigba 80+ rec yds (150 W)\n- Emanuel Wilson 40+ rush yds (100 W)\n- Kenneth Walker III 70+ rush yds (36 L)\n- Travis Kelce 4+ rec (4 W)",
-     "book": "FD",
-     "odds": "+489",
-     "implied": "16.9%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony SGP",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Jaxon Smith-Njigba 80+ rec yds (150 W)"
-      },
-      {
-       "mark": "none",
-       "text": "Emanuel Wilson 40+ rush yds (100 W)"
-      },
-      {
-       "mark": "none",
-       "text": "Kenneth Walker III 70+ rush yds (36 L)"
-      },
-      {
-       "mark": "none",
-       "text": "Travis Kelce 4+ rec (4 W)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-25",
-     "sport": "NBA",
-     "game": "Multi",
-     "pick": "Tony 8-leg SGP+:\n- Hartenstein 10+ reb (12 W)\n- Garland 8+ ast (11 W) (LAC@OKC)\n- F. Wagner 8+ ast (9 W)\n- A. Black 15+ pts (18 W)\n- KAT 8+ reb (14 W) (ORL@NYK)\n- Boozer 8+ reb (11 W)\n- Sabonis 20+ reb+ast (18 L) (MEM@SAC)\n- Maxey 15+ pts (29 W) (DET@PHI)",
-     "book": "FD",
-     "odds": "+980",
-     "implied": "9.2%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 8-leg SGP+:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Hartenstein 10+ reb (12 W)"
-      },
-      {
-       "mark": "none",
-       "text": "Garland 8+ ast (11 W) (LAC@OKC)"
-      },
-      {
-       "mark": "none",
-       "text": "F. Wagner 8+ ast (9 W)"
-      },
-      {
-       "mark": "none",
-       "text": "A. Black 15+ pts (18 W)"
-      },
-      {
-       "mark": "none",
-       "text": "KAT 8+ reb (14 W) (ORL@NYK)"
-      },
-      {
-       "mark": "none",
-       "text": "Boozer 8+ reb (11 W)"
-      },
-      {
-       "mark": "none",
-       "text": "Sabonis 20+ reb+ast (18 L) (MEM@SAC)"
-      },
-      {
-       "mark": "none",
-       "text": "Maxey 15+ pts (29 W) (DET@PHI)"
-      }
-     ]
-    }
-   ],
-   "day": "7-10",
-   "tony_played": "1-2",
-   "date": "2026-10-25"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-24",
@@ -15783,7 +15469,7 @@
    ],
    "units": {
     "net": "-15.12u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -15884,8 +15570,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 836,
- "version": "74d3847525",
+ "ticket_count": 837,
+ "version": "b087c30563",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15897,10 +15583,10 @@
   },
   "NHL": {
    "u": 0.0,
-   "W": 22,
-   "L": 17,
+   "W": 23,
+   "L": 18,
    "v": 2,
-   "n": 41,
+   "n": 43,
    "h": 0
   },
   "Soccer": {
@@ -15913,10 +15599,10 @@
   },
   "NFL": {
    "u": 0.0,
-   "W": 16,
-   "L": 12,
+   "W": 20,
+   "L": 19,
    "v": 0,
-   "n": 28,
+   "n": 39,
    "h": 0
   },
   "NCAAF": {
@@ -15929,29 +15615,29 @@
   },
   "NBA": {
    "u": 0.0,
-   "W": 35,
-   "L": 45,
+   "W": 36,
+   "L": 47,
    "v": 0,
-   "n": 80,
+   "n": 83,
    "h": 0
   },
   "Ladder": {
    "u": 0.0,
-   "W": 0,
+   "W": 1,
    "L": 1,
    "v": 0,
-   "n": 1,
+   "n": 2,
    "h": 0
   }
  },
- "live_ticket_count": 586,
+ "live_ticket_count": 570,
  "totals": {
   "grand": [
    45.88,
    317,
    446,
-   69,
-   836
+   70,
+   837
   ],
   "m2026-10": [
    14.32,
@@ -15971,15 +15657,15 @@
    -15.12,
    42,
    79,
-   0,
-   121
+   1,
+   122
   ],
   "sLadder": [
    49.19,
    34,
    22,
    0,
-   57
+   58
   ],
   "sMLB": [
    0.0,
@@ -16048,11 +15734,11 @@
    45.88,
    317,
    446,
-   69,
-   836
+   70,
+   837
   ]
  },
- "prune_cutoff": "2026-10-25",
+ "prune_cutoff": "2026-10-26",
  "units_by_sport": {
   "sports": [
    "NFL",
