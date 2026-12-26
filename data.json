@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "314-440-1",
-   "50-80",
+   "317-446-1",
+   "52-84",
    "52-72",
    "11-10",
    "12-17",
-   "74-116-1",
-   "115-145"
+   "75-116-1",
+   "115-147"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "157-274-1",
-   "23-56",
+   "160-280-1",
+   "25-60",
    "18-37",
    "0-0",
    "9-13",
-   "20-60-1",
-   "87-108"
+   "21-60-1",
+   "87-110"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-10.62u",
-   "settled": 112,
+   "net": "-15.12u",
+   "settled": 121,
    "pending": 0
   },
   {
@@ -64,18 +64,260 @@
   },
   {
    "period": "Year 2026",
-   "net": "+50.38u",
-   "settled": 344,
+   "net": "+45.88u",
+   "settled": 353,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+50.38u",
-   "settled": 344,
+   "net": "+45.88u",
+   "settled": 353,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Friday, Dec 25   |   Day: 3-6   |   Tony played: 3-6   |   Net -4.50u   |   Running +45.88u",
+   "label": "Friday, Dec 25",
+   "tickets": [
+    {
+     "date": "2026-12-25",
+     "sport": "Ladder",
+     "game": "SA @ NY 10.00 AM / MIA @ BOS 12.30 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 94.25 USD, payout 4.71u, Tony '50 USD' Dec 25 8.51 AM AZ in Sal's chat after the Max Day 1 slip, -113 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n❌ Karl-Anthony Towns Over 26.5 Points\n- Rebounds -320\n❌ Davion Mitchell Over 20.5 Points\n- Rebounds\n- Assists -230",
+     "book": "FanDuel",
+     "odds": "-113",
+     "implied": "53.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Karl-Anthony Towns Over 26.5 Points"
+      },
+      {
+       "mark": "none",
+       "text": "Rebounds -320"
+      },
+      {
+       "mark": "miss",
+       "text": "Davion Mitchell Over 20.5 Points"
+      },
+      {
+       "mark": "none",
+       "text": "Rebounds"
+      },
+      {
+       "mark": "none",
+       "text": "Assists -230"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "GB @ CHI 11.00 AM / BUF @ DEN 2.30 PM / LAR @ SEA 6.15 PM AZ",
+     "pick": "NFL 3-leg Anytime TD parlay (payout 159.60 USD, payout 7.98u, Tony '30 USD' Dec 25 8.59 AM AZ in Sal's chat after the 3-leg NFL TD parlay slip, +432 FanDuel AZ price quoted by Sal, Sal recommended 0.25u lotto, within 2u cap):\n❌ Josh Jacobs Anytime TD -140\n❌ James Cook Anytime TD -170\n✅ Jaxon Smith-Njigba Anytime TD -105",
+     "book": "FanDuel",
+     "odds": "+432",
+     "implied": "18.8%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "NFL 3-leg Anytime TD parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Josh Jacobs Anytime TD -140"
+      },
+      {
+       "mark": "miss",
+       "text": "James Cook Anytime TD -170"
+      },
+      {
+       "mark": "hit",
+       "text": "Jaxon Smith-Njigba Anytime TD -105"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "GB @ CHI 11.00 AM / BUF @ DEN 2.30 PM / LAR @ SEA 6.15 PM AZ",
+     "pick": "NFL 3-leg Lotto TD parlay (payout 277.20 USD, payout 13.86u, Tony '1 USD' then '10' Dec 25 9.13-9.14 AM AZ in Sal's chat corrected to 10 USD, +2672 FanDuel AZ price quoted by Sal, Sal recommended 0.25u lotto, within 2u cap):\n❌ Christian Watson Anytime TD +120\n✅ Pat Bryant Anytime TD +180\n❌ Cooper Kupp Anytime TD +350",
+     "book": "FanDuel",
+     "odds": "+2672",
+     "implied": "3.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": -0.5,
+     "title": "NFL 3-leg Lotto TD parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Christian Watson Anytime TD +120"
+      },
+      {
+       "mark": "hit",
+       "text": "Pat Bryant Anytime TD +180"
+      },
+      {
+       "mark": "miss",
+       "text": "Cooper Kupp Anytime TD +350"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "Multi",
+     "game": "SA @ NY 10.00 AM / GB @ CHI 11.00 AM AZ",
+     "pick": "Multi 2-leg parlay (payout 69.60 USD, payout 3.48u, Tony 'I got it at +248 20 USD' Dec 25 11.09 AM AZ in Sal's chat combining Sal's Wembanyama and Monangai straights, +248 price from Tony, within 2u cap):\n❌ Victor Wembanyama Over 14.5 Rebounds\n- Assists -118\n✅ Kyle Monangai Over 55.5 Rushing\n- Receiving Yards -113",
+     "book": "FanDuel",
+     "odds": "+248",
+     "implied": "28.7%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Multi 2-leg parlay",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Victor Wembanyama Over 14.5 Rebounds"
+      },
+      {
+       "mark": "none",
+       "text": "Assists -118"
+      },
+      {
+       "mark": "hit",
+       "text": "Kyle Monangai Over 55.5 Rushing"
+      },
+      {
+       "mark": "none",
+       "text": "Receiving Yards -113"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "GB @ CHI 11.00 AM AZ",
+     "pick": "NFL straight (payout 95.45 USD, payout 4.77u, Tony '60yds for 50 USD' Dec 25 11.09 AM AZ in Sal's chat, price not given by Tony so logged at -110 under Dec 23 rule, Tony's own 2.5u stake is above the 2u per-bet cap, overlaps Monangai leg in the 1u parlay):\n- Kyle Monangai 60+ Rushing\n- Receiving Yards -110",
+     "book": "",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.27,
+     "title": "NFL straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "Kyle Monangai 60+ Rushing"
+      },
+      {
+       "mark": "none",
+       "text": "Receiving Yards -110"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "BUF @ DEN 2.30 PM AZ",
+     "pick": "NFL straight (payout 113.10 USD, payout 5.65u, Tony '60 USD' Dec 25 2.19 PM AZ in Sal's chat after the Jonah Coleman slip, -113 FanDuel AZ price quoted by Sal, Tony's own 3u stake is above the 2u per-bet cap): Jonah Coleman Over 62.5 Rushing + Receiving Yards -113",
+     "book": "FanDuel",
+     "odds": "-113",
+     "implied": "53.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 3,
+     "Profit (u)": -3,
+     "title": "NFL straight (payout 113.10 USD, payout 5.65u, Tony '60 USD' Dec 25 2.19 PM AZ in Sal's chat after the Jonah Coleman slip, -113 FanDuel AZ price quoted by Sal, Tony's own 3u stake is above the 2u per-bet cap): Jonah Coleman Over 62.5 Rushing + Receiving Yards -113",
+     "legs": []
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NBA",
+     "game": "OKC @ MIN 6.00 PM AZ",
+     "pick": "NBA straight (payout 55.42 USD, payout 2.77u, Tony '30' Dec 25 5.55 PM AZ in Sal's chat after the Jared McCain slip, -118 FanDuel AZ price quoted by Sal, within 2u cap): Jared McCain Over 20.5 Points + Rebounds + Assists -118",
+     "book": "FanDuel",
+     "odds": "-118",
+     "implied": "54.1%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": 1.27,
+     "title": "NBA straight (payout 55.42 USD, payout 2.77u, Tony '30' Dec 25 5.55 PM AZ in Sal's chat after the Jared McCain slip, -118 FanDuel AZ price quoted by Sal, within 2u cap): Jared McCain Over 20.5 Points + Rebounds + Assists -118",
+     "legs": []
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "LAR @ SEA 6.15 PM AZ",
+     "pick": "NFL straight (payout 94.25 USD, payout 4.71u, Tony '50' Dec 25 5.55 PM AZ in Sal's chat after the Emanuel Wilson slip, -113 FanDuel AZ price quoted by Sal, Tony's own 2.5u stake is above the 2u per-bet cap): Emanuel Wilson Over 67.5 Rushing + Receiving Yards -113",
+     "book": "FanDuel",
+     "odds": "-113",
+     "implied": "53.1%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": 2.21,
+     "title": "NFL straight (payout 94.25 USD, payout 4.71u, Tony '50' Dec 25 5.55 PM AZ in Sal's chat after the Emanuel Wilson slip, -113 FanDuel AZ price quoted by Sal, Tony's own 2.5u stake is above the 2u per-bet cap): Emanuel Wilson Over 67.5 Rushing + Receiving Yards -113",
+     "legs": []
+    },
+    {
+     "date": "2026-12-25",
+     "sport": "NFL",
+     "game": "LAR @ SEA 6.15 PM AZ",
+     "pick": "NFL straight (payout 66.82 USD, payout 3.34u, Tony 'Rams +3.5 35 USD' Dec 25 5.55 PM AZ in Sal's chat, price not given by Tony so logged at -110 under Dec 23 rule, Marco and Anthony pick that Sal passed, within 2u cap, same game as Wilson straight and TD parlays):\n- LA Rams +3.5 -110",
+     "book": "",
+     "odds": "-110",
+     "implied": "52.4%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.75,
+     "Profit (u)": -1.75,
+     "title": "NFL straight",
+     "legs": [
+      {
+       "mark": "none",
+       "text": "LA Rams +3.5 -110"
+      }
+     ]
+    }
+   ],
+   "day": "3-6",
+   "tony_played": "3-6",
+   "net": "-4.50u",
+   "running": "+45.88u",
+   "date": "2026-12-25"
+  },
   {
    "banner": "Thursday, Dec 24   |   Day: 1-1   |   Tony played: 1-1   |   Net +0.05u   |   Running +50.38u",
    "label": "Thursday, Dec 24",
@@ -15046,498 +15288,10 @@
    "date": "2026-10-25"
   },
   {
+   "date": "2026-10-24",
    "banner": "Saturday, Oct 24   |   Day: 9-16   |   Tony played: 5-9",
-   "label": "Saturday, Oct 24",
-   "tickets": [
-    {
-     "date": "2026-10-24",
-     "sport": "NHL",
-     "game": "TOR@EDM",
-     "pick": "POTD: Connor McDavid 2+ pts",
-     "book": "FD",
-     "odds": "-148",
-     "implied": "59.7%",
-     "est": "65%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "POTD: Connor McDavid 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "OU@MSST",
-     "pick": "Under 48.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "58%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 48.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "TENN@SC",
-     "pick": "Tennessee +2.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tennessee +2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "KSU@ASU",
-     "pick": "Over 51.5",
-     "book": "FD",
-     "odds": "-106",
-     "implied": "51.5%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Over 51.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "MIA@CHA",
-     "pick": "Miami -3.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Miami -3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "HOU@ATL",
-     "pick": "Amen Thompson o8.5 reb",
-     "book": "FD",
-     "odds": "-102",
-     "implied": "50.5%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Amen Thompson o8.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "MIA@CHA",
-     "pick": "Giannis Antetokounmpo o28.5 pts",
-     "book": "FD",
-     "odds": "-112",
-     "implied": "52.8%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Giannis Antetokounmpo o28.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "HOU@ATL",
-     "pick": "Jalen Johnson o9.5 reb",
-     "book": "FD",
-     "odds": "-114",
-     "implied": "53.3%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jalen Johnson o9.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "MLB",
-     "game": "TB@MIL",
-     "pick": "Sleeper: William Contreras 2+ H+R+RBI",
-     "book": "FD",
-     "odds": "+115",
-     "implied": "46.5%",
-     "est": "49%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: William Contreras 2+ H+R+RBI",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "IOWA@MINN",
-     "pick": "Under 40.5",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 40.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "MISS@TEX",
-     "pick": "Ole Miss +3.5",
-     "book": "FD",
-     "odds": "-122",
-     "implied": "55.0%",
-     "est": "59%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Ole Miss +3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "VT@CLEM",
-     "pick": "Virginia Tech +2.5",
-     "book": "FD",
-     "odds": "+102",
-     "implied": "49.5%",
-     "est": "54%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Virginia Tech +2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NCAAF",
-     "game": "HOU@UTAH",
-     "pick": "Houston +6.5",
-     "book": "FD",
-     "odds": "-102",
-     "implied": "50.5%",
-     "est": "54%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Houston +6.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "NSH@MTL",
-     "pick": "Nashville -1.5",
-     "book": "DK",
-     "odds": "+110",
-     "implied": "47.6%",
-     "est": "50%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Nashville -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "NSH@MTL",
-     "pick": "Saad 3+ shots (sleeper)",
-     "book": "DK",
-     "odds": "+115",
-     "implied": "46.5%",
-     "est": "48%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Saad 3+ shots (sleeper)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "NSH@MTL",
-     "pick": "Tony SGP:\n- Nashville ML (3-way)\n- Over 2.5 goals",
-     "book": "FD",
-     "odds": "-116",
-     "implied": "53.7%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony SGP:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Nashville ML (3-way)"
-      },
-      {
-       "mark": "none",
-       "text": "Over 2.5 goals"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "NYCFC @ Orlando",
-     "pick": "Nicolas Fernandez SOA",
-     "book": "FD",
-     "odds": "-105",
-     "implied": "51.2%",
-     "est": "58%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Nicolas Fernandez SOA",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "Cincinnati @ DC United",
-     "pick": "Baribo SOA",
-     "book": "FD",
-     "odds": "-140",
-     "implied": "58.3%",
-     "est": "62%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Baribo SOA",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "Cincinnati @ DC United",
-     "pick": "Evander SOA",
-     "book": "FD",
-     "odds": "-185",
-     "implied": "64.9%",
-     "est": "68%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Evander SOA",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "Inter Miami @ RBNY",
-     "pick": "Messi SOA",
-     "book": "FD",
-     "odds": "-425",
-     "implied": "81.0%",
-     "est": "84%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Messi SOA",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NHL",
-     "game": "ANA@PHI",
-     "pick": "PHI ML",
-     "book": "FD",
-     "odds": "-120",
-     "implied": "54.5%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "PHI ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NHL",
-     "game": "ANA@PHI",
-     "pick": "Michkov 1+ pts",
-     "book": "FD",
-     "odds": "-128",
-     "implied": "56.1%",
-     "est": "58%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Michkov 1+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "Soccer",
-     "game": "Multi",
-     "pick": "Tony 4-leg SGP+ SOA:\n- Messi SOA\n- Baribo SOA\n- Griezmann SOA\n- N. Fernandez SOA",
-     "book": "FD",
-     "odds": "+656",
-     "implied": "13.2%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 4-leg SGP+ SOA:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Messi SOA"
-      },
-      {
-       "mark": "none",
-       "text": "Baribo SOA"
-      },
-      {
-       "mark": "none",
-       "text": "Griezmann SOA"
-      },
-      {
-       "mark": "none",
-       "text": "N. Fernandez SOA"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "Multi",
-     "pick": "Tony 6-leg NBA parlay:\n- Durant 25+ pts+reb (-300)\n- J. Johnson 8+ reb (-225)\n- Trae Young 10+ ast (-260)\n- A. Davis 10+ reb (-265)\n- Wembanyama 11+ reb (-200)\n- Zion 20+ pts+reb (-290)",
-     "book": "FD",
-     "odds": "+641",
-     "implied": "13.5%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 6-leg NBA parlay:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Durant 25+ pts+reb (-300)"
-      },
-      {
-       "mark": "none",
-       "text": "J. Johnson 8+ reb (-225)"
-      },
-      {
-       "mark": "none",
-       "text": "Trae Young 10+ ast (-260)"
-      },
-      {
-       "mark": "none",
-       "text": "A. Davis 10+ reb (-265)"
-      },
-      {
-       "mark": "none",
-       "text": "Wembanyama 11+ reb (-200)"
-      },
-      {
-       "mark": "none",
-       "text": "Zion 20+ pts+reb (-290)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-24",
-     "sport": "NBA",
-     "game": "Multi",
-     "pick": "LADDER day 1 (Tony 2-leg parlay):\n- Wembanyama 10+ reb (-290)\n- Durant 25+ pts+reb (-310)",
-     "book": "FD",
-     "odds": "-129",
-     "implied": "56.3%",
-     "est": "",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "LADDER day 1",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Wembanyama 10+ reb (-290)"
-      },
-      {
-       "mark": "none",
-       "text": "Durant 25+ pts+reb (-310)"
-      }
-     ]
-    }
-   ],
-   "day": "9-16",
-   "tony_played": "5-9",
-   "date": "2026-10-24"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-23",
@@ -15998,13 +15752,13 @@
    "rows": [
     [
      "All picks",
-     "39-73",
-     "5-7",
+     "42-79",
+     "7-11",
      "5-14",
      "0-0",
      "1-0",
-     "7-23",
-     "21-29"
+     "8-23",
+     "21-31"
     ],
     [
      "Favorites",
@@ -16018,17 +15772,17 @@
     ],
     [
      "Tony played",
-     "39-73",
-     "5-7",
+     "42-79",
+     "7-11",
      "5-14",
      "0-0",
      "1-0",
-     "7-23",
-     "21-29"
+     "8-23",
+     "21-31"
     ]
    ],
    "units": {
-    "net": "-10.62u",
+    "net": "-15.12u",
     "pending": ""
    }
   },
@@ -16130,31 +15884,31 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 827,
- "version": "603e82b186",
+ "ticket_count": 836,
+ "version": "74d3847525",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
-   "W": 6,
+   "W": 7,
    "L": 7,
    "v": 1,
-   "n": 14,
+   "n": 15,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 20,
-   "L": 16,
+   "W": 22,
+   "L": 17,
    "v": 2,
-   "n": 38,
+   "n": 41,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 35,
-   "L": 31,
+   "W": 37,
+   "L": 37,
    "v": 1,
-   "n": 67,
+   "n": 75,
    "h": 0
   },
   "NFL": {
@@ -16167,29 +15921,37 @@
   },
   "NCAAF": {
    "u": 0.0,
-   "W": 2,
-   "L": 1,
+   "W": 5,
+   "L": 5,
    "v": 0,
-   "n": 3,
+   "n": 10,
    "h": 0
   },
   "NBA": {
    "u": 0.0,
-   "W": 34,
-   "L": 41,
+   "W": 35,
+   "L": 45,
    "v": 0,
-   "n": 75,
+   "n": 80,
+   "h": 0
+  },
+  "Ladder": {
+   "u": 0.0,
+   "W": 0,
+   "L": 1,
+   "v": 0,
+   "n": 1,
    "h": 0
   }
  },
- "live_ticket_count": 602,
+ "live_ticket_count": 586,
  "totals": {
   "grand": [
-   50.38,
-   314,
-   440,
+   45.88,
+   317,
+   446,
    69,
-   827
+   836
   ],
   "m2026-10": [
    14.32,
@@ -16206,18 +15968,18 @@
    307
   ],
   "m2026-12": [
-   -10.62,
-   39,
-   73,
+   -15.12,
+   42,
+   79,
    0,
-   112
+   121
   ],
   "sLadder": [
-   51.69,
+   49.19,
    34,
-   21,
+   22,
    0,
-   56
+   57
   ],
   "sMLB": [
    0.0,
@@ -16227,18 +15989,18 @@
    22
   ],
   "sMulti": [
-   40.33,
+   39.33,
    3,
-   7,
+   8,
    0,
-   10
+   11
   ],
   "sNBA": [
-   -27.1,
-   74,
+   -25.83,
+   75,
    115,
    0,
-   214
+   215
   ],
   "sNCAAF": [
    -0.83,
@@ -16255,11 +16017,11 @@
    17
   ],
   "sNFL": [
-   -3.51,
-   50,
-   80,
+   -5.78,
+   52,
+   84,
    0,
-   136
+   142
   ],
   "sNHL": [
    -15.46,
@@ -16283,14 +16045,14 @@
    2
   ],
   "y2026": [
-   50.38,
-   314,
-   440,
+   45.88,
+   317,
+   446,
    69,
-   827
+   836
   ]
  },
- "prune_cutoff": "2026-10-24",
+ "prune_cutoff": "2026-10-25",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -16306,16 +16068,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -3.96,
+     "NFL": -6.23,
      "NHL": -10.03,
-     "NBA": -18.47,
+     "NBA": -17.2,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 38.74
+     "Multi": 35.24
     },
-    "total": -10.62
+    "total": -15.12
    },
    {
     "period": "November 2026",
@@ -16348,16 +16110,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -3.51,
+     "NFL": -5.78,
      "NHL": -15.46,
-     "NBA": -27.1,
+     "NBA": -25.83,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 87.41
+     "Multi": 83.91
     },
-    "total": 50.38
+    "total": 45.88
    }
   ]
  }
