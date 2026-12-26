@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-7.41u",
    "settled": 122,
-   "pending": 2
+   "pending": 3
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+53.59u",
    "settled": 354,
-   "pending": 10
+   "pending": 11
   },
   {
    "period": "Grand total",
    "net": "+53.59u",
    "settled": 354,
-   "pending": 10
+   "pending": 11
   }
  ],
  "days": [
   {
-   "banner": "Saturday, Dec 26   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +53.59u",
+   "banner": "Saturday, Dec 26   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +53.59u",
    "label": "Saturday, Dec 26",
    "tickets": [
     {
@@ -126,11 +126,28 @@
      "Profit (u)": "",
      "title": "NBA straight (payout 36.67 USD, payout 1.83u, Tony '20 USD' Dec 26 12.38 PM AZ in Sal's chat in direct reply to the Deni Avdija slip, -120 FanDuel price quoted by Sal, within 2u cap): Deni Avdija Over 7.5 Rebounds -120",
      "legs": []
+    },
+    {
+     "date": "2026-12-26",
+     "sport": "NFL",
+     "game": "CIN @ IND 2.30 PM AZ",
+     "pick": "NFL straight (payout 47.12 USD, payout 2.36u, Tony '25 USD' Dec 26 2.42 PM AZ in Sal's chat in direct reply to the Dohnte Meyers slip, -113 FanDuel price quoted by Sal, within 2u cap): Dohnte Meyers Over 7.5 Receiving Yards -113",
+     "book": "FanDuel",
+     "odds": "-113",
+     "implied": "53.1%",
+     "est": "60.3%",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.25,
+     "Profit (u)": "",
+     "title": "NFL straight (payout 47.12 USD, payout 2.36u, Tony '25 USD' Dec 26 2.42 PM AZ in Sal's chat in direct reply to the Dohnte Meyers slip, -113 FanDuel price quoted by Sal, within 2u cap): Dohnte Meyers Over 7.5 Receiving Yards -113",
+     "legs": []
     }
    ],
-   "day": "0-0 (2 pending)",
+   "day": "0-0 (3 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
+   "net": "+0.00u (3 pending)",
    "running": "+53.59u",
    "date": "2026-12-26"
   },
@@ -15520,7 +15537,7 @@
    ],
    "units": {
     "net": "-7.41u",
-    "pending": "2 pending"
+    "pending": "3 pending"
    }
   },
   {
@@ -15621,8 +15638,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 839,
- "version": "ebdd385bd0",
+ "ticket_count": 840,
+ "version": "a45bd645e9",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15681,14 +15698,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 572,
+ "live_ticket_count": 573,
  "totals": {
   "grand": [
    53.59,
    318,
    446,
-   71,
-   839
+   72,
+   840
   ],
   "m2026-10": [
    14.32,
@@ -15708,8 +15725,8 @@
    -7.41,
    43,
    79,
-   2,
-   124
+   3,
+   125
   ],
   "sLadder": [
    49.19,
@@ -15758,7 +15775,7 @@
    52,
    84,
    0,
-   142
+   143
   ],
   "sNHL": [
    -15.46,
@@ -15785,8 +15802,8 @@
    53.59,
    318,
    446,
-   71,
-   839
+   72,
+   840
   ]
  },
  "prune_cutoff": "2026-10-26",
