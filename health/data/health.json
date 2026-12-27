@@ -2578,6 +2578,51 @@
    "sources": [
     "Hal"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "meals": [],
+   "totals": {
+    "kcal": null,
+    "protein_g": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "sodium_mg": null,
+    "sodium_note": null,
+    "potassium_mg": null,
+    "potassium_note": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "approx": false,
+    "status": "partial",
+    "note": "Food not logged yet (Hal's nightly report pending)."
+   },
+   "supplements": [],
+   "weight": null,
+   "workout": {
+    "status": "note",
+    "title": "Legs + abs (in progress)",
+    "duration": null,
+    "items": [
+     {
+      "name": "Leg press, set 1",
+      "detail": "One plate, as described; reps not reported"
+     }
+    ],
+    "burn": {
+     "low": 5,
+     "high": 15,
+     "mid": 10,
+     "label": "rough estimate, not measured; workout in progress"
+    },
+    "notes": [
+     "Workout in progress. 4 sets of leg press planned; only set 1 confirmed so far."
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hank"
+   ]
   }
  ]
 }
