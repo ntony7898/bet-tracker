@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-14.66u",
    "settled": 127,
-   "pending": 1
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+46.34u",
    "settled": 359,
-   "pending": 9
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+46.34u",
    "settled": 359,
-   "pending": 9
+   "pending": 10
   }
  ],
  "days": [
   {
-   "banner": "Sunday, Dec 27   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +46.34u",
+   "banner": "Sunday, Dec 27   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +46.34u",
    "label": "Sunday, Dec 27",
    "tickets": [
     {
@@ -109,11 +109,41 @@
        "text": "Cale Makar 2+ Shots on Goal -460"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "sport": "NFL",
+     "game": "CLE @ BAL / CAR @ PIT / NE @ NYJ 11.00 AM AZ",
+     "pick": "NFL 3-leg parlay (payout 63.30 USD, payout 3.17u, Tony '30 USD' Dec 27 11.02 AM AZ in Sal's chat in direct reply to the NFL 11.00 AM AZ parlay slip, +111 FanDuel price quoted by Sal as multiplied legs, actual ticket price not given, within 2u cap, NE @ NYJ also carries Max Day 1 Hunter Henry leg):\n⏳ Justice Hill 2+ Receptions -320\n⏳ Bryce Young 200+ Passing Yards -250\n⏳ Garrett Wilson 25+ Receiving Yards -670",
+     "book": "FanDuel",
+     "odds": "+111",
+     "implied": "47.4%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": "",
+     "title": "NFL 3-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Justice Hill 2+ Receptions -320"
+      },
+      {
+       "mark": "pending",
+       "text": "Bryce Young 200+ Passing Yards -250"
+      },
+      {
+       "mark": "pending",
+       "text": "Garrett Wilson 25+ Receiving Yards -670"
+      }
+     ]
     }
    ],
-   "day": "0-0 (1 pending)",
+   "day": "0-0 (2 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (1 pending)",
+   "net": "+0.00u (2 pending)",
    "running": "+46.34u",
    "date": "2026-12-27"
   },
@@ -15304,7 +15334,7 @@
    ],
    "units": {
     "net": "-14.66u",
-    "pending": "1 pending"
+    "pending": "2 pending"
    }
   },
   {
@@ -15405,8 +15435,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 843,
- "version": "07201d199a",
+ "ticket_count": 844,
+ "version": "a235413a4b",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15465,14 +15495,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 563,
+ "live_ticket_count": 564,
  "totals": {
   "grand": [
    46.34,
    319,
    450,
-   70,
-   843
+   71,
+   844
   ],
   "m2026-10": [
    14.32,
@@ -15492,8 +15522,8 @@
    -14.66,
    44,
    83,
-   1,
-   128
+   2,
+   129
   ],
   "sLadder": [
    45.69,
@@ -15542,7 +15572,7 @@
    52,
    86,
    0,
-   144
+   145
   ],
   "sNHL": [
    -15.46,
@@ -15569,8 +15599,8 @@
    46.34,
    319,
    450,
-   70,
-   843
+   71,
+   844
   ]
  },
  "prune_cutoff": "2026-10-27",
