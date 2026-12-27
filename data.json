@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-14.66u",
    "settled": 127,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,57 @@
    "period": "Year 2026",
    "net": "+46.34u",
    "settled": 359,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+46.34u",
    "settled": 359,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Sunday, Dec 27   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +46.34u",
+   "label": "Sunday, Dec 27",
+   "tickets": [
+    {
+     "date": "2026-12-27",
+     "sport": "Ladder",
+     "game": "TEN @ LV 2.05 PM / NE @ NYJ 11.00 AM / COL @ ANA 6.00 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 101.50 USD, payout 5.08u, Tony '50 USD' Dec 27 8.42 AM AZ in Sal's chat after the Max Day 1 NFL and NHL slip, +103 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Ashton Jeanty 3+ Receptions -380\n⏳ Hunter Henry 20+ Receiving Yards -310\n⏳ Cale Makar 2+ Shots on Goal -460",
+     "book": "FanDuel",
+     "odds": "+103",
+     "implied": "49.3%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Ashton Jeanty 3+ Receptions -380"
+      },
+      {
+       "mark": "pending",
+       "text": "Hunter Henry 20+ Receiving Yards -310"
+      },
+      {
+       "mark": "pending",
+       "text": "Cale Makar 2+ Shots on Goal -460"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+46.34u",
+   "date": "2026-12-27"
+  },
   {
    "banner": "Saturday, Dec 26   |   Day: 1-4   |   Tony played: 1-4   |   Net -7.25u   |   Running +46.34u",
    "label": "Saturday, Dec 26",
@@ -14756,318 +14797,10 @@
    "date": "2026-10-27"
   },
   {
+   "date": "2026-10-26",
    "banner": "Monday, Oct 26   |   Day: 2-11   |   Tony played: 2-2",
-   "label": "Monday, Oct 26",
-   "tickets": [
-    {
-     "date": "2026-10-26",
-     "sport": "Multi",
-     "game": "MIN@CLE / ATL@HOU / DET@EDM",
-     "pick": "LADDER (3-leg):\n- Donovan Mitchell 20+ pts -390 (MIN@CLE)\n- Kevin Durant 20+ pts -265 (ATL@HOU)\n- Connor McDavid 1+ pts -770 (DET@EDM)",
-     "book": "FD",
-     "odds": "+96",
-     "implied": "51.1%",
-     "est": "63%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "LADDER",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Donovan Mitchell 20+ pts -390 (MIN@CLE)"
-      },
-      {
-       "mark": "none",
-       "text": "Kevin Durant 20+ pts -265 (ATL@HOU)"
-      },
-      {
-       "mark": "none",
-       "text": "Connor McDavid 1+ pts -770 (DET@EDM)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NBA",
-     "game": "IND @ MIL",
-     "pick": "IND -4.5",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "IND -4.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NFL",
-     "game": "DAL @ PHI",
-     "pick": "DAL-PHI Under 43.5",
-     "book": "FD",
-     "odds": "-102",
-     "implied": "50.5%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "DAL-PHI Under 43.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NHL",
-     "game": "TOR @ CGY",
-     "pick": "TOR ML",
-     "book": "FD",
-     "odds": "-152",
-     "implied": "60.3%",
-     "est": "64%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "TOR ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "MLB",
-     "game": "MIL @ TB",
-     "pick": "TB ML",
-     "book": "FD",
-     "odds": "-120",
-     "implied": "54.5%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "TB ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NFL",
-     "game": "DAL @ PHI",
-     "pick": "Javonte Williams u64.5 rush yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1%",
-     "est": "59%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Javonte Williams u64.5 rush yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NFL",
-     "game": "DAL @ PHI",
-     "pick": "George Pickens o64.5 rec yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "George Pickens o64.5 rec yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NBA",
-     "game": "IND @ MIL",
-     "pick": "Tyrese Haliburton o9.5 ast",
-     "book": "FD",
-     "odds": "-130",
-     "implied": "56.5%",
-     "est": "59%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tyrese Haliburton o9.5 ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NHL",
-     "game": "DET @ EDM",
-     "pick": "Connor McDavid 2+ pts",
-     "book": "FD",
-     "odds": "-142",
-     "implied": "58.7%",
-     "est": "65%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Connor McDavid 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NHL",
-     "game": "DET @ EDM",
-     "pick": "Sleeper: Leon Draisaitl 2+ pts",
-     "book": "FD",
-     "odds": "+100",
-     "implied": "50.0%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Leon Draisaitl 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "Soccer",
-     "game": "GAL-FEN + PSG-LYO",
-     "pick": "Tony 4-leg SGP+:\n- GAL v FEN Under 3.5 goals\n- Osimhen anytime goal\n- PSG ML (3-way)\n- Ferran Torres anytime goal",
-     "book": "FD",
-     "odds": "+734",
-     "implied": "10.9%",
-     "est": "12%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 4-leg SGP+:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "GAL v FEN Under 3.5 goals"
-      },
-      {
-       "mark": "none",
-       "text": "Osimhen anytime goal"
-      },
-      {
-       "mark": "none",
-       "text": "PSG ML (3-way)"
-      },
-      {
-       "mark": "none",
-       "text": "Ferran Torres anytime goal"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NFL",
-     "game": "DAL @ PHI",
-     "pick": "Tony 8-leg SGP (DAL@PHI):\n- Javonte Williams 2+ rec\n- Dak Prescott 225+ pass yds\n- Jake Ferguson 10+ rec yds\n- Tanner McKee 175+ pass yds\n- George Pickens 50+ rec yds\n- Dallas Goedert 4+ rec\n- Makai Lemon 20+ rec yds\n- Saquon Barkley 50+ rush yds",
-     "book": "FD",
-     "odds": "+833",
-     "implied": "10.7%",
-     "est": "13%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 8-leg SGP",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Javonte Williams 2+ rec"
-      },
-      {
-       "mark": "none",
-       "text": "Dak Prescott 225+ pass yds"
-      },
-      {
-       "mark": "none",
-       "text": "Jake Ferguson 10+ rec yds"
-      },
-      {
-       "mark": "none",
-       "text": "Tanner McKee 175+ pass yds"
-      },
-      {
-       "mark": "none",
-       "text": "George Pickens 50+ rec yds"
-      },
-      {
-       "mark": "none",
-       "text": "Dallas Goedert 4+ rec"
-      },
-      {
-       "mark": "none",
-       "text": "Makai Lemon 20+ rec yds"
-      },
-      {
-       "mark": "none",
-       "text": "Saquon Barkley 50+ rush yds"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-26",
-     "sport": "NBA",
-     "game": "5 games (NBA parlay)",
-     "pick": "Tony 5-leg NBA parlay:\n- Kevin Durant 30+ PRA (-215)\n- Pascal Siakam 30+ PRA (-320)\n- Jaren Jackson Jr. 20+ pts+reb (-280)\n- Nikola Jokic 45+ PRA (-235)\n- Devin Booker 30+ PRA (-188)",
-     "book": "FD",
-     "odds": "+469",
-     "implied": "17.6%",
-     "est": "20%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tony 5-leg NBA parlay:",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Kevin Durant 30+ PRA (-215)"
-      },
-      {
-       "mark": "none",
-       "text": "Pascal Siakam 30+ PRA (-320)"
-      },
-      {
-       "mark": "none",
-       "text": "Jaren Jackson Jr. 20+ pts+reb (-280)"
-      },
-      {
-       "mark": "none",
-       "text": "Nikola Jokic 45+ PRA (-235)"
-      },
-      {
-       "mark": "none",
-       "text": "Devin Booker 30+ PRA (-188)"
-      }
-     ]
-    }
-   ],
-   "day": "2-11",
-   "tony_played": "2-2",
-   "date": "2026-10-26"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-25",
@@ -15571,7 +15304,7 @@
    ],
    "units": {
     "net": "-14.66u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -15672,39 +15405,39 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 842,
- "version": "577f35f7ee",
+ "ticket_count": 843,
+ "version": "07201d199a",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
    "W": 7,
-   "L": 7,
+   "L": 8,
    "v": 1,
-   "n": 15,
+   "n": 16,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
    "W": 23,
-   "L": 18,
+   "L": 21,
    "v": 2,
-   "n": 43,
+   "n": 46,
    "h": 0
   },
   "Soccer": {
    "u": 0.0,
-   "W": 37,
+   "W": 38,
    "L": 37,
    "v": 1,
-   "n": 75,
+   "n": 76,
    "h": 0
   },
   "NFL": {
    "u": 0.0,
    "W": 20,
-   "L": 19,
+   "L": 23,
    "v": 0,
-   "n": 39,
+   "n": 43,
    "h": 0
   },
   "NCAAF": {
@@ -15718,28 +15451,28 @@
   "NBA": {
    "u": 0.0,
    "W": 36,
-   "L": 47,
+   "L": 50,
    "v": 0,
-   "n": 83,
+   "n": 86,
    "h": 0
   },
   "Ladder": {
    "u": 0.0,
-   "W": 1,
+   "W": 2,
    "L": 1,
    "v": 0,
-   "n": 2,
+   "n": 3,
    "h": 0
   }
  },
- "live_ticket_count": 575,
+ "live_ticket_count": 563,
  "totals": {
   "grand": [
    46.34,
    319,
    450,
-   69,
-   842
+   70,
+   843
   ],
   "m2026-10": [
    14.32,
@@ -15759,15 +15492,15 @@
    -14.66,
    44,
    83,
-   0,
-   127
+   1,
+   128
   ],
   "sLadder": [
    45.69,
    34,
    23,
    0,
-   58
+   59
   ],
   "sMLB": [
    0.0,
@@ -15836,11 +15569,11 @@
    46.34,
    319,
    450,
-   69,
-   842
+   70,
+   843
   ]
  },
- "prune_cutoff": "2026-10-26",
+ "prune_cutoff": "2026-10-27",
  "units_by_sport": {
   "sports": [
    "NFL",
