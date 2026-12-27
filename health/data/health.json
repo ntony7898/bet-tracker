@@ -2600,8 +2600,8 @@
    "supplements": [],
    "weight": null,
    "workout": {
-    "status": "note",
-    "title": "Legs + abs (in progress)",
+    "status": "done",
+    "title": "Legs + abs",
     "duration": null,
     "items": [
      {
@@ -2610,17 +2610,53 @@
      },
      {
       "name": "Leg press, set 2",
-      "detail": "Two 45 lb plates shown on one side of the sled, 10 reps"
+      "detail": "Two 45 lb plates shown on one side, 10 reps"
+     },
+     {
+      "name": "Leg press, set 3",
+      "detail": "Three plates, reps not reported"
+     },
+     {
+      "name": "Ab crunch machine",
+      "detail": "25 lb, 10 reps; number of sets not reported"
+     },
+     {
+      "name": "Seated leg curl",
+      "detail": "73 lb, 3×12"
+     },
+     {
+      "name": "Leg extension",
+      "detail": "115 lb, 3×10"
+     },
+     {
+      "name": "Glute bridges",
+      "detail": "Skipped"
+     },
+     {
+      "name": "Flutter kicks",
+      "detail": "10 seconds; number of sets not reported"
+     },
+     {
+      "name": "Lying heel taps",
+      "detail": "Sets and reps not reported"
+     },
+     {
+      "name": "Incline walk",
+      "detail": "5 min; first minute at 9%, then 6%, at 3 mph"
+     },
+     {
+      "name": "Sauna",
+      "detail": "None"
      }
     ],
     "burn": {
-     "low": 15,
-     "high": 30,
-     "mid": 20,
-     "label": "rough estimate, not measured; workout in progress"
+     "low": 150,
+     "high": 255,
+     "mid": 200,
+     "label": "rough estimate, not measured"
     },
     "notes": [
-     "Workout in progress. 4 sets of leg press planned; 2 sets confirmed so far."
+     "Tony said his shoulder is still healing but feels a lot better."
     ]
    },
    "notes": [],
