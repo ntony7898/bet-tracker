@@ -2606,17 +2606,21 @@
     "items": [
      {
       "name": "Leg press, set 1",
-      "detail": "One plate, as described; reps not reported"
+      "detail": "One plate, 10 reps"
+     },
+     {
+      "name": "Leg press, set 2",
+      "detail": "Two 45 lb plates shown on one side of the sled, 10 reps"
      }
     ],
     "burn": {
-     "low": 5,
-     "high": 15,
-     "mid": 10,
+     "low": 15,
+     "high": 30,
+     "mid": 20,
      "label": "rough estimate, not measured; workout in progress"
     },
     "notes": [
-     "Workout in progress. 4 sets of leg press planned; only set 1 confirmed so far."
+     "Workout in progress. 4 sets of leg press planned; 2 sets confirmed so far."
     ]
    },
    "notes": [],
