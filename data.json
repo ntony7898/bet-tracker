@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "318-446-1",
-   "52-84",
+   "319-450-1",
+   "52-86",
    "52-72",
    "11-10",
    "12-17",
-   "76-116-1",
-   "115-147"
+   "77-117-1",
+   "115-148"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "161-280-1",
-   "25-60",
+   "162-284-1",
+   "25-62",
    "18-37",
    "0-0",
    "9-13",
-   "22-60-1",
-   "87-110"
+   "23-61-1",
+   "87-111"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-7.41u",
-   "settled": 122,
-   "pending": 5
+   "net": "-14.66u",
+   "settled": 127,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,48 +64,48 @@
   },
   {
    "period": "Year 2026",
-   "net": "+53.59u",
-   "settled": 354,
-   "pending": 13
+   "net": "+46.34u",
+   "settled": 359,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+53.59u",
-   "settled": 354,
-   "pending": 13
+   "net": "+46.34u",
+   "settled": 359,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Saturday, Dec 26   |   Day: 0-0 (5 pending)   |   Tony played: 0-0   |   Net +0.00u (5 pending)   |   Running +53.59u",
+   "banner": "Saturday, Dec 26   |   Day: 1-4   |   Tony played: 1-4   |   Net -7.25u   |   Running +46.34u",
    "label": "Saturday, Dec 26",
    "tickets": [
     {
      "date": "2026-12-26",
      "sport": "Ladder",
      "game": "TB @ FLA 4.00 PM / WPG @ MIN 5.00 PM / UTA @ LA 8.00 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 140.70 USD, payout 7.04u, Tony '70 USD' Dec 26 8.38 AM AZ in Sal's chat after the Max Day 1 NHL slip, +101 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Brayden Point 2+ Shots on Goal -225\n⏳ Kyle Connor 2+ Shots on Goal -660\n⏳ Alex Laferriere 2+ Shots on Goal -480",
+     "pick": "Max Day 1 Ladder (payout 140.70 USD, payout 7.04u, Tony '70 USD' Dec 26 8.38 AM AZ in Sal's chat after the Max Day 1 NHL slip, +101 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n❌ Brayden Point 2+ Shots on Goal -225\n✅ Kyle Connor 2+ Shots on Goal -660\n✅ Alex Laferriere 2+ Shots on Goal -480",
      "book": "FanDuel",
      "odds": "+101",
      "implied": "49.8%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 3.5,
-     "Profit (u)": "",
+     "Profit (u)": -3.5,
      "title": "Max Day 1 Ladder",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Brayden Point 2+ Shots on Goal -225"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Kyle Connor 2+ Shots on Goal -660"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Alex Laferriere 2+ Shots on Goal -480"
       }
      ]
@@ -119,11 +119,11 @@
      "odds": "-120",
      "implied": "54.5%",
      "est": "59.7%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": -1,
      "title": "NBA straight (payout 36.67 USD, payout 1.83u, Tony '20 USD' Dec 26 12.38 PM AZ in Sal's chat in direct reply to the Deni Avdija slip, -120 FanDuel price quoted by Sal, within 2u cap): Deni Avdija Over 7.5 Rebounds -120",
      "legs": []
     },
@@ -136,11 +136,11 @@
      "odds": "-113",
      "implied": "53.1%",
      "est": "60.3%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1.25,
-     "Profit (u)": "",
+     "Profit (u)": -1.25,
      "title": "NFL straight (payout 47.12 USD, payout 2.36u, Tony '25 USD' Dec 26 2.42 PM AZ in Sal's chat in direct reply to the Dohnte Meyers slip, -113 FanDuel price quoted by Sal, within 2u cap): Dohnte Meyers Over 7.5 Receiving Yards -113",
      "legs": []
     },
@@ -153,11 +153,11 @@
      "odds": "+100",
      "implied": "50.0%",
      "est": "64.6%",
-     "result": "",
+     "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1,
-     "Profit (u)": "",
+     "Profit (u)": 1,
      "title": "NBA straight (payout 40.00 USD, payout 2.00u, Tony '20 USD' Dec 26 5.56 PM AZ in Sal's chat in direct reply to the Tre Jones slip, +100 FanDuel price quoted by Sal, within 2u cap): Tre Jones Over 10.5 Points +100",
      "legs": []
     },
@@ -170,19 +170,19 @@
      "odds": "-113",
      "implied": "53.1%",
      "est": "59.8%",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": "",
+     "Profit (u)": -2.5,
      "title": "NFL straight (payout 94.25 USD, payout 4.71u, Tony '50 USD' Dec 26 5.56 PM AZ in Sal's chat in direct reply to the Stefon Diggs slip, -113 FanDuel price quoted by Sal, over 2u per-bet cap by 0.5u): Stefon Diggs Over 41.5 Receiving Yards -113",
      "legs": []
     }
    ],
-   "day": "0-0 (5 pending)",
-   "tony_played": "0-0",
-   "net": "+0.00u (5 pending)",
-   "running": "+53.59u",
+   "day": "1-4",
+   "tony_played": "1-4",
+   "net": "-7.25u",
+   "running": "+46.34u",
    "date": "2026-12-26"
   },
   {
@@ -15540,13 +15540,13 @@
    "rows": [
     [
      "All picks",
-     "43-79",
-     "7-11",
+     "44-83",
+     "7-13",
      "5-14",
      "0-0",
      "1-0",
-     "9-23",
-     "21-31"
+     "10-24",
+     "21-32"
     ],
     [
      "Favorites",
@@ -15560,18 +15560,18 @@
     ],
     [
      "Tony played",
-     "43-79",
-     "7-11",
+     "44-83",
+     "7-13",
      "5-14",
      "0-0",
      "1-0",
-     "9-23",
-     "21-31"
+     "10-24",
+     "21-32"
     ]
    ],
    "units": {
-    "net": "-7.41u",
-    "pending": "5 pending"
+    "net": "-14.66u",
+    "pending": ""
    }
   },
   {
@@ -15673,7 +15673,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 842,
- "version": "c039e20473",
+ "version": "577f35f7ee",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15735,10 +15735,10 @@
  "live_ticket_count": 575,
  "totals": {
   "grand": [
-   53.59,
-   318,
-   446,
-   74,
+   46.34,
+   319,
+   450,
+   69,
    842
   ],
   "m2026-10": [
@@ -15756,16 +15756,16 @@
    307
   ],
   "m2026-12": [
-   -7.41,
-   43,
-   79,
-   5,
+   -14.66,
+   44,
+   83,
+   0,
    127
   ],
   "sLadder": [
-   49.19,
+   45.69,
    34,
-   22,
+   23,
    0,
    58
   ],
@@ -15785,8 +15785,8 @@
   ],
   "sNBA": [
    -18.12,
-   76,
-   115,
+   77,
+   116,
    0,
    218
   ],
@@ -15805,9 +15805,9 @@
    17
   ],
   "sNFL": [
-   -5.78,
+   -9.53,
    52,
-   84,
+   86,
    0,
    144
   ],
@@ -15833,10 +15833,10 @@
    2
   ],
   "y2026": [
-   53.59,
-   318,
-   446,
-   74,
+   46.34,
+   319,
+   450,
+   69,
    842
   ]
  },
@@ -15856,16 +15856,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -6.23,
+     "NFL": -9.98,
      "NHL": -10.03,
      "NBA": -9.49,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 35.24
+     "Multi": 31.74
     },
-    "total": -7.41
+    "total": -14.66
    },
    {
     "period": "November 2026",
@@ -15898,16 +15898,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -5.78,
+     "NFL": -9.53,
      "NHL": -15.46,
      "NBA": -18.12,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 83.91
+     "Multi": 80.41
     },
-    "total": 53.59
+    "total": 46.34
    }
   ]
  }
