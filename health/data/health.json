@@ -2541,6 +2541,43 @@
    "sources": [
     "Hal"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "meals": [],
+   "totals": {
+    "kcal": 0,
+    "protein_g": 0,
+    "carbs_g": 0,
+    "fat_g": 0,
+    "sodium_mg": 0,
+    "sodium_note": null,
+    "potassium_mg": 0,
+    "potassium_note": null,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "approx": false,
+    "status": "incomplete",
+    "note": "No meals or food items logged. Protein drink not logged."
+   },
+   "supplements": [
+    {
+     "name": "BoySea",
+     "detail": null,
+     "status": "not confirmed"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [],
+   "sources": [
+    "Hal"
+   ]
   }
  ]
 }
