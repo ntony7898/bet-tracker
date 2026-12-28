@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "319-450-1",
-   "52-86",
+   "319-452-1",
+   "52-87",
    "52-72",
    "11-10",
    "12-17",
    "77-117-1",
-   "115-148"
+   "115-149"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "162-284-1",
-   "25-62",
+   "162-286-1",
+   "25-63",
    "18-37",
    "0-0",
    "9-13",
    "23-61-1",
-   "87-111"
+   "87-112"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-14.66u",
-   "settled": 127,
-   "pending": 2
+   "net": "-18.66u",
+   "settled": 129,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,48 +64,48 @@
   },
   {
    "period": "Year 2026",
-   "net": "+46.34u",
-   "settled": 359,
-   "pending": 10
+   "net": "+42.34u",
+   "settled": 361,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+46.34u",
-   "settled": 359,
-   "pending": 10
+   "net": "+42.34u",
+   "settled": 361,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Sunday, Dec 27   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +46.34u",
+   "banner": "Sunday, Dec 27   |   Day: 0-2   |   Tony played: 0-2   |   Net -4.00u   |   Running +42.34u",
    "label": "Sunday, Dec 27",
    "tickets": [
     {
      "date": "2026-12-27",
      "sport": "Ladder",
      "game": "TEN @ LV 2.05 PM / NE @ NYJ 11.00 AM / COL @ ANA 6.00 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 101.50 USD, payout 5.08u, Tony '50 USD' Dec 27 8.42 AM AZ in Sal's chat after the Max Day 1 NFL and NHL slip, +103 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Ashton Jeanty 3+ Receptions -380\n⏳ Hunter Henry 20+ Receiving Yards -310\n⏳ Cale Makar 2+ Shots on Goal -460",
+     "pick": "Max Day 1 Ladder (payout 101.50 USD, payout 5.08u, Tony '50 USD' Dec 27 8.42 AM AZ in Sal's chat after the Max Day 1 NFL and NHL slip, +103 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n✅ Ashton Jeanty 3+ Receptions -380\n❌ Hunter Henry 20+ Receiving Yards -310\n✅ Cale Makar 2+ Shots on Goal -460",
      "book": "FanDuel",
      "odds": "+103",
      "implied": "49.3%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": "",
+     "Profit (u)": -2.5,
      "title": "Max Day 1 Ladder",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Ashton Jeanty 3+ Receptions -380"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Hunter Henry 20+ Receiving Yards -310"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Cale Makar 2+ Shots on Goal -460"
       }
      ]
@@ -114,37 +114,37 @@
      "date": "2026-12-27",
      "sport": "NFL",
      "game": "CLE @ BAL / CAR @ PIT / NE @ NYJ 11.00 AM AZ",
-     "pick": "NFL 3-leg parlay (payout 63.30 USD, payout 3.17u, Tony '30 USD' Dec 27 11.02 AM AZ in Sal's chat in direct reply to the NFL 11.00 AM AZ parlay slip, +111 FanDuel price quoted by Sal as multiplied legs, actual ticket price not given, within 2u cap, NE @ NYJ also carries Max Day 1 Hunter Henry leg):\n⏳ Justice Hill 2+ Receptions -320\n⏳ Bryce Young 200+ Passing Yards -250\n⏳ Garrett Wilson 25+ Receiving Yards -670",
+     "pick": "NFL 3-leg parlay (payout 63.30 USD, payout 3.17u, Tony '30 USD' Dec 27 11.02 AM AZ in Sal's chat in direct reply to the NFL 11.00 AM AZ parlay slip, +111 FanDuel price quoted by Sal as multiplied legs, actual ticket price not given, within 2u cap, NE @ NYJ also carries Max Day 1 Hunter Henry leg):\n❌ Justice Hill 2+ Receptions -320\n❌ Bryce Young 200+ Passing Yards -250\n✅ Garrett Wilson 25+ Receiving Yards -670",
      "book": "FanDuel",
      "odds": "+111",
      "implied": "47.4%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1.5,
-     "Profit (u)": "",
+     "Profit (u)": -1.5,
      "title": "NFL 3-leg parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Justice Hill 2+ Receptions -320"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Bryce Young 200+ Passing Yards -250"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Garrett Wilson 25+ Receiving Yards -670"
       }
      ]
     }
    ],
-   "day": "0-0 (2 pending)",
-   "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
-   "running": "+46.34u",
+   "day": "0-2",
+   "tony_played": "0-2",
+   "net": "-4.00u",
+   "running": "+42.34u",
    "date": "2026-12-27"
   },
   {
@@ -15303,13 +15303,13 @@
    "rows": [
     [
      "All picks",
-     "44-83",
-     "7-13",
+     "44-85",
+     "7-14",
      "5-14",
      "0-0",
      "1-0",
      "10-24",
-     "21-32"
+     "21-33"
     ],
     [
      "Favorites",
@@ -15323,18 +15323,18 @@
     ],
     [
      "Tony played",
-     "44-83",
-     "7-13",
+     "44-85",
+     "7-14",
      "5-14",
      "0-0",
      "1-0",
      "10-24",
-     "21-32"
+     "21-33"
     ]
    ],
    "units": {
-    "net": "-14.66u",
-    "pending": "2 pending"
+    "net": "-18.66u",
+    "pending": ""
    }
   },
   {
@@ -15436,7 +15436,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 844,
- "version": "a235413a4b",
+ "version": "d9bb54ab45",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15498,10 +15498,10 @@
  "live_ticket_count": 564,
  "totals": {
   "grand": [
-   46.34,
+   42.34,
    319,
-   450,
-   71,
+   452,
+   69,
    844
   ],
   "m2026-10": [
@@ -15519,16 +15519,16 @@
    307
   ],
   "m2026-12": [
-   -14.66,
+   -18.66,
    44,
-   83,
-   2,
+   85,
+   0,
    129
   ],
   "sLadder": [
-   45.69,
+   43.19,
    34,
-   23,
+   24,
    0,
    59
   ],
@@ -15568,9 +15568,9 @@
    17
   ],
   "sNFL": [
-   -9.53,
+   -11.03,
    52,
-   86,
+   87,
    0,
    145
   ],
@@ -15596,10 +15596,10 @@
    2
   ],
   "y2026": [
-   46.34,
+   42.34,
    319,
-   450,
-   71,
+   452,
+   69,
    844
   ]
  },
@@ -15619,16 +15619,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -9.98,
+     "NFL": -11.48,
      "NHL": -10.03,
      "NBA": -9.49,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 31.74
+     "Multi": 29.24
     },
-    "total": -14.66
+    "total": -18.66
    },
    {
     "period": "November 2026",
@@ -15661,16 +15661,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -9.53,
+     "NFL": -11.03,
      "NHL": -15.46,
      "NBA": -18.12,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 80.41
+     "Multi": 77.91
     },
-    "total": 46.34
+    "total": 42.34
    }
   ]
  }
