@@ -12,8 +12,8 @@
  },
  "profile": {
   "name": "Tony",
-  "calorie_goal_kcal": 1500,
-  "calorie_goal_note": "About 1,500 kcal/day. Tony confirmed on Dec 14, 2026 that he wants to stay around 1,500 kcal.",
+  "calorie_goal_kcal": 1750,
+  "calorie_goal_note": "About 1,750 kcal/day starting Dec 27, 2026. Tony approved changing his daily calorie goal to about 1,750 on Dec 27, 2026. Earlier days (through Dec 26) used about 1,500 kcal, which Tony confirmed on Dec 14, 2026.",
   "weight_goal_lb": 150,
   "start_weight": {
    "lb": 165,
@@ -22,7 +22,17 @@
    "source": "Tony to Hal, Dec 1, 2026"
   },
   "height": "5 ft 6 in",
-  "shoulder_note": "Since Dec 22, 2026: back shoulder pinched. Workouts stay easy and shoulder-friendly until Tony says his shoulder is good."
+  "shoulder_note": "Since Dec 22, 2026: back shoulder pinched. Workouts stay easy and shoulder-friendly until Tony says his shoulder is good.",
+  "calorie_goal_history": [
+   {
+    "from": "2026-12-01",
+    "kcal": 1500
+   },
+   {
+    "from": "2026-12-27",
+    "kcal": 1750
+   }
+  ]
  },
  "days": [
   {
@@ -2581,24 +2591,188 @@
   },
   {
    "date": "2026-12-27",
-   "meals": [],
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "Eggs in crushed tomatoes with cottage cheese and parmesan",
+     "kcal": 437,
+     "protein_g": 39.2,
+     "carbs_g": 24.5,
+     "fat_g": 22.3,
+     "sodium_mg": null,
+     "fiber_g": 4.8,
+     "sugar_g": 15.8,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Portions assumed",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "Whole Burrito Express Steak, Bean & Cheese burrito",
+     "kcal": 1102,
+     "protein_g": 69.3,
+     "carbs_g": 112.4,
+     "fat_g": 42.6,
+     "sodium_mg": null,
+     "fiber_g": 16.7,
+     "sugar_g": 6.8,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "Full order of In-N-Out Animal Style Fries",
+     "kcal": 710,
+     "protein_g": 14,
+     "carbs_g": 63,
+     "fat_g": 43,
+     "sodium_mg": null,
+     "fiber_g": 9,
+     "sugar_g": 7.9,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": null,
+     "name": "Usual mix (1 scoop Equip Prime Protein + 1 scoop N2S BCAA + 2 scoops Kre-Alkalyn creatine in water)",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Whole egg tart",
+     "kcal": 241,
+     "protein_g": 4.8,
+     "carbs_g": 21.7,
+     "fat_g": 15.7,
+     "sodium_mg": null,
+     "fiber_g": 0,
+     "sugar_g": 7.2,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Raw carrots, about 138 g",
+     "kcal": 57,
+     "protein_g": 1.3,
+     "carbs_g": 13.2,
+     "fat_g": 0.4,
+     "sodium_mg": null,
+     "fiber_g": 3.9,
+     "sugar_g": 6.5,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Raw celery, about 180 g",
+     "kcal": 25,
+     "protein_g": 1.2,
+     "carbs_g": 5.3,
+     "fat_g": 0.3,
+     "sodium_mg": null,
+     "fiber_g": 2.9,
+     "sugar_g": 2.4,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Dip, assumed to be peanut butter, about 36 g",
+     "kcal": 214,
+     "protein_g": 8,
+     "carbs_g": 8,
+     "fat_g": 18,
+     "sodium_mg": null,
+     "fiber_g": 1.8,
+     "sugar_g": 3.8,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Dip assumed to be peanut butter",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Chili oil on the dip, about 11 g",
+     "kcal": 79,
+     "protein_g": 0.8,
+     "carbs_g": 1.1,
+     "fat_g": 7.9,
+     "sodium_mg": null,
+     "fiber_g": 0.8,
+     "sugar_g": 0.4,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
    "totals": {
-    "kcal": null,
-    "protein_g": null,
-    "carbs_g": null,
-    "fat_g": null,
-    "sodium_mg": null,
-    "sodium_note": null,
-    "potassium_mg": null,
-    "potassium_note": null,
-    "fiber_g": null,
-    "sugar_g": null,
-    "approx": false,
-    "status": "partial",
-    "note": "Food not logged yet (Hal's nightly report pending)."
+    "kcal": 2975,
+    "protein_g": 158.6,
+    "carbs_g": 249.2,
+    "fat_g": 152.2,
+    "sodium_mg": 6866,
+    "sodium_note": "about",
+    "potassium_mg": 5021,
+    "potassium_note": "about",
+    "fiber_g": 40.9,
+    "sugar_g": 50.8,
+    "fiber_approx": true,
+    "sugar_approx": true,
+    "approx": true,
+    "status": "complete",
+    "note": "About 1,225 over the flexible winter target of about 1,750 kcal (new goal starting Dec 27; earlier days used 1,500 kcal). Hal's net (food minus workout burn of about 200): about 2,775 kcal (about 1,025 over the 1,750 kcal goal). Not in the total: dinner leftovers left on the plate, about 103 kcal (one carrot piece and about a quarter of the dip)."
    },
-   "supplements": [],
-   "weight": null,
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 (1) + Sea Moss (2)",
+     "detail": null,
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
+   "weight": {
+    "lb": 161,
+    "approx": true,
+    "note": "Tony, 3:05 PM AZ"
+   },
    "workout": {
     "status": "done",
     "title": "Legs + abs",
@@ -2659,8 +2833,13 @@
      "Tony said his shoulder is still healing but feels a lot better."
     ]
    },
-   "notes": [],
+   "notes": [
+    "All food numbers are approximate. Breakfast portions were assumed, and the dinner dip was assumed to be peanut butter with chili oil.",
+    "Potassium does not include minerals from the BCAA and creatine in the protein drink.",
+    "Not in the total: dinner leftovers left on the plate, about 103 kcal (one carrot piece and about a quarter of the dip)."
+   ],
    "sources": [
+    "Hal",
     "Hank"
    ]
   }

@@ -83,7 +83,7 @@
       sodium: avg("sodium_mg", complete),
       potassium: avg("potassium_mg", complete),
       kcalAll: avg("kcal", list),
-      under: completeK.filter((d) => d.totals.kcal <= p.calorie_goal_kcal).length,
+      under: completeK.filter((d) => d.totals.kcal <= goalFor(d.date)).length,
       completeK: completeK.length,
       done: w.filter((x) => x && x.status === "done").length,
       skipped: w.filter((x) => x && x.status === "skipped").length,
@@ -97,13 +97,26 @@
   /* ---------- small pieces ---------- */
   function flagHtml(t) { return isFlagged(t) ? '<span class="flag">' + esc(t.status) + "</span>" : ""; }
   function val(v, unit, approx) { return isNum(v) ? (approx ? "~" : "") + num(v) + (unit ? " " + unit : "") : "missing"; }
-  function goalText(t) {
-    if (!isNum(t.kcal)) return "";
-    const diff = t.kcal - DATA.profile.calorie_goal_kcal;
-    if (diff === 0) return "at " + num(DATA.profile.calorie_goal_kcal) + " goal";
-    return num(Math.abs(diff)) + (diff > 0 ? " over" : " under") + " " + num(DATA.profile.calorie_goal_kcal) + " goal";
+  // Calorie goal for a given day: profile.calorie_goal_history ([{from, kcal}]) if present, else profile.calorie_goal_kcal.
+  function goalFor(date) {
+    const p = DATA.profile;
+    let g = p.calorie_goal_kcal;
+    const h = p.calorie_goal_history;
+    if (date && Array.isArray(h)) {
+      let best = null;
+      h.forEach((e) => { if (e && e.from && e.from <= date && isNum(e.kcal) && (best === null || e.from >= best.from)) best = e; });
+      if (best) g = best.kcal;
+    }
+    return g;
   }
-  function goalCls(t) { return !isNum(t.kcal) || isFlagged(t) ? "" : t.kcal > DATA.profile.calorie_goal_kcal ? " over" : " under"; }
+  function goalText(t, date) {
+    if (!isNum(t.kcal)) return "";
+    const goal = goalFor(date);
+    const diff = t.kcal - goal;
+    if (diff === 0) return "at " + num(goal) + " goal";
+    return num(Math.abs(diff)) + (diff > 0 ? " over" : " under") + " " + num(goal) + " goal";
+  }
+  function goalCls(t, date) { return !isNum(t.kcal) || isFlagged(t) ? "" : t.kcal > goalFor(date) ? " over" : " under"; }
 
   function macroLine(t) {
     const a = t.approx ? "~" : "";
@@ -129,7 +142,7 @@
     return '<button class="drow foodrow' + (isFlagged(t) ? " flagged" : "") + '" data-date="' + d.date + '" data-open="food">' +
       '<div class="dtop"><span class="ddate">' + fmtFull(d.date) + "</span>" + flagHtml(t) + '<span class="dchev" aria-hidden="true">›</span></div>' +
       '<div class="dmain"><span class="dkcal">' + (isNum(t.kcal) ? (t.approx ? "~" : "") + num(t.kcal) + "<small> kcal</small>" : MISS) + '</span>' +
-      (isNum(t.kcal) ? '<span class="dgoal' + goalCls(t) + '">' + goalText(t) + "" + "</span>" : "") + "</div>" +
+      (isNum(t.kcal) ? '<span class="dgoal' + goalCls(t, d.date) + '">' + goalText(t, d.date) + "" + "</span>" : "") + "</div>" +
       macroLine(t) + "</button>";
   }
 
@@ -167,7 +180,7 @@
     return '<button class="drow hcard' + (isFlagged(t) ? " flagged" : "") + '" data-date="' + d.date + '" data-open="history">' +
       '<div class="dtop"><span class="ddate">' + fmtFull(d.date) + "</span>" + flagHtml(t) + '<span class="dchev" aria-hidden="true">›</span></div>' +
       '<dl class="hgrid">' +
-      "<dt>Calories</dt><dd>" + (isNum(t.kcal) ? '<span class="hkcal">' + a + num(t.kcal) + ' kcal</span> <span class="dgoal' + goalCls(t) + '">' + goalText(t) + "</span>" : "missing") + "</dd>" +
+      "<dt>Calories</dt><dd>" + (isNum(t.kcal) ? '<span class="hkcal">' + a + num(t.kcal) + ' kcal</span> <span class="dgoal' + goalCls(t, d.date) + '">' + goalText(t, d.date) + "</span>" : "missing") + "</dd>" +
       "<dt>Food</dt><dd>" + (meals ? '<div class="hmeals">' + meals + "</div>" : '<span class="dim">No food recorded</span>') + "</dd>" +
       "<dt>Nutrition</dt><dd>" + nut + "</dd>" +
       "<dt>Workout</dt><dd>" + wk + "</dd>" +
@@ -196,7 +209,7 @@
     const g = agg(gr.list);
     let h = '<div class="gcard" data-group="' + gr.key + '" data-view="' + gr.view + '"><div class="ghead"><span class="glabel">' + esc(groupLabel(gr.key, gr.view)) + '</span><span class="gcount">' + g.recorded + " day" + (g.recorded === 1 ? "" : "s") + " recorded</span></div>";
     h += '<div class="gstats"><div class="gs big" data-agg="kcal"><div class="gv">' + avgHtml(g.kcal, "kcal") + '</div><div class="gk">Avg calories per day · ' + coverText(g.kcal) + "</div></div>" +
-      gs(g.completeK ? g.under + " / " + g.completeK : "—", "Complete days at or under " + num(DATA.profile.calorie_goal_kcal), "", "under") + "</div>";
+      gs(g.completeK ? g.under + " / " + g.completeK : "—", "Complete days at or under " + (DATA.profile.calorie_goal_history ? "that day's goal" : num(DATA.profile.calorie_goal_kcal)), "", "under") + "</div>";
     h += '<div class="gstats three">' +
       gs(avgHtml(g.protein, "g"), "Avg protein · " + g.protein.n + " complete day" + (g.protein.n === 1 ? "" : "s"), "", "protein") +
       gs(avgHtml(g.carbs, "g"), "Avg carbs · " + g.carbs.n + " complete day" + (g.carbs.n === 1 ? "" : "s"), "", "carbs") +
@@ -291,7 +304,7 @@
     const day = list[list.length - 1];
     const p = DATA.profile;
     const t = day.totals || {};
-    const goal = p.calorie_goal_kcal;
+    const goal = goalFor(day.date);
     const all = agg(list);
     const wts = list.filter((d) => d.weight && isNum(d.weight.lb));
     const lastW = wts[wts.length - 1];
@@ -329,7 +342,7 @@
       '<div data-home="days"><b>' + all.recorded + '</b><span>days recorded' + (all.flagged ? " · " + flaggedText(all) + " (" + all.flagged + ")" : "") + "</span></div>" +
       '<div data-home="avgkcal"><b>' + (all.kcal.value === null ? "missing" : (all.kcal.approx ? "~" : "") + avgNum(all.kcal.value)) + '</b><span>avg kcal per day · avg of ' + all.kcal.n + " complete days" + (all.flagged ? "; partial/incomplete left out" : "") + "</span></div>" +
       '<div data-home="avgprotein"><b>' + (all.protein.value === null ? "missing" : (all.protein.approx ? "~" : "") + avgNum(all.protein.value) + " g") + '</b><span>avg protein per day · avg of ' + all.protein.n + " complete days</span></div>" +
-      '<div data-home="under"><b>' + all.under + " / " + all.completeK + '</b><span>complete days at or under ' + num(goal) + " kcal</span></div>" +
+      '<div data-home="under"><b>' + all.under + " / " + all.completeK + '</b><span>complete days at or under ' + (p.calorie_goal_history ? "that day's goal" : num(goal) + " kcal") + "</span></div>" +
       '<div data-home="workouts"><b>' + all.done + "</b><span>workouts logged as done</span></div></div>";
     if (p.shoulder_note && day.date >= "2026-12-22") h += '<div class="small-note shoulder">' + esc(p.shoulder_note) + "</div>";
     h += '<div class="sechead"><h2>Go to</h2></div><div class="links3"><button data-goto="food">Food ›</button><button data-goto="workout">Workout ›</button><button data-goto="history">History ›</button></div>';
@@ -442,7 +455,7 @@
       factRow("Sodium", t.sodium_mg, "mg", t.sodium_note || (t.approx ? "~" : "")) +
       factRow("Potassium", t.potassium_mg, "mg", t.potassium_note || (t.approx ? "~" : "")) +
       factRow("Fiber", t.fiber_g, "g", t.fiber_note || (t.fiber_approx ? "~" : "")) + factRow("Sugar", t.sugar_g, "g", t.sugar_note || (t.sugar_approx ? "~" : "")) +
-      (isNum(t.kcal) ? '<div class="mnote">' + goalText(t) + " of about " + num(DATA.profile.calorie_goal_kcal) + " kcal.</div>" : "") +
+      (isNum(t.kcal) ? '<div class="mnote">' + goalText(t, d.date) + " of about " + num(goalFor(d.date)) + " kcal.</div>" : "") +
       '<div class="mnote">~ marks the bots\' approximate / high-end numbers. "missing" means it wasn\'t recorded.</div></div>' +
       (t.note ? '<div class="note-box">' + esc(t.note) + "</div>" : "") + "</div>";
     h += (d.notes || []).map((n) => '<div class="note-box">' + esc(n) + "</div>").join("");
