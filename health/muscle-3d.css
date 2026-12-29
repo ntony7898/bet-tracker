@@ -62,3 +62,19 @@
 
 /* Sessions list stays hidden while the 3D Muscle Guide is open (.drow sets display:block, which beats [hidden]). */
 #tab-workout .drow[hidden], #tab-workout .controls[hidden], #tab-workout .listmeta[hidden], .m3-wrap[hidden] { display: none !important; }
+
+/* Anatomical figure stage: warm espresso inset so the sculpted muscles and the selection glow read clearly. */
+.m3-stage { height: 500px; background: radial-gradient(ellipse at 50% 40%, #5A4A40 0%, #3B302A 52%, #29211D 100%); border-color: #3B302A; }
+@media (max-width: 420px) { .m3-stage { height: 460px; } }
+.m3-views { left: 0; right: 0; justify-content: center; z-index: 2; }
+.m3-sidetag { color: #CDBBA6; }
+.m3-fallback, .m3-status { color: #E6D6C2; }
+.m3-status { position: absolute; left: 24px; right: 24px; top: 46%; text-align: center; font-size: 13px; line-height: 1.4; }
+.m3-callout { position: absolute; inset: 0; pointer-events: none; }
+.m3-callout svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.m3-callout polyline { fill: none; stroke: rgba(255,240,224,.75); stroke-width: 1; }
+.m3-callout circle { fill: #FFF4E8; stroke: rgba(60,20,10,.5); stroke-width: 1; }
+.m3-callout span { position: absolute; left: 0; top: 0; font-family: "Jost", "Montserrat", sans-serif; font-size: 13px; line-height: 18px; font-weight: 500; color: #FFF1E2; white-space: nowrap; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+.m3-legend i.m3-selkey { box-shadow: 0 0 5px 1px rgba(255,90,60,.8); }
+.m3-credit { margin: 4px 6px 14px; font-size: 10.5px; line-height: 1.45; color: var(--muted); }
+.m3-credit a { color: inherit; text-decoration: underline; }

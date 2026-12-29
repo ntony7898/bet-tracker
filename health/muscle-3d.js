@@ -1,6 +1,7 @@
 /* 3D Muscle Guide for the Workout tab of Tony's Health app.
-   100% original code: the figure is built procedurally from Three.js primitives (no external meshes or assets).
-   Adds a Sessions | 3D Muscle Guide switch to #tab-workout, a rotatable clay figure with 17 tappable muscle
+   Original app code. The body mesh (models/muscle-body.glb) is adapted from human-muscle-rig and BodyParts3D,
+   CC BY 4.0; see models/ATTRIBUTION.txt.
+   Adds a Sessions | 3D Muscle Guide switch to #tab-workout, a rotatable anatomical figure with 17 tappable muscle
    groups, 7-day recency shading from data/health.json, and a detail panel from data/muscle-guide.json. */
 (function () {
   "use strict";
@@ -61,14 +62,17 @@
   ];
 
   var COLORS = {
-    stone: 0xd2c2ad,
-    base: 0xc4b39d,
-    recent: 0xc2542f,
-    mid: 0xd99a3e,
-    old: 0xecc9a3,
-    selected: 0x168a80
+    stone: 0x7e1f1e,
+    ctx: 0x6e1d1c,
+    base: 0x4a433f,
+    recent: 0xc4741f,
+    mid: 0xb59c72,
+    old: 0x8e6a66,
+    selected: 0xff3a20,
+    glow: 0xff2a10
   };
-  var CSS_COLORS = { stone: "#D9CBB8", recent: "#C2542F", mid: "#D99A3E", old: "#ECC9A3" };
+  var GLOW = { stone: 0, recent: 0.03, mid: 0, old: 0 };
+  var CSS_COLORS = { stone: "#8A2624", recent: "#CF7F2E", mid: "#C0A880", old: "#9A7570", selected: "#FF4A2E" };
 
   var S = { mode: "sessions", selected: "chest", recency: true, sub: "exercises", equip: "All", shoulder: false, rotY: 0, rotX: 0 };
   var guide = null, guideState = "idle";
@@ -196,117 +200,44 @@
     return "old";
   }
 
-  function buildFigure(THREE) {
-    var root = new THREE.Group();
-    var muscleMeshes = {};
-    var baseMat = new THREE.MeshStandardMaterial({ color: COLORS.base, roughness: 0.72, metalness: 0.0 });
-    function stoneMat() { return new THREE.MeshStandardMaterial({ color: COLORS.stone, roughness: 0.62, metalness: 0.0 }); }
-
-    function place(m, x, y, z, sx, sy, sz, rx, ry, rz) {
-      m.position.set(x, y, z);
-      if (sx != null) m.scale.set(sx, sy == null ? sx : sy, sz == null ? sx : sz);
-      if (rx) m.rotation.x = rx; if (ry) m.rotation.y = ry; if (rz) m.rotation.z = rz;
-      root.add(m);
-      return m;
-    }
-    function base(geo, x, y, z, sx, sy, sz, rx, ry, rz) { return place(new THREE.Mesh(geo, baseMat), x, y, z, sx, sy, sz, rx, ry, rz); }
-    function muscle(id, geo, x, y, z, sx, sy, sz, rx, ry, rz) {
-      var m = place(new THREE.Mesh(geo, stoneMat()), x, y, z, sx, sy, sz, rx, ry, rz);
-      m.userData.muscle = id;
-      (muscleMeshes[id] = muscleMeshes[id] || []).push(m);
-      return m;
-    }
-    var S1 = new THREE.SphereGeometry(1, 44, 30);
-    // smooth tapered limb: lathe profile, radius rTop at top -> rBot at bottom, rounded ends
-    function taper(rTop, rBot, len) {
-      var pts = [], i, n = 10;
-      var rc = Math.min(rTop, rBot) * 0.9;
-      for (i = 0; i <= n; i++) { var t = i / n; pts.push(new THREE.Vector2(Math.sin(t * Math.PI / 2) * rBot, -len / 2 - Math.cos(t * Math.PI / 2) * rc * 0.8)); }
-      pts.push(new THREE.Vector2(rTop, len / 2));
-      for (i = 1; i <= n; i++) { var u = i / n; pts.push(new THREE.Vector2(Math.cos(u * Math.PI / 2) * rTop, len / 2 + Math.sin(u * Math.PI / 2) * rTop * 0.8)); }
-      pts.reverse();
-      return new THREE.LatheGeometry(pts, 32);
-    }
-
-    // ---- head, neck ----
-    base(S1, 0, 1.69, 0.004, 0.088, 0.112, 0.096);
-    base(new THREE.CylinderGeometry(0.044, 0.056, 0.11, 24), 0, 1.535, -0.006);
-
-    // ---- torso core: chest -> waist -> pelvis, smooth lathe ----
-    var prof = [
-      [0.001, 0.86], [0.10, 0.865], [0.15, 0.90], [0.162, 0.95], [0.15, 1.0], [0.128, 1.06],
-      [0.124, 1.12], [0.14, 1.19], [0.162, 1.27], [0.176, 1.35], [0.172, 1.42], [0.15, 1.47], [0.09, 1.50], [0.001, 1.505]
-    ].map(function (p) { return new THREE.Vector2(p[0], p[1]); });
-    var torso = base(new THREE.LatheGeometry(prof, 48), 0, 0, 0);
-    torso.scale.set(1, 1, 0.64);
-
-    [-1, 1].forEach(function (s) {
-      // shoulder joint
-      base(S1, s * 0.205, 1.425, 0, 0.062, 0.06, 0.06);
-      // upper arm (tapers to elbow), slight outward angle
-      var ua = base(taper(0.054, 0.044, 0.27), s * 0.228, 1.29, 0);
-      ua.rotation.z = s * 0.09;
-      // forearm, wider near elbow
-      base(S1, s * 0.25, 1.15, 0, 0.046, 0.05, 0.044);
-      var fa = base(taper(0.046, 0.03, 0.26), s * 0.258, 1.03, 0.004);
-      fa.rotation.z = s * 0.06;
-      // hand
-      base(S1, s * 0.272, 0.875, 0.012, 0.03, 0.054, 0.018);
-      // thigh
-      var th = base(taper(0.08, 0.058, 0.37), s * 0.084, 0.70, 0);
-      th.rotation.z = s * -0.02;
-      // knee
-      base(S1, s * 0.082, 0.515, 0.004, 0.056, 0.05, 0.054);
-      // lower leg
-      var ll = base(taper(0.052, 0.034, 0.44), s * 0.082, 0.275, -0.004);
-      // foot
-      var ft = base(S1, s * 0.083, 0.036, 0.05, 0.044, 0.034, 0.11);
+  // ---- Anatomical figure: models/muscle-body.glb (adapted from human-muscle-rig / BodyParts3D, CC BY 4.0) ----
+  var modelPromise = null;
+  function loadScript(src) {
+    return new Promise(function (res, rej) {
+      var s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = function () { rej(new Error("load " + src)); };
+      document.head.appendChild(s);
     });
+  }
+  function loadModel() {
+    if (modelPromise) return modelPromise;
+    var THREE = window.THREE;
+    var ready = THREE.GLTFLoader ? Promise.resolve() : loadScript("vendor/GLTFLoader.js?v=r149");
+    modelPromise = ready.then(function () {
+      var loader = new THREE.GLTFLoader().setMeshoptDecoder(THREE.MeshoptDecoder);
+      return new Promise(function (res, rej) { loader.load("models/muscle-body.glb?v=1", res, undefined, rej); });
+    }).catch(function (e) { modelPromise = null; throw e; });
+    return modelPromise;
+  }
 
-    // ---- muscles ----
-    [-1, 1].forEach(function (s) {
-      // pecs: broad plates on the chest, angled down toward the sternum
-      muscle("chest", S1, s * 0.072, 1.372, 0.078, 0.082, 0.062, 0.042, 0, 0, s * -0.12);
-      // deltoids wrap the shoulder
-      muscle("front_delts", S1, s * 0.196, 1.43, 0.036, 0.05, 0.06, 0.04);
-      muscle("side_delts", S1, s * 0.232, 1.428, -0.002, 0.044, 0.068, 0.056, 0, 0, s * 0.14);
-      muscle("rear_delts", S1, s * 0.196, 1.43, -0.042, 0.05, 0.058, 0.04);
-      // biceps / triceps bellies
-      var bi = muscle("biceps", S1, s * 0.226, 1.305, 0.03, 0.038, 0.082, 0.032);
-      bi.rotation.z = s * 0.09;
-      var tri = muscle("triceps", S1, s * 0.236, 1.30, -0.03, 0.04, 0.092, 0.032);
-      tri.rotation.z = s * 0.09;
-      // forearm: outer belly
-      var fo = muscle("forearms", S1, s * 0.262, 1.06, 0.004, 0.04, 0.105, 0.038);
-      fo.rotation.z = s * 0.06;
-      // obliques along the waist sides
-      muscle("obliques", S1, s * 0.108, 1.105, 0.03, 0.034, 0.11, 0.052, 0, 0, s * -0.04);
-      // traps: slope from neck to shoulder, visible from back and slightly from front
-      muscle("traps", S1, s * 0.072, 1.468, -0.05, 0.088, 0.04, 0.042, 0, 0, s * 0.38);
-      // lats: wings from under the arm down to the waist
-      muscle("lats", S1, s * 0.1, 1.25, -0.062, 0.072, 0.135, 0.046, 0, 0, s * -0.2);
-      // lower back erectors
-      muscle("lower_back", S1, s * 0.034, 1.075, -0.074, 0.03, 0.085, 0.026);
-      // glutes
-      muscle("glutes", S1, s * 0.07, 0.935, -0.07, 0.074, 0.08, 0.05);
-      // quads: main belly + outer sweep (vastus lateralis)
-      var q = muscle("quads", S1, s * 0.082, 0.71, 0.036, 0.062, 0.165, 0.044);
-      q.rotation.z = s * -0.02;
-      muscle("quads", S1, s * 0.112, 0.75, 0.008, 0.034, 0.125, 0.048);
-      // hamstrings
-      muscle("hamstrings", S1, s * 0.084, 0.70, -0.04, 0.06, 0.155, 0.042);
-      // calves: two heads, slightly inner-high
-      muscle("calves", S1, s * 0.08, 0.37, -0.03, 0.046, 0.115, 0.04);
-    });
-    // abs: three rows of two plus lower plate
-    [1.205, 1.138, 1.07].forEach(function (y, i) {
-      [-1, 1].forEach(function (s) { muscle("abs", S1, s * 0.034, y, 0.074 - i * 0.003, 0.033, 0.031, 0.024); });
-    });
-    muscle("abs", S1, 0, 1.008, 0.066, 0.048, 0.032, 0.022);
-    // mid back between shoulder blades
-    muscle("mid_back", S1, 0, 1.325, -0.092, 0.056, 0.082, 0.028);
+  function lin(hex) { return new window.THREE.Color(hex).convertSRGBToLinear(); }
 
-    return { root: root, muscleMeshes: muscleMeshes };
+  function muscleMaterial(THREE, src, hex, glow) {
+    var m = new THREE.MeshStandardMaterial({
+      color: lin(hex), map: src.map, normalMap: src.normalMap, roughnessMap: src.roughnessMap,
+      roughness: 1.0, metalness: 0, vertexColors: true, emissive: new THREE.Color(0x000000), emissiveIntensity: 0
+    });
+    m.normalScale.set(0.9, -0.9);
+    m.envMapIntensity = 0.18;
+    m.userData.u = { uGlow: { value: 0 }, uGlowCol: { value: new THREE.Color(1, 0.3, 0.15) } };
+    m.onBeforeCompile = function (sh) {
+      sh.uniforms.uGlow = m.userData.u.uGlow; sh.uniforms.uGlowCol = m.userData.u.uGlowCol;
+      sh.fragmentShader = "uniform float uGlow; uniform vec3 uGlowCol;\n" + sh.fragmentShader.replace("#include <emissivemap_fragment>",
+        "#include <emissivemap_fragment>\n" +
+        "float mAO = vColor.r; float mF = texture2D(map, vUv).r;\n" +
+        "float mFacing = clamp(dot(normalize(vNormal), normalize(vViewPosition)), 0.0, 1.0);\n" +
+        "totalEmissiveRadiance = uGlowCol * uGlow * (0.25 + 0.95 * mAO * mAO) * (0.35 + 0.9 * mF * mF) * (0.6 + 0.6 * mFacing);\n");
+    };
+    return m;
   }
 
   function createViewer(stage) {
@@ -318,69 +249,149 @@
       renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
     } catch (e) { return null; }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-    if ("outputEncoding" in renderer) renderer.outputEncoding = THREE.sRGBEncoding;
-    renderer.toneMapping = THREE.NoToneMapping;
-    renderer.toneMappingExposure = 1.05;
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.0;
 
     var scene = new THREE.Scene();
-    var camera = new THREE.PerspectiveCamera(28, 1, 0.1, 50);
+    var camera = new THREE.PerspectiveCamera(26, 1, 0.5, 20);
 
-    scene.add(new THREE.HemisphereLight(0xfff6ea, 0xa8957c, 0.5));
-    var key = new THREE.DirectionalLight(0xfff1e0, 1.15); key.position.set(1.6, 2.6, 2.4); scene.add(key);
-    var fill = new THREE.DirectionalLight(0xe8f1f0, 0.38); fill.position.set(-2.2, 1.2, 1.6); scene.add(fill);
-    var rim = new THREE.DirectionalLight(0xffffff, 0.55); rim.position.set(-0.8, 2.2, -2.6); scene.add(rim);
-    var rim2 = new THREE.DirectionalLight(0xffe2c8, 0.3); rim2.position.set(1.8, 0.8, -2.0); scene.add(rim2);
+    scene.add(new THREE.HemisphereLight(0xfff1e2, 0x3a2a22, 0.35));
+    var key = new THREE.DirectionalLight(0xfff0e0, 1.9); key.position.set(-1.8, 3.0, 2.6); scene.add(key);
+    var fill = new THREE.DirectionalLight(0xe6ecf2, 0.4); fill.position.set(2.4, 1.0, 1.8); scene.add(fill);
+    var rim = new THREE.DirectionalLight(0xffe6cc, 1.8); rim.position.set(1.8, 2.2, -2.4); scene.add(rim);
+    var rim2 = new THREE.DirectionalLight(0xffe6cc, 1.3); rim2.position.set(-2.0, 1.4, -2.2); scene.add(rim2);
 
-    var fig = buildFigure(THREE);
     var pivot = new THREE.Group();
-    pivot.add(fig.root);
     scene.add(pivot);
 
-    var ped = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.38, 0.025, 64), new THREE.MeshStandardMaterial({ color: 0xefe3d1, roughness: 0.9 }));
-    ped.position.y = -0.012; scene.add(ped);
-    var ring = new THREE.Mesh(new THREE.TorusGeometry(0.37, 0.006, 10, 80), new THREE.MeshStandardMaterial({ color: 0xc9b79f, roughness: 0.6 }));
-    ring.rotation.x = Math.PI / 2; ring.position.y = 0.001; scene.add(ring);
     var sc = document.createElement("canvas"); sc.width = sc.height = 128;
     var ctx = sc.getContext("2d");
-    var grd = ctx.createRadialGradient(64, 64, 4, 64, 64, 62);
-    grd.addColorStop(0, "rgba(80,60,40,0.38)"); grd.addColorStop(0.6, "rgba(80,60,40,0.14)"); grd.addColorStop(1, "rgba(80,60,40,0)");
+    var grd = ctx.createRadialGradient(64, 64, 2, 64, 64, 63);
+    grd.addColorStop(0, "rgba(10,6,4,0.75)"); grd.addColorStop(0.45, "rgba(10,6,4,0.35)"); grd.addColorStop(1, "rgba(10,6,4,0)");
     ctx.fillStyle = grd; ctx.fillRect(0, 0, 128, 128);
-    var shadow = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 0.95), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
-    shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.002; scene.add(shadow);
+    var shadow = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false, toneMapped: false }));
+    shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.001; scene.add(shadow);
 
-    var outlines = [];
-    var outlineMat = new THREE.MeshBasicMaterial({ color: 0x0f6b63, side: THREE.BackSide });
-    IDS.forEach(function (id) {
-      (fig.muscleMeshes[id] || []).forEach(function (m) {
-        var o = new THREE.Mesh(m.geometry, outlineMat);
-        o.position.copy(m.position); o.rotation.copy(m.rotation);
-        o.scale.copy(m.scale);
-        o.scale.x += 0.009; o.scale.y += 0.009; o.scale.z += 0.009;
-        o.visible = false;
-        o.userData.forMuscle = id;
-        fig.root.add(o);
-        outlines.push(o);
-      });
-    });
+    var callout = document.createElement("div");
+    callout.className = "m3-callout"; callout.setAttribute("aria-hidden", "true");
+    callout.innerHTML = '<svg><polyline points=""/><circle r="3.2"/></svg><span></span>';
+    stage.appendChild(callout);
+    var cLine = callout.querySelector("polyline"), cDot = callout.querySelector("circle"), cLab = callout.querySelector("span");
+    var status = document.createElement("div");
+    status.className = "m3-status"; status.textContent = "Loading 3D body…";
+    stage.appendChild(status);
 
-    var v = { renderer: renderer, scene: scene, camera: camera, pivot: pivot, canvas: canvas, stage: stage, meshes: fig.muscleMeshes, outlines: outlines, raf: 0, anim: null, disposed: false, inertia: 0 };
+    var v = { renderer: renderer, scene: scene, camera: camera, pivot: pivot, canvas: canvas, stage: stage, meshes: {}, mats: {}, anchors: {}, raf: 0, anim: null, disposed: false, inertia: 0, loaded: false, error: null };
     pivot.rotation.y = S.rotY; pivot.rotation.x = S.rotX;
+    var tmpV = new THREE.Vector3(), tmpN = new THREE.Vector3();
 
-    function render() { if (!v.disposed) renderer.render(scene, camera); }
+    function placeCallout() {
+      var an = v.anchors[S.selected];
+      if (!an) { callout.style.display = "none"; return; }
+      var w = stage.clientWidth, h = stage.clientHeight, best = null, bs = -9;
+      pivot.updateMatrixWorld();
+      an.forEach(function (a) {
+        tmpN.copy(a.n).transformDirection(pivot.matrixWorld);
+        tmpV.copy(a.p).applyMatrix4(pivot.matrixWorld).project(camera);
+        var score = tmpN.z + tmpV.x * 0.15;
+        if (score > bs) { bs = score; best = { x: (tmpV.x + 1) / 2 * w, y: (1 - tmpV.y) / 2 * h, z: tmpN.z }; }
+      });
+      if (!best || best.z < 0.25) { callout.style.display = "none"; return; }
+      callout.style.display = "";
+      var label = muscleInfo(S.selected).label;
+      if (cLab.textContent !== label) cLab.textContent = label;
+      var lw = cLab.offsetWidth;
+      var right = best.x >= w / 2 - 4;
+      var ly = Math.max(40, Math.min(h - 56, best.y - 26));
+      var lx = right ? w - 10 - lw : 10;
+      var ex = right ? lx - 5 : lx + lw + 5;
+      var kx = right ? Math.max(best.x + 6, ex - 14) : Math.min(best.x - 6, ex + 14);
+      cDot.setAttribute("cx", best.x.toFixed(1)); cDot.setAttribute("cy", best.y.toFixed(1));
+      cLine.setAttribute("points", best.x.toFixed(1) + "," + best.y.toFixed(1) + " " + kx.toFixed(1) + "," + ly.toFixed(1) + " " + ex.toFixed(1) + "," + ly.toFixed(1));
+      cLab.style.transform = "translate(" + lx.toFixed(1) + "px," + (ly - 9).toFixed(1) + "px)";
+    }
+
+    function render() { if (!v.disposed) { renderer.render(scene, camera); placeCallout(); } }
     function resize() {
       var w = stage.clientWidth, h = stage.clientHeight;
       if (!w || !h) return;
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
-      var vfov = camera.fov * Math.PI / 180;
-      var dist = (2.12 / 2) / Math.tan(vfov / 2);
-      var distW = (0.95 / 2) / (Math.tan(vfov / 2) * camera.aspect);
-      camera.position.set(0, 0.99, Math.max(dist, distW) + 0.05);
-      camera.lookAt(0, 0.88, 0);
+      var t = Math.tan(camera.fov * Math.PI / 360);
+      var dist = Math.max(1.0 / t, 0.46 / (t * camera.aspect));
+      camera.position.set(0, 0.92, dist);
+      camera.lookAt(0, 0.80, 0);
       camera.updateProjectionMatrix();
       render();
     }
     v.render = render; v.resize = resize;
+
+    var ray = new THREE.Raycaster();
+    var pickables = [];
+    function findAnchors(id, mesh) {
+      var pos = mesh.geometry.attributes.position, nor = mesh.geometry.attributes.normal;
+      var info = muscleInfo(id), out = [];
+      var dirs = info.side === "both" ? [1, -1] : [info.side === "back" ? -1 : 1];
+      var step = Math.max(1, Math.floor(pos.count / 1500));
+      dirs.forEach(function (dz) {
+        [1, -1].forEach(function (sx) {
+          var c = new THREE.Vector3(), n = 0, pts = [], i, p = new THREE.Vector3(), q = new THREE.Vector3();
+          for (i = 0; i < pos.count; i += step) {
+            p.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+            q.fromBufferAttribute(nor, i);
+            if (p.x * sx > 0 && q.z * dz > 0.35) { c.add(p); n++; pts.push(p.clone()); }
+          }
+          if (!n) return;
+          c.multiplyScalar(1 / n);
+          pts.sort(function (a, b) { return a.distanceToSquared(c) - b.distanceToSquared(c); });
+          var dir = new THREE.Vector3(0, 0, dz);
+          if (id === "side_delts") dir.set(sx * 0.8, 0, 0.6).normalize();
+          for (i = 0; i < pts.length; i += Math.max(1, Math.floor(pts.length / 60))) {
+            ray.set(pts[i].clone().addScaledVector(dir, 1), dir.clone().negate());
+            var hs = ray.intersectObjects(pickables, false);
+            if (hs.length && hs[0].object.userData.muscle === id) { out.push({ p: hs[0].point.clone(), n: dir }); return; }
+          }
+        });
+      });
+      return out;
+    }
+    v.anchorsFor = function (id) {
+      if (!v.anchors[id] && v.meshes[id]) {
+        var ry = pivot.rotation.y, rx = pivot.rotation.x;
+        pivot.rotation.set(0, 0, 0); pivot.updateMatrixWorld(true);
+        v.anchors[id] = findAnchors(id, v.meshes[id][0]);
+        pivot.rotation.set(rx, ry, 0); pivot.updateMatrixWorld(true);
+      }
+      return v.anchors[id];
+    };
+
+    loadModel().then(function (gltf) {
+      if (v.disposed) return;
+      var pm = new THREE.PMREMGenerator(renderer);
+      scene.environment = pm.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
+      pm.dispose();
+      var root = gltf.scene.clone(true);
+      root.traverse(function (o) {
+        if (!o.isMesh) return;
+        var id = o.name;
+        if (id === "slate") {
+          o.material = new THREE.MeshStandardMaterial({ color: lin(COLORS.base), roughness: 0.72, metalness: 0, vertexColors: true, envMapIntensity: 0.2 });
+        } else {
+          o.material = muscleMaterial(THREE, o.material, COLORS.stone);
+          if (IDS.indexOf(id) >= 0) { o.userData.muscle = id; v.meshes[id] = [o]; v.mats[id] = o.material; }
+          else { o.material.color.copy(lin(COLORS.ctx)); }
+        }
+        pickables.push(o);
+      });
+      pivot.add(root);
+      v.loaded = true;
+      status.remove();
+      applyShading();
+    }).catch(function (e) {
+      v.error = String(e && e.message || e);
+      status.textContent = "The 3D body didn’t load. Use the muscle buttons below, or reopen the app to retry.";
+    });
 
     function tick() {
       v.raf = 0;
@@ -408,9 +419,6 @@
       v.kick();
     };
 
-    var ray = new THREE.Raycaster();
-    var pickables = [];
-    IDS.forEach(function (id) { (fig.muscleMeshes[id] || []).forEach(function (m) { pickables.push(m); }); });
     var down = null;
     canvas.addEventListener("pointerdown", function (e) {
       if (e.pointerType === "mouse" && e.button !== 0) return;
@@ -429,22 +437,31 @@
         try { canvas.setPointerCapture(e.pointerId); } catch (x) {}
       }
       pivot.rotation.y = down.ry + dx * 0.011;
-      if (down.type === "mouse") pivot.rotation.x = Math.max(-0.45, Math.min(0.45, down.rx + dy * 0.006));
+      if (down.type === "mouse") pivot.rotation.x = Math.max(-0.3, Math.min(0.3, down.rx + dy * 0.006));
       var now = performance.now();
       down.vx = (e.clientX - down.lastX) * 0.011 / Math.max(1, now - down.lastT) * 16;
       down.lastX = e.clientX; down.lastT = now;
       render(); updateSideTag();
     });
+    v.pick = function (cx, cy) {
+      var rect = canvas.getBoundingClientRect();
+      var offs = [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5]];
+      for (var i = 0; i < offs.length; i++) {
+        var nx = ((cx + offs[i][0] - rect.left) / rect.width) * 2 - 1;
+        var ny = -((cy + offs[i][1] - rect.top) / rect.height) * 2 + 1;
+        ray.setFromCamera(new THREE.Vector2(nx, ny), camera);
+        var hits = ray.intersectObjects(pickables, false);
+        if (hits.length && hits[0].object.userData.muscle) return hits[0].object.userData.muscle;
+        if (i === 0 && hits.length && hits[0].object.name === "slate") return null;
+      }
+      return null;
+    };
     function endDrag(e) {
       if (!down || e.pointerId !== down.id) return;
       var d = down; down = null;
       if (!d.moved) {
-        var rect = canvas.getBoundingClientRect();
-        var nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-        var ny = -((e.clientY - rect.top) / rect.height) * 2 + 1;
-        ray.setFromCamera(new THREE.Vector2(nx, ny), camera);
-        var hits = ray.intersectObjects(pickables, false);
-        if (hits.length) selectMuscle(hits[0].object.userData.muscle, true);
+        var hit = v.pick(e.clientX, e.clientY);
+        if (hit) selectMuscle(hit, true);
         return;
       }
       S.rotY = pivot.rotation.y; S.rotX = pivot.rotation.x;
@@ -466,17 +483,18 @@
   }
 
   function applyShading() {
-    if (!viewer) return;
+    if (!viewer || !viewer.loaded) return;
     IDS.forEach(function (id) {
+      var m = viewer.mats[id];
+      if (!m) return;
       var b = S.recency ? bucket(id) : "stone";
-      var col = COLORS[b];
-      (viewer.meshes[id] || []).forEach(function (m) {
-        m.material.color.setHex(col);
-        m.material.emissive.setHex(id === S.selected ? 0x1d6f66 : 0x000000);
-        m.material.emissiveIntensity = id === S.selected ? 0.22 : 0;
-      });
+      var sel = id === S.selected;
+      m.color.copy(lin(sel ? COLORS.selected : COLORS[b]));
+      m.userData.u.uGlow.value = sel ? 0.7 : GLOW[b];
+      m.userData.u.uGlowCol.value.copy(lin(sel ? COLORS.glow : COLORS[b]));
+      m.userData.state = sel ? "selected" : b;
     });
-    viewer.outlines.forEach(function (o) { o.visible = o.userData.forMuscle === S.selected; });
+    viewer.anchorsFor(S.selected);
     viewer.render();
   }
 
@@ -500,7 +518,7 @@
       '<span><i style="background:' + CSS_COLORS.mid + '"></i>3–4 days</span>' +
       '<span><i style="background:' + CSS_COLORS.old + '"></i>5–7 days</span>' +
       '<span><i style="background:' + CSS_COLORS.stone + '"></i>Fresh</span>' +
-      '<span><i style="background:' + CSS_COLORS.stone + ';box-shadow:0 0 0 2px #0F6B63"></i>Selected</span>' +
+      '<span><i class="m3-selkey" style="background:' + CSS_COLORS.selected + '"></i>Selected</span>' +
       "</div>";
   }
   function pillsHTML() {
@@ -566,7 +584,8 @@
       '<div class="m3-top"><div class="m3-tophint">Drag to rotate · tap a muscle</div>' +
       '<button class="m3-toggle" data-m3recency="1" aria-pressed="' + S.recency + '"><span class="m3-sw"></span>7-Day Recency</button></div>' +
       '<div class="m3-stage"><div class="m3-views"><button data-m3view="front">Front</button><button data-m3view="back">Back</button><button data-m3view="reset">Reset</button></div><div class="m3-sidetag">Front</div></div>' +
-      legendHTML() + pillsHTML() + "</div>" + detailHTML();
+      legendHTML() + pillsHTML() + "</div>" + detailHTML() +
+      '<p class="m3-credit">3D body adapted from <a href="https://github.com/robin38n/human-muscle-rig" target="_blank" rel="noopener">human-muscle-rig</a> © 2026 Robin Neubauer, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science licensed under CC Attribution 4.0 International. <a href="models/ATTRIBUTION.txt" target="_blank" rel="noopener">Changes made</a></p>';
   }
 
   function refreshGuideParts() {
@@ -594,7 +613,14 @@
 
   function bindGuide() {
     if (!wrap) return;
-    wrap.querySelectorAll("[data-m3muscle]").forEach(function (b) { b.onclick = function () { selectMuscle(b.dataset.m3muscle, false); }; });
+    wrap.querySelectorAll("[data-m3muscle]").forEach(function (b) { b.onclick = function () {
+      var id = b.dataset.m3muscle; selectMuscle(id, false);
+      var side = muscleInfo(id).side;
+      if (viewer && side !== "both") {
+        var facing = Math.cos(viewer.anim ? viewer.anim.y1 : viewer.pivot.rotation.y) >= 0 ? "front" : "back";
+        if (facing !== side) viewer.animateTo(side === "back" ? Math.PI : 0, 0);
+      }
+    }; });
     wrap.querySelectorAll("[data-m3sub]").forEach(function (b) { b.onclick = function () { S.sub = b.dataset.m3sub; refreshGuideParts(); }; });
     wrap.querySelectorAll("[data-m3equip]").forEach(function (b) { b.onclick = function () { S.equip = b.dataset.m3equip; refreshGuideParts(); }; });
     var sh = wrap.querySelector("[data-m3shoulder]"); if (sh) sh.onclick = function () { S.shoulder = !S.shoulder; refreshGuideParts(); };

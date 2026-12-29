@@ -1,0 +1,15 @@
+3D muscle body (muscle-body.glb)
+
+human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).
+
+Source: human-muscle-rig v1.2.0 (male), https://github.com/robin38n/human-muscle-rig
+BodyParts3D releases 4.0 and 3.0, doi:10.18908/lsdba.nbdc00837-000
+
+Changes made for this app:
+- Baked the rig into one static standing pose with the arms slightly away from the body; removed the skeleton rig and animations.
+- Regrouped the structures into 17 training muscle groups and split a few surfaces (lower trapezius area, lower latissimus, sartorius) between groups.
+- Removed hidden and deep geometry; added volume to the main muscles and sculpted extra definition on the chest and abdomen.
+- Replaced the hand and foot bones with smooth shells and added knee covers and a brief.
+- Added muscle-fiber UVs, ambient occlusion and procedural fiber textures; compressed with meshoptimizer.
+
+The authors do not endorse this app. This model is for illustration only and is not for medical use.
