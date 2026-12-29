@@ -2842,6 +2842,107 @@
     "Hal",
     "Hank"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "1 slice of fruitcake",
+     "kcal": 324,
+     "protein_g": 2.9,
+     "carbs_g": 61.6,
+     "fat_g": 9.1,
+     "sodium_mg": null,
+     "fiber_g": 3.7,
+     "sugar_g": 27.4,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Morning snack / breakfast; fruitcake assumed; includes the bite already taken; portion estimated",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "1 full glass container of turkey lentil soup with Greek yogurt topping",
+     "kcal": 520,
+     "protein_g": 53.5,
+     "carbs_g": 58.5,
+     "fat_g": 10,
+     "sodium_mg": null,
+     "fiber_g": 8.4,
+     "sugar_g": 12.7,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Homemade loaded crinkle fries with seasoned 97/3 ground beef and onions, dill pickle, pickled jalapeños, In-N-Out spread, mustard, and sriracha",
+     "kcal": 926,
+     "protein_g": 50.5,
+     "carbs_g": 96.6,
+     "fat_g": 38.5,
+     "sodium_mg": null,
+     "fiber_g": 7.4,
+     "sugar_g": 12.7,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Portion estimated; logged from the plate photo and can be adjusted if Tony left some",
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
+   "totals": {
+    "kcal": 1770,
+    "protein_g": 106.9,
+    "carbs_g": 216.7,
+    "fat_g": 57.6,
+    "sodium_mg": 6212,
+    "sodium_note": "about",
+    "potassium_mg": 3853,
+    "potassium_note": "about",
+    "fiber_g": 19.5,
+    "sugar_g": 52.8,
+    "fiber_approx": true,
+    "sugar_approx": true,
+    "approx": true,
+    "status": "complete",
+    "note": "About 20 over the flexible winter target of about 1,750 kcal. Protein drink not logged (not included in the total)."
+   },
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 (1)",
+     "detail": "0 kcal, fiber 0 g, sugar 0 g",
+     "status": "taken"
+    },
+    {
+     "name": "BoySea Sea Moss (2)",
+     "detail": "0 kcal, fiber 0 g, sugar 0 g",
+     "status": "taken"
+    },
+    {
+     "name": "Pure Encapsulations Magnesium (glycinate)",
+     "detail": "0 kcal, fiber 0 g, sugar 0 g",
+     "status": "taken"
+    }
+   ],
+   "weight": null,
+   "workout": null,
+   "notes": [
+    "All food numbers are approximate, high-end estimates. Breakfast and dinner portions were estimated; dinner was logged from the plate photo and can be adjusted if Tony says he left some.",
+    "Potassium about 3,853 mg of the 3,400 mg reference (approximate).",
+    "Protein drink not logged (not included in the total).",
+    "No workout recorded.",
+    "No weight recorded for this day."
+   ],
+   "sources": [
+    "Hal"
+   ]
   }
  ]
 }
