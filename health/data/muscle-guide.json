@@ -1,0 +1,2543 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-29",
+  "equipmentList": [
+    "Bodyweight",
+    "Dumbbells",
+    "Barbell",
+    "Cables",
+    "Machines",
+    "Bands"
+  ],
+  "muscles": {
+    "chest": {
+      "label": "Chest",
+      "side": "front",
+      "splitDays": [
+        "Chest + Triceps"
+      ],
+      "matchKeywords": [
+        "chest press",
+        "incline press",
+        "slight-incline press",
+        "bench",
+        "incline db press",
+        "incline dumbbell press",
+        "incline barbell press",
+        "chest fly",
+        "chest flies",
+        "pec fly",
+        "pec flies",
+        "incline machine press",
+        "pec deck fly",
+        "cable fly",
+        "cable flies",
+        "band chest fly",
+        "push-up",
+        "push-ups",
+        "pushup",
+        "floor press",
+        "dips"
+      ],
+      "warmups": [
+        {
+          "name": "Standing chest hugs",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Wrap your arms across your chest in a comfortable range, then open only to shoulder width."
+        },
+        {
+          "name": "Light machine chest press",
+          "equipment": "Machines",
+          "setsReps": "1–2×12",
+          "shoulderFriendly": true,
+          "cues": "Use a very light load and press with elbows slightly tucked."
+        },
+        {
+          "name": "Supine scapular taps",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back with arms toward the ceiling and gently reach upward without moving your elbows."
+        },
+        {
+          "name": "Incline wall push-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8–10",
+          "shoulderFriendly": true,
+          "cues": "Push away from a wall while keeping your body in one straight line."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Neutral-grip DB bench",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a comfortable depth and lower only as far as your shoulder allows.",
+          "cues": "Keep palms facing each other and elbows about 45 degrees from your sides.",
+          "role": "main"
+        },
+        {
+          "name": "Slight-incline press",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the incline low and use a neutral grip while your shoulder heals.",
+          "cues": "Set the bench to a low incline around 15–30 degrees with palms facing inward.",
+          "role": "main"
+        },
+        {
+          "name": "Machine chest press",
+          "equipment": "Machines",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use neutral handles if the machine has them.",
+          "cues": "Adjust the seat so the handles line up with mid-chest.",
+          "role": "main"
+        },
+        {
+          "name": "Pec fly machine",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Set the starting position forward so your arms do not travel behind your body.",
+          "cues": "Start with a limited stretch and bring your arms together in front of your chest.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell floor press",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Have the bar handed to you or use safety racks, and keep the load light.",
+          "cues": "Lie on the floor and press with a shoulder-width grip, pausing when your upper arms touch down.",
+          "role": "accessory"
+        },
+        {
+          "name": "Standing cable chest press",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Set both pulleys at chest height and press forward with palms facing inward.",
+          "role": "accessory"
+        },
+        {
+          "name": "Mid-height cable fly",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Keep a slight elbow bend and stop the return before your arms pass your torso.",
+          "role": "accessory"
+        },
+        {
+          "name": "Incline push-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Raise the hand position to make this easier on your shoulder.",
+          "cues": "Place your hands on a sturdy high surface and keep your elbows close to your body.",
+          "role": "accessory"
+        },
+        {
+          "name": "Wide-grip barbell bench",
+          "equipment": "Barbell",
+          "setsReps": "3×6–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Save for when your shoulder is fully cleared; wide pressing can aggravate it.",
+          "cues": "Lower the bar under control with feet planted and upper back stable.",
+          "role": "main"
+        },
+        {
+          "name": "Parallel bar dips",
+          "equipment": "Bodyweight",
+          "setsReps": "3×6–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid while your shoulder is healing; choose machine chest press instead.",
+          "cues": "Lean slightly forward and lower only through a controlled range.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supine self chest hug",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and gently hug one elbow toward the opposite shoulder."
+        },
+        {
+          "name": "Gentle cross-body chest reach",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Bring one arm across your chest at or below chest height and support it lightly."
+        },
+        {
+          "name": "Deep doorway chest stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid deep doorway stretches while your shoulder heals; use a gentle self chest hug.",
+          "cues": "Place your forearms on a door frame and lean forward into a deep chest stretch."
+        }
+      ]
+    },
+    "front_delts": {
+      "label": "Front delts",
+      "side": "front",
+      "splitDays": [
+        "Shoulders + Abs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "front delt",
+        "front-delt",
+        "shoulder press",
+        "overhead press",
+        "military press",
+        "arnold press",
+        "front raise",
+        "incline machine press",
+        "behind-the-neck barbell press",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Gentle shoulder circles",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 each direction",
+          "shoulderFriendly": true,
+          "cues": "Keep your arms relaxed and make small, slow circles with your shoulders."
+        },
+        {
+          "name": "Light cable external rotation",
+          "equipment": "Cables",
+          "setsReps": "2×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your elbow tucked at your side and rotate your forearm outward a short distance."
+        },
+        {
+          "name": "Band external rotation at side",
+          "equipment": "Bands",
+          "setsReps": "2×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your elbow tucked at your side and rotate your forearm outward through a small, easy range."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB shoulder press",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Overhead pressing is on hold until your shoulder is good.",
+          "cues": "Sit with back support and press the dumbbells overhead under control.",
+          "role": "main"
+        },
+        {
+          "name": "Standing barbell overhead press",
+          "equipment": "Barbell",
+          "setsReps": "3×6–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid overhead pressing while your shoulder heals.",
+          "cues": "Brace your core and press the bar from your upper chest to overhead.",
+          "role": "main"
+        },
+        {
+          "name": "Light incline machine press",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the movement in front of your chest, not overhead.",
+          "cues": "Use very light weight and neutral handles, pressing forward at chest height with your back supported.",
+          "role": "main"
+        },
+        {
+          "name": "Low cable front raise",
+          "equipment": "Cables",
+          "setsReps": "2–3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a short range and stop if you feel any pinching.",
+          "cues": "Use the lightest setting and raise one arm in front of you to about halfway to shoulder height.",
+          "role": "accessory"
+        },
+        {
+          "name": "Isometric front-delt hold",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×15–20 sec",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the effort light and your arms well below shoulder height.",
+          "cues": "Stand tall, lift both arms a short way in front of you, and hold gently.",
+          "role": "accessory"
+        },
+        {
+          "name": "Band front raise",
+          "equipment": "Bands",
+          "setsReps": "2–3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Stand on a light band, hold the ends with neutral grips, and raise your arms to a comfortable height below chest level.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB front raise",
+          "equipment": "Dumbbells",
+          "setsReps": "2–3×12–15",
+          "shoulderFriendly": false,
+          "shoulderNote": "Choose the shorter-range cable front raise or skip front raises if your shoulder is sensitive.",
+          "cues": "Use light dumbbells with palms facing down and raise them under control to shoulder height.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Deep doorway chest stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid deep doorway stretches until your shoulder is good.",
+          "cues": "Place your arms wide on a door frame and lean forward for a deep stretch."
+        },
+        {
+          "name": "Self-hug front shoulder stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec",
+          "shoulderFriendly": true,
+          "cues": "Wrap your arms across your chest with very light pressure and breathe slowly."
+        },
+        {
+          "name": "Supine front shoulder release",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and rest one arm comfortably in front of your body, supporting it with a pillow."
+        }
+      ]
+    },
+    "side_delts": {
+      "label": "Side delts",
+      "side": "front",
+      "splitDays": [
+        "Shoulders + Abs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "side delt",
+        "lateral raise",
+        "side raise",
+        "upright row",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Gentle shoulder circles",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 each direction",
+          "shoulderFriendly": true,
+          "cues": "Keep your arms relaxed and make small, slow circles with your shoulders."
+        },
+        {
+          "name": "Standing scapular rolls",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8",
+          "shoulderFriendly": true,
+          "cues": "Gently lift and lower your shoulders, staying within a comfortable range."
+        },
+        {
+          "name": "Mini band lateral raises",
+          "equipment": "Bands",
+          "setsReps": "2×12",
+          "shoulderFriendly": true,
+          "cues": "Stand on a light band and lift your arms only a short way out to the sides, slightly in front of your body."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Cable lateral raises",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Stop below shoulder height if that feels better, and keep every rep controlled.",
+          "cues": "Use a very light weight and raise your arm slightly in front of your body.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine lateral raise",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Sit tall and lift smoothly to just below shoulder height.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB lateral raises",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Stay in a comfortable range and stop if you feel pinching.",
+          "cues": "Use light dumbbells with softly bent elbows and avoid swinging.",
+          "role": "accessory"
+        },
+        {
+          "name": "Upright rows",
+          "equipment": "Barbell",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid while your shoulder is healing.",
+          "cues": "Pull the bar upward toward your chest while keeping your wrists relaxed.",
+          "role": "accessory"
+        },
+        {
+          "name": "Seated DB lateral raise",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Stop below shoulder height and avoid swinging.",
+          "cues": "Sit with your back supported and raise light dumbbells slightly in front of your body.",
+          "role": "accessory"
+        },
+        {
+          "name": "Band lateral raise",
+          "equipment": "Bands",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your thumbs slightly up and stop if you feel pinching.",
+          "cues": "Stand on a light resistance band and raise your arms to the sides through a comfortable range.",
+          "role": "accessory"
+        },
+        {
+          "name": "Lateral raise isometric hold",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×15–20 sec",
+          "shoulderFriendly": true,
+          "cues": "Raise your arms a short distance to the sides with softly bent elbows and hold without shrugging.",
+          "role": "accessory"
+        },
+        {
+          "name": "Behind-the-neck barbell press",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid behind-the-neck pressing while your shoulder is healing.",
+          "cues": "Press a light bar overhead from behind your neck only after your shoulder has recovered.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Seated neck side stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Tilt one ear gently toward the same shoulder while keeping both shoulders relaxed."
+        },
+        {
+          "name": "Seated side-shoulder release",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Rest one forearm across the opposite side of your chest below shoulder height and support it gently."
+        },
+        {
+          "name": "Standing relaxed shoulder stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Let your arms hang naturally and relax your shoulders away from your ears as you exhale."
+        }
+      ]
+    },
+    "rear_delts": {
+      "label": "Rear delts",
+      "side": "back",
+      "splitDays": [
+        "Shoulders + Abs",
+        "Back + Biceps",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "rear delt",
+        "rear-delt",
+        "face pull",
+        "reverse pec deck",
+        "reverse fly",
+        "reverse flies",
+        "band pull-apart",
+        "pull-aparts",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Prone scapular retractions",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Lie face down and squeeze your shoulder blades together with arms by your sides."
+        },
+        {
+          "name": "Light band pull-aparts",
+          "equipment": "Bands",
+          "setsReps": "2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Hold a light band in front of your chest and pull it apart until your arms are in line with your body."
+        },
+        {
+          "name": "Light band rear-delt opening",
+          "equipment": "Bands",
+          "setsReps": "2×10–12",
+          "shoulderFriendly": true,
+          "cues": "Hold a light band with bent elbows and open your arms from in front of your chest to shoulder width."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Cable face pulls",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the load light and elbows no higher than your shoulders.",
+          "cues": "Pull the rope toward your cheeks and keep your shoulders away from your ears.",
+          "role": "main"
+        },
+        {
+          "name": "Reverse pec deck",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Start with your hands in front and sweep back to a comfortable width.",
+          "role": "accessory"
+        },
+        {
+          "name": "Seated cable rear-delt fly",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Uncross the cables at chest height and pull the handles outward without arching.",
+          "role": "accessory"
+        },
+        {
+          "name": "Prone overhead Y raise",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×10",
+          "shoulderFriendly": false,
+          "shoulderNote": "This puts your arms overhead; choose face pulls while your shoulder heals.",
+          "cues": "Lie face down with arms overhead and lift them slightly off the floor.",
+          "role": "accessory"
+        },
+        {
+          "name": "Chest-supported DB rear-delt fly",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Stop when your arms reach the line of your body.",
+          "cues": "Rest your chest on an incline bench and sweep light dumbbells outward with bent elbows.",
+          "role": "accessory"
+        },
+        {
+          "name": "Band rear-delt fly",
+          "equipment": "Bands",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Keep your arms below shoulder height and pull a light band apart without forcing your hands backward.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable rear-delt single-arm pull",
+          "equipment": "Cables",
+          "setsReps": "3×12–15 per side",
+          "shoulderFriendly": true,
+          "cues": "Set the cable at chest height and draw the handle outward with a bent elbow, keeping your torso still.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Gentle cross-body shoulder stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Support one upper arm across your chest with very light pressure."
+        },
+        {
+          "name": "Seated rear-shoulder self hug",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Bring both arms around your upper back in a relaxed hug and let your upper back round slightly."
+        },
+        {
+          "name": "Supine supported rear-shoulder stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and guide one arm gently across your chest, stopping at the first mild stretch."
+        }
+      ]
+    },
+    "biceps": {
+      "label": "Biceps",
+      "side": "front",
+      "splitDays": [
+        "Back + Biceps"
+      ],
+      "matchKeywords": [
+        "biceps",
+        "bicep",
+        "db curl",
+        "dumbbell curl",
+        "hammer curl",
+        "barbell curl",
+        "ez-bar curl",
+        "cable curl",
+        "preacher curl",
+        "incline curl",
+        "self-resisted biceps curl",
+        "chin-up",
+        "chin up"
+      ],
+      "warmups": [
+        {
+          "name": "Bodyweight elbow bends",
+          "equipment": "Bodyweight",
+          "setsReps": "2×12",
+          "shoulderFriendly": true,
+          "cues": "Bend and straighten your elbows with upper arms relaxed at your sides."
+        },
+        {
+          "name": "Light cable biceps curls",
+          "equipment": "Cables",
+          "setsReps": "1–2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Use a very light cable and keep your elbows still."
+        },
+        {
+          "name": "Wrist circles",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 each direction",
+          "shoulderFriendly": true,
+          "cues": "Hold your forearms in front of you and circle your wrists slowly."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Standing DB curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your elbows at your sides and lower the dumbbells under control.",
+          "role": "main"
+        },
+        {
+          "name": "Hammer curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep palms facing each other and avoid swinging your torso.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12 per arm",
+          "shoulderFriendly": true,
+          "cues": "Alternate arms and keep your wrists straight throughout each curl.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell curls",
+          "equipment": "Barbell",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Use a shoulder-width grip and curl without leaning backward.",
+          "role": "main"
+        },
+        {
+          "name": "Cable biceps curls",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Stand close to the low pulley and curl with your elbows fixed at your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine preacher curls",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Rest your upper arms fully on the pad and stop just short of locking your elbows.",
+          "role": "accessory"
+        },
+        {
+          "name": "Incline DB curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Your arms sit behind your body in this position; use standing curls for now.",
+          "cues": "Recline on a bench and let your arms hang before curling.",
+          "role": "accessory"
+        },
+        {
+          "name": "Self-resisted biceps curls",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×10–12 per arm",
+          "shoulderFriendly": true,
+          "cues": "Use your other hand to press lightly against your curling wrist.",
+          "role": "accessory"
+        },
+        {
+          "name": "Chin-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "3×5–8",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid hanging and pulling overhead while your shoulder heals.",
+          "cues": "Pull upward with an underhand grip while keeping your core braced.",
+          "role": "main"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supported biceps wall stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "This takes your arm behind your body; choose a gentle forearm or biceps option instead.",
+          "cues": "Place your hand on a wall behind you and turn away to stretch the front of your arm."
+        },
+        {
+          "name": "Gentle straight-arm biceps release",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Extend one arm in front at chest height, palm up, and relax into a mild stretch."
+        },
+        {
+          "name": "Seated biceps and forearm release",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Rest your forearm on your thigh and gently straighten your elbow with your palm facing up."
+        }
+      ]
+    },
+    "triceps": {
+      "label": "Triceps",
+      "side": "back",
+      "splitDays": [
+        "Chest + Triceps",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "triceps",
+        "tricep",
+        "pushdown",
+        "push-down",
+        "skull crusher",
+        "skullcrusher",
+        "dips",
+        "close-grip",
+        "triceps kickback",
+        "overhead extension",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Light rope pushdowns",
+          "equipment": "Cables",
+          "setsReps": "2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Keep your elbows pinned to your sides and use a very light weight."
+        },
+        {
+          "name": "Standing elbow extensions",
+          "equipment": "Bodyweight",
+          "setsReps": "2×12",
+          "shoulderFriendly": true,
+          "cues": "Start with elbows bent at your sides and straighten your arms downward."
+        },
+        {
+          "name": "Incline wall push-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8–10",
+          "shoulderFriendly": true,
+          "cues": "Keep your hands slightly closer than shoulder width and move slowly."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Rope pushdowns",
+          "equipment": "Cables",
+          "setsReps": "3–4×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your elbows still and separate the rope slightly at the bottom.",
+          "role": "main"
+        },
+        {
+          "name": "Triceps extension",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep this a lying dumbbell extension in front of your body, not an overhead extension.",
+          "cues": "Lie on a bench and bend only your elbows, keeping your upper arms angled slightly toward your head.",
+          "role": "main"
+        },
+        {
+          "name": "Machine triceps extension",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Align your elbows with the machine's pivot and extend smoothly.",
+          "role": "accessory"
+        },
+        {
+          "name": "Straight-bar cable pushdown",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Stand tall and push the bar down until your elbows are straight.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB triceps kickback",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15 per side",
+          "shoulderFriendly": false,
+          "shoulderNote": "This places your upper arm behind your body; use pushdowns instead.",
+          "cues": "Hinge forward and extend your arm with your upper arm behind your torso.",
+          "role": "accessory"
+        },
+        {
+          "name": "Close-grip barbell floor press",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use safety racks and a light load while your shoulder heals.",
+          "cues": "Use a shoulder-width grip and keep your elbows tucked as you press from the floor.",
+          "role": "accessory"
+        },
+        {
+          "name": "Incline close-grip push-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Place your hands on a high sturdy bench and keep your elbows close to your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Overhead cable triceps extension",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid overhead triceps work while your shoulder heals.",
+          "cues": "Face away from the cable and extend your arms overhead.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bench dips",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid dips while your shoulder is healing.",
+          "cues": "Place your hands on a bench behind you and bend your elbows to lower yourself.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Gentle triceps release on bench",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your upper arm in front of your chest and gently bend your elbow across your body."
+        },
+        {
+          "name": "Seated lowered-arm triceps stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your elbow below shoulder height and stop if you feel pinching.",
+          "cues": "Bring one elbow in front of your face and lightly support it with your other hand."
+        },
+        {
+          "name": "Overhead triceps stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid overhead stretching while your shoulder heals.",
+          "cues": "Raise one arm overhead and bend the elbow behind your head."
+        }
+      ]
+    },
+    "forearms": {
+      "label": "Forearms",
+      "side": "front",
+      "splitDays": [
+        "Back + Biceps"
+      ],
+      "matchKeywords": [
+        "forearm",
+        "wrist curl",
+        "reverse curl",
+        "hammer curl",
+        "farmer's carry",
+        "farmer carry",
+        "farmers carry",
+        "machine row grip hold",
+        "dead hang",
+        "towel wring"
+      ],
+      "warmups": [
+        {
+          "name": "Open and close hands",
+          "equipment": "Bodyweight",
+          "setsReps": "2×15",
+          "shoulderFriendly": true,
+          "cues": "Spread your fingers wide, then make a relaxed fist."
+        },
+        {
+          "name": "Wrist circles",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 each direction",
+          "shoulderFriendly": true,
+          "cues": "Support your upper arms comfortably and rotate your wrists slowly."
+        },
+        {
+          "name": "Light DB wrist curls",
+          "equipment": "Dumbbells",
+          "setsReps": "1–2×15",
+          "shoulderFriendly": true,
+          "cues": "Rest your forearms on your thighs and move only your wrists."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "DB forearm curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×15–20",
+          "shoulderFriendly": true,
+          "cues": "Rest your forearms on your thighs with palms up and curl your wrists.",
+          "role": "main"
+        },
+        {
+          "name": "Hammer curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep a firm neutral grip and your elbows close to your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell reverse wrist curls",
+          "equipment": "Barbell",
+          "setsReps": "3×15–20",
+          "shoulderFriendly": true,
+          "cues": "Use a very light bar with palms down and lift only the back of your hands.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable wrist curls",
+          "equipment": "Cables",
+          "setsReps": "3×15–20",
+          "shoulderFriendly": true,
+          "cues": "Kneel facing a low pulley, rest your forearms on a bench, and curl your wrists.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB farmer's carry",
+          "equipment": "Dumbbells",
+          "setsReps": "3×30–40 sec",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use light or moderate weights and let your arms hang naturally.",
+          "cues": "Carry dumbbells at your sides while standing tall and taking steady steps.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine row grip hold",
+          "equipment": "Machines",
+          "setsReps": "3×20–30 sec",
+          "shoulderFriendly": true,
+          "cues": "Use a very light seated row and hold the handles with your elbows near your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell reverse curls",
+          "equipment": "Barbell",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": true,
+          "cues": "Use an overhand grip and keep your elbows tucked as you curl a light bar.",
+          "role": "accessory"
+        },
+        {
+          "name": "Towel wrings",
+          "equipment": "Bodyweight",
+          "setsReps": "3×20–30 sec",
+          "shoulderFriendly": true,
+          "cues": "Hold a rolled towel in front of your chest and twist your hands in opposite directions.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB reverse wrist curls",
+          "equipment": "Dumbbells",
+          "setsReps": "3×15–20",
+          "shoulderFriendly": true,
+          "cues": "Rest your forearms on a bench with palms facing down and raise your knuckles slowly.",
+          "role": "accessory"
+        },
+        {
+          "name": "Dead hang",
+          "equipment": "Bodyweight",
+          "setsReps": "3×20–40 sec",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid overhead hanging while your shoulder heals.",
+          "cues": "Hang from a pull-up bar with a secure grip and active shoulders.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Seated wrist flexor stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Extend one arm in front with palm up and gently draw your fingers back."
+        },
+        {
+          "name": "Seated wrist extensor stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Extend one arm in front with palm down and gently bend your wrist downward."
+        },
+        {
+          "name": "Kneeling wrist stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec",
+          "shoulderFriendly": false,
+          "shoulderNote": "Loading your arms in this position can bother your shoulder; use the seated wrist stretches.",
+          "cues": "Kneel with the backs of your hands on the floor and lean back gently."
+        }
+      ]
+    },
+    "abs": {
+      "label": "Abs",
+      "side": "front",
+      "splitDays": [
+        "Shoulders + Abs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "abs",
+        "ab crunch",
+        "ab machine",
+        "ab wheel",
+        "crunch",
+        "dead bug",
+        "dead bugs",
+        "plank",
+        "flutter kick",
+        "heel tap",
+        "knee raise",
+        "leg raise",
+        "sit-up",
+        "situp",
+        "pallof",
+        "bird dog",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Diaphragmatic breathing",
+          "equipment": "Bodyweight",
+          "setsReps": "2×5 breaths",
+          "shoulderFriendly": true,
+          "cues": "Lie with knees bent and breathe slowly while gently tightening your abdomen on each exhale."
+        },
+        {
+          "name": "Pelvic tilts",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and gently flatten your lower back toward the floor."
+        },
+        {
+          "name": "Supine heel slides",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8 per side",
+          "shoulderFriendly": true,
+          "cues": "Slide one heel away along the floor while keeping your core lightly braced."
+        },
+        {
+          "name": "Slow dead bug warm-up",
+          "equipment": "Bodyweight",
+          "setsReps": "1–2×6 per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your arms resting at your sides or point them toward the ceiling and move one leg at a time."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Ab crunch machine",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Curl your ribs toward your hips and return slowly without jerking the handles.",
+          "role": "main"
+        },
+        {
+          "name": "Reverse crunches",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and curl your pelvis slightly off the floor using your lower abs.",
+          "role": "main"
+        },
+        {
+          "name": "Dead bugs",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "If reaching overhead is uncomfortable, keep your arms pointed at the ceiling or resting on your chest.",
+          "cues": "Keep your lower back gently pressed down and extend opposite limbs slowly.",
+          "role": "main"
+        },
+        {
+          "name": "Plank",
+          "equipment": "Bodyweight",
+          "setsReps": "3×20–40 sec",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a bench to elevate your forearms if a regular plank bothers your shoulder.",
+          "cues": "Set your forearms and shoulders comfortably and hold a straight line from head to heels.",
+          "role": "main"
+        },
+        {
+          "name": "Flutter kicks",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–20 sec",
+          "shoulderFriendly": true,
+          "cues": "Make small alternating kicks with your arms resting beside your body.",
+          "role": "accessory"
+        },
+        {
+          "name": "Lying heel taps",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your heels on the floor and tap side to side through a small range.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable crunches",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a light load and avoid pulling with your arms; skip if holding the rope bothers your shoulder.",
+          "cues": "Kneel with the rope beside your head and curl your torso toward your hips.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB weighted dead bug",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Hold one light dumbbell above your chest with both hands and move your legs slowly.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell weighted crunch",
+          "equipment": "Barbell",
+          "setsReps": "2–3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back holding a very light bar across your chest and curl your shoulders slightly off the floor.",
+          "role": "accessory"
+        },
+        {
+          "name": "Ab wheel rollout",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×5–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Tony reported that ab wheel rollouts hurt his shoulder; use reverse crunches instead.",
+          "cues": "Start from your knees and roll forward only as far as you can keep your core braced.",
+          "role": "accessory"
+        },
+        {
+          "name": "Hanging knee raises",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": false,
+          "shoulderNote": "Hanging overhead can strain your shoulder; use reverse crunches while it heals.",
+          "cues": "Hang from a secure bar and bring your knees up under control without swinging.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supine knees-to-chest",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Hug your knees gently toward your chest with your elbows relaxed."
+        },
+        {
+          "name": "Gentle supine twist",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lower bent knees a short way to one side while keeping your back comfortable."
+        },
+        {
+          "name": "Low cobra stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20 sec",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use knees-to-chest instead if bearing weight through your arms feels uncomfortable.",
+          "cues": "Rest on your forearms and lift your chest only slightly."
+        }
+      ]
+    },
+    "obliques": {
+      "label": "Obliques",
+      "side": "front",
+      "splitDays": [
+        "Shoulders + Abs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "oblique",
+        "heel tap",
+        "heel taps",
+        "pallof",
+        "woodchop",
+        "wood chop",
+        "dead bug rotation",
+        "russian twist",
+        "side bend",
+        "side plank",
+        "torso rotation",
+        "bicycle crunch",
+        "bicycle crunches"
+      ],
+      "warmups": [
+        {
+          "name": "Standing gentle torso turns",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 per side",
+          "shoulderFriendly": true,
+          "cues": "Cross your arms over your chest and turn slowly from side to side with relaxed breathing."
+        },
+        {
+          "name": "Supine windshield wipers",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8 per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back with knees bent and lower them a short distance toward each side."
+        },
+        {
+          "name": "Light band Pallof hold",
+          "equipment": "Bands",
+          "setsReps": "2×15–20 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Stand sideways to a light anchored band and hold it at your chest without letting your torso rotate."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Cable Pallof press",
+          "equipment": "Cables",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the cable light and your hands at chest height.",
+          "cues": "Stand sideways to a chest-height cable and press your hands straight forward while resisting rotation.",
+          "role": "main"
+        },
+        {
+          "name": "Cable woodchops",
+          "equipment": "Cables",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the range between chest and hip height and use a light load.",
+          "cues": "Pull a light cable diagonally from chest height toward the opposite hip, turning through your hips and torso.",
+          "role": "accessory"
+        },
+        {
+          "name": "Lying heel taps",
+          "equipment": "Bodyweight",
+          "setsReps": "3×12–16 alternating",
+          "shoulderFriendly": true,
+          "cues": "Lie with knees bent and reach each hand toward the same-side heel by bending slightly to that side.",
+          "role": "main"
+        },
+        {
+          "name": "Dead bug rotations",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your lower back gently pressed into the floor and move only through a comfortable range.",
+          "cues": "Lie on your back with your arms toward the ceiling, extend one leg, and turn your opposite arm slightly across your body.",
+          "role": "accessory"
+        },
+        {
+          "name": "Russian twists",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–16 alternating",
+          "shoulderFriendly": true,
+          "shoulderNote": "Hold the weight close to your chest and avoid leaning far back.",
+          "cues": "Keep your feet on the floor and rotate your torso gently with a light dumbbell held close to your chest.",
+          "role": "accessory"
+        },
+        {
+          "name": "Standing DB side bends",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Hold one light dumbbell at your side, bend slightly toward that side, then return upright.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine seated torso rotation",
+          "equipment": "Machines",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Adjust the pads to a comfortable height and rotate your torso slowly under control.",
+          "role": "accessory"
+        },
+        {
+          "name": "Side planks",
+          "equipment": "Bodyweight",
+          "setsReps": "3×20–30 sec per side",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid side planks while your shoulder heals; choose Pallof presses or heel taps instead.",
+          "cues": "Support yourself on one forearm and lift your hips to form a straight line.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supine gentle oblique twist",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and lower bent knees gently to one side while keeping your arms resting on your body."
+        },
+        {
+          "name": "Seated side stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Sit tall with one hand on your hip and lean gently toward the opposite side."
+        },
+        {
+          "name": "Standing oblique side reach",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Stand with feet hip-width apart and slide one hand down the outside of your thigh to create a gentle side stretch."
+        }
+      ]
+    },
+    "traps": {
+      "label": "Traps",
+      "side": "back",
+      "splitDays": [
+        "Back + Biceps"
+      ],
+      "matchKeywords": [
+        "traps",
+        "trapezius",
+        "shrug",
+        "upright row",
+        "face pull",
+        "prone floor t raise",
+        "low-trap row",
+        "farmer's carry",
+        "farmer carry",
+        "conventional deadlift",
+        "trap bar deadlift"
+      ],
+      "warmups": [
+        {
+          "name": "Standing scapular squeezes",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10–12",
+          "shoulderFriendly": true,
+          "cues": "Gently draw your shoulder blades together with arms relaxed at your sides."
+        },
+        {
+          "name": "Prone shoulder blade slides",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8–10",
+          "shoulderFriendly": true,
+          "cues": "Lie face down with arms at your sides and slide your shoulder blades down and back."
+        },
+        {
+          "name": "Band low trap pulls",
+          "equipment": "Bands",
+          "setsReps": "2×12",
+          "shoulderFriendly": true,
+          "cues": "Anchor a light band at waist height and pull your elbows down and back to gently set your shoulder blades."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Prone floor T raise",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Lie face down and lift your thumbs a few inches with arms angled slightly down.",
+          "role": "accessory"
+        },
+        {
+          "name": "Upright rows",
+          "equipment": "Barbell",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid upright rows while your shoulder is healing.",
+          "cues": "Stand tall and raise the bar close to your body, leading with your elbows.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable face pulls",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your elbows at or slightly below shoulder height.",
+          "cues": "Pull the rope toward your face with light resistance and rotate your hands outward.",
+          "role": "accessory"
+        },
+        {
+          "name": "Standing DB shrugs",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a light weight and a small range; do not roll your shoulders.",
+          "cues": "Hold dumbbells at your sides and lift your shoulders straight up slightly, then lower slowly.",
+          "role": "main"
+        },
+        {
+          "name": "Cable low-trap row",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Set a rope at chest height and pull down toward your lower ribs while drawing your shoulder blades together.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine shrug",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the load very light while your shoulder heals.",
+          "cues": "Stand tall in a shrug machine and move your shoulders straight up and down through a small range.",
+          "role": "accessory"
+        },
+        {
+          "name": "Band shrugs",
+          "equipment": "Bands",
+          "setsReps": "2–3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Stand on a light band and lift your shoulders a short distance without leaning forward.",
+          "role": "accessory"
+        },
+        {
+          "name": "Behind-the-back barbell shrugs",
+          "equipment": "Barbell",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "This places your arms behind your body; choose light dumbbell shrugs at your sides instead.",
+          "cues": "Hold the barbell behind your thighs and lift your shoulders under control.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Seated neck side stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Tilt one ear gently toward the same shoulder while keeping both shoulders relaxed."
+        },
+        {
+          "name": "Seated upper-trap release",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Sit tall with your hands resting in your lap and gently tilt your head to one side."
+        },
+        {
+          "name": "Towel-assisted gentle neck stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Loop a towel loosely around your head and let its light weight guide a small sideways tilt."
+        }
+      ]
+    },
+    "lats": {
+      "label": "Lats",
+      "side": "back",
+      "splitDays": [
+        "Back + Biceps"
+      ],
+      "matchKeywords": [
+        "lat pulldown",
+        "lat pull-down",
+        "straight-arm pulldown",
+        "pulldown",
+        "pull-up",
+        "pullup",
+        "chin-up",
+        "single-arm db row",
+        "single arm db row",
+        "dumbbell row",
+        "db row",
+        "cable row",
+        "machine row",
+        "chest-supported row",
+        "landmine row",
+        "inverted row",
+        "band row",
+        "barbell row",
+        "floor lat sweep"
+      ],
+      "warmups": [
+        {
+          "name": "Light seated cable row",
+          "equipment": "Cables",
+          "setsReps": "2×12",
+          "shoulderFriendly": true,
+          "cues": "Start very light and pull your elbows toward your hips with a neutral handle."
+        },
+        {
+          "name": "Standing lat activation",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Stand tall and press your upper arms gently into your sides for a brief squeeze."
+        },
+        {
+          "name": "Light neutral-grip pulldown",
+          "equipment": "Cables",
+          "setsReps": "1–2×12",
+          "shoulderFriendly": true,
+          "cues": "Use a close neutral handle and pull to upper chest through a comfortable range."
+        },
+        {
+          "name": "Prone straight-arm lat slides",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back with arms pointing up and gently draw them down toward your hips."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Lat pulldown",
+          "equipment": "Cables",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a neutral grip and a comfortable starting range; never pull behind your neck.",
+          "cues": "Pull a close neutral-grip handle toward your upper chest by driving your elbows down.",
+          "role": "main"
+        },
+        {
+          "name": "Seated cable row",
+          "equipment": "Cables",
+          "setsReps": "3–4×10–12",
+          "shoulderFriendly": true,
+          "cues": "Sit tall and pull the V-handle toward your waist without swinging.",
+          "role": "main"
+        },
+        {
+          "name": "Single-arm DB row",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the movement light and stop if the supporting arm bothers your shoulder.",
+          "cues": "Brace one hand and knee on a bench and row the dumbbell toward your hip.",
+          "role": "main"
+        },
+        {
+          "name": "Straight-arm pulldown",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Start lower than eye level if reaching higher feels uncomfortable.",
+          "cues": "Keep a slight elbow bend and sweep the rope from eye level down to your thighs.",
+          "role": "accessory"
+        },
+        {
+          "name": "Neutral-grip machine pulldown",
+          "equipment": "Machines",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Set the thigh pad snugly and pull the handles down in front of you.",
+          "role": "main"
+        },
+        {
+          "name": "Chest-supported machine row",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your chest against the pad and pull elbows back toward your hips.",
+          "role": "accessory"
+        },
+        {
+          "name": "One-arm landmine row",
+          "equipment": "Barbell",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Use a staggered stance and row the end of the barbell toward your hip.",
+          "role": "accessory"
+        },
+        {
+          "name": "Lying floor lat sweep",
+          "equipment": "Bodyweight",
+          "setsReps": "2–3×12",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back with arms pointing upward and draw your elbows down to your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Pull-ups",
+          "equipment": "Bodyweight",
+          "setsReps": "3×5–8",
+          "shoulderFriendly": false,
+          "shoulderNote": "Hanging overhead can strain your shoulder; use machine or cable pulldowns for now.",
+          "cues": "Start from a hang and pull your chest toward the bar without kipping.",
+          "role": "main"
+        },
+        {
+          "name": "Behind-the-neck pulldown",
+          "equipment": "Cables",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid behind-the-neck pulling while your shoulder heals.",
+          "cues": "Keep your torso upright and control the bar on the way up.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Seated forward lat reach",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Sit and rest one forearm on a bench in front of you, shifting back only slightly."
+        },
+        {
+          "name": "Kneeling side reach",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Kneel with one hand on your hip and lean gently to the opposite side."
+        },
+        {
+          "name": "Child's pose with arms at sides",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Sit your hips toward your heels and rest your arms alongside your body."
+        }
+      ]
+    },
+    "mid_back": {
+      "label": "Mid back",
+      "side": "back",
+      "splitDays": [
+        "Back + Biceps",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "upper back",
+        "mid back",
+        "mid-back",
+        "seated cable row",
+        "cable row",
+        "single-arm db row",
+        "single arm db row",
+        "dumbbell row",
+        "db row",
+        "machine row",
+        "chest-supported row",
+        "barbell row",
+        "inverted row",
+        "landmine row",
+        "band row",
+        "rear-delt row",
+        "face pull",
+        "reverse pec deck",
+        "reverse fly",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Light cable face pulls",
+          "equipment": "Cables",
+          "setsReps": "2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Pull a very light rope toward your cheek with elbows below shoulder height."
+        },
+        {
+          "name": "Open-book rotations",
+          "equipment": "Bodyweight",
+          "setsReps": "2×6 per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your side and rotate your upper back only through an easy range."
+        },
+        {
+          "name": "Standing scapular squeezes",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10–12",
+          "shoulderFriendly": true,
+          "cues": "Gently draw your shoulder blades together with arms relaxed at your sides."
+        },
+        {
+          "name": "Light band pull-aparts",
+          "equipment": "Bands",
+          "setsReps": "2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Hold a light band in front of your chest and pull it apart until your arms are in line with your body."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Seated cable row",
+          "equipment": "Cables",
+          "setsReps": "3–4×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use the neutral V-handle and keep your elbows below shoulder height.",
+          "cues": "Lead with your elbows and squeeze your shoulder blades without shrugging.",
+          "role": "main"
+        },
+        {
+          "name": "Chest-supported DB row",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Rest your chest on an incline bench and row with palms facing each other.",
+          "role": "main"
+        },
+        {
+          "name": "Neutral-grip machine row",
+          "equipment": "Machines",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your back tall and pull the handles toward your lower ribs.",
+          "role": "main"
+        },
+        {
+          "name": "Reverse pec deck",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Stop at the line of your body rather than swinging your arms behind you.",
+          "cues": "Use a light weight and open your arms only to about shoulder width.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bent-over barbell row",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use light chest-supported rows while your shoulder heals; bent-over barbell rows are harder to control at the shoulder.",
+          "cues": "Hinge at the hips and row a shoulder-width bar to your lower ribs.",
+          "role": "accessory"
+        },
+        {
+          "name": "Inverted row",
+          "equipment": "Barbell",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid body-supported pulling for now; use a seated machine row.",
+          "cues": "Hold a fixed bar under it and pull your chest up while keeping your body straight.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB rear-delt row",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Support your chest on a bench and raise light dumbbells with elbows about 45 degrees out.",
+          "role": "accessory"
+        },
+        {
+          "name": "Seated band row",
+          "equipment": "Bands",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Sit with a light band around your feet and pull your elbows toward your sides, squeezing your shoulder blades.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Seated upper-back hug",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Wrap your arms around yourself and gently round your upper back."
+        },
+        {
+          "name": "Seated thoracic rotation",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Cross your arms over your chest and turn your torso slowly to one side."
+        },
+        {
+          "name": "Deep doorway shoulder stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×20–30 sec",
+          "shoulderFriendly": false,
+          "shoulderNote": "Avoid this deep shoulder stretch while healing; use the seated upper-back hug.",
+          "cues": "Place both forearms on a door frame and lean forward into a deep stretch."
+        }
+      ]
+    },
+    "lower_back": {
+      "label": "Lower back",
+      "side": "back",
+      "splitDays": [
+        "Back + Biceps",
+        "Legs"
+      ],
+      "matchKeywords": [
+        "lower back",
+        "back extension",
+        "hyperextension",
+        "romanian deadlift",
+        "rdl",
+        "conventional deadlift",
+        "sumo deadlift",
+        "good morning",
+        "cable pull-through",
+        "band hip hinge",
+        "bird dog"
+      ],
+      "warmups": [
+        {
+          "name": "Supine pelvic tilts",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10–12",
+          "shoulderFriendly": true,
+          "cues": "Lie with knees bent and gently flatten and release your lower back against the floor."
+        },
+        {
+          "name": "Cat-cow",
+          "equipment": "Bodyweight",
+          "setsReps": "2×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your wrists under your shoulders and use a small range.",
+          "cues": "Move slowly between gentle rounding and arching on hands and knees."
+        },
+        {
+          "name": "Bodyweight hip hinge",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Push your hips backward with soft knees and a long spine, then stand tall."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Romanian deadlift",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Let the bar hang naturally in front of your thighs.",
+          "cues": "Push your hips back and keep the bar close to your legs while bracing your trunk.",
+          "role": "main"
+        },
+        {
+          "name": "DB Romanian deadlift",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your back neutral and slide the dumbbells down the front of your legs.",
+          "role": "main"
+        },
+        {
+          "name": "Bird dog alternating leg lift",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Move only your legs and keep your hands under your shoulders; skip this if supporting yourself bothers your shoulder.",
+          "cues": "Start on hands and knees, extend one leg behind you, and keep your hips level.",
+          "role": "accessory"
+        },
+        {
+          "name": "Supine back-strengthening bridges",
+          "equipment": "Bodyweight",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back with arms by your sides and lift your hips using your glutes without overarching.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable pull-through",
+          "equipment": "Cables",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Let your arms stay relaxed in front of you.",
+          "cues": "Stand facing away from a low cable, hinge at your hips, and stand up by squeezing your glutes.",
+          "role": "accessory"
+        },
+        {
+          "name": "Machine back extension",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Sit in a back-extension machine with your arms crossed over your chest and extend only to a neutral upright position.",
+          "role": "accessory"
+        },
+        {
+          "name": "Band hip hinge",
+          "equipment": "Bands",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Stand on a band, hold the ends in front of your thighs, and hinge your hips back with a neutral spine.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell good morning",
+          "equipment": "Barbell",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Holding the bar on your back can strain your shoulder; use Romanian deadlifts instead.",
+          "cues": "Place a light bar across your upper back and hinge forward at the hips.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Single knee-to-chest",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and gently draw one knee toward your chest."
+        },
+        {
+          "name": "Wide-knee child's pose",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec",
+          "shoulderFriendly": true,
+          "cues": "Sit back toward your heels and rest your forehead on a cushion with your arms beside your body."
+        },
+        {
+          "name": "Supine lower-back rotation",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and let both bent knees drift gently to one side without forcing the stretch."
+        }
+      ]
+    },
+    "glutes": {
+      "label": "Glutes",
+      "side": "back",
+      "splitDays": [
+        "Legs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "glute",
+        "back-strengthening bridges",
+        "hip thrust",
+        "hip abduction",
+        "bulgarian split squat",
+        "split squat",
+        "leg press",
+        "romanian deadlift",
+        "rdl",
+        "squats",
+        "squat",
+        "lunge",
+        "step-up",
+        "step up",
+        "cable pull-through",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Glute bridge warm-up",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and lift your hips by squeezing your glutes."
+        },
+        {
+          "name": "Standing hip abductions",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 per side",
+          "shoulderFriendly": true,
+          "cues": "Stand tall and move one leg out to the side under control."
+        },
+        {
+          "name": "Bodyweight sumo squats",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Take a wide stance with toes slightly out and reach your hands forward."
+        },
+        {
+          "name": "Bird dogs",
+          "equipment": "Bodyweight",
+          "setsReps": "2×6 per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep the reaching arm low or move only your legs if your shoulder feels uncomfortable.",
+          "cues": "Start on hands and knees and extend opposite arm and leg without twisting."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Barbell hip thrust",
+          "equipment": "Barbell",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "shoulderNote": "Use a light load and avoid bracing heavily through your arms.",
+          "cues": "Rest your upper back on a bench, hold a padded bar over your hips, and squeeze your glutes at the top.",
+          "role": "main"
+        },
+        {
+          "name": "Glute bridges",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "You can also do these with bodyweight.",
+          "cues": "Hold a dumbbell over your hips and lift until your body forms a straight line.",
+          "role": "main"
+        },
+        {
+          "name": "Machine glute kickback",
+          "equipment": "Machines",
+          "setsReps": "3×12–15 per side",
+          "shoulderFriendly": true,
+          "cues": "Push the foot pad back by squeezing your glute without arching your back.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable glute kickback",
+          "equipment": "Cables",
+          "setsReps": "3×12–15 per side",
+          "shoulderFriendly": true,
+          "cues": "Use an ankle cuff and extend one leg behind you while resting your forearms at a comfortable height.",
+          "role": "accessory"
+        },
+        {
+          "name": "Hip abduction machine",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Keep your back supported and press your knees outward smoothly.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB step-ups",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10 per side",
+          "shoulderFriendly": true,
+          "cues": "Step onto a low sturdy box and drive through the front heel.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bulgarian split squats",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Take a slightly longer stance and push through your front heel.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bodyweight glute bridge march",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Hold a bridge with arms resting on the floor and lift one knee at a time.",
+          "role": "accessory"
+        },
+        {
+          "name": "Leg press",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Place your feet slightly higher on the platform and push through your heels.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supine figure-four stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Cross one ankle over the opposite knee and gently draw that leg toward you."
+        },
+        {
+          "name": "Supine cross-knee glute stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back, hug one knee gently toward the opposite shoulder, and keep your other leg relaxed."
+        },
+        {
+          "name": "Seated figure-four stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Sit tall, cross one ankle over the other knee, and lean forward slightly."
+        }
+      ]
+    },
+    "quads": {
+      "label": "Quads",
+      "side": "front",
+      "splitDays": [
+        "Legs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "quads",
+        "squat",
+        "leg press",
+        "leg extension",
+        "lunge",
+        "step-up",
+        "step up",
+        "wall sit",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Easy treadmill walk",
+          "equipment": "Machines",
+          "setsReps": "1×5 min",
+          "shoulderFriendly": true,
+          "cues": "Walk at a comfortable pace and let your arms swing naturally."
+        },
+        {
+          "name": "Bodyweight squats",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Reach your arms forward and sit down between your hips."
+        },
+        {
+          "name": "Standing knee drives",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 per side",
+          "shoulderFriendly": true,
+          "cues": "Drive one knee forward while keeping your torso upright."
+        },
+        {
+          "name": "Light leg extensions",
+          "equipment": "Machines",
+          "setsReps": "1×12–15",
+          "shoulderFriendly": true,
+          "cues": "Use a very light load and move smoothly through a comfortable range."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Squats",
+          "equipment": "Barbell",
+          "setsReps": "3–4×6–10",
+          "shoulderFriendly": false,
+          "shoulderNote": "Treating these as barbell back squats: the bar position loads your shoulders, so use goblet squats for now.",
+          "cues": "Brace your core, sit between your hips, and drive through your whole foot.",
+          "role": "main"
+        },
+        {
+          "name": "Leg press",
+          "equipment": "Machines",
+          "setsReps": "3–4×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your whole foot on the platform and avoid locking your knees at the top.",
+          "role": "main"
+        },
+        {
+          "name": "Bulgarian split squats",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Rest your back foot on a bench and lower straight down with dumbbells at your sides.",
+          "role": "accessory"
+        },
+        {
+          "name": "Leg extension",
+          "equipment": "Machines",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": true,
+          "cues": "Align your knees with the machine pivot and pause briefly at the top.",
+          "role": "accessory"
+        },
+        {
+          "name": "Goblet squats",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Hold one dumbbell close to your chest and squat with your torso tall.",
+          "role": "main"
+        },
+        {
+          "name": "Hack squats",
+          "equipment": "Machines",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your back against the pad and lower to a comfortable depth.",
+          "role": "main"
+        },
+        {
+          "name": "Cable split squats",
+          "equipment": "Cables",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Hold a low cable in front of your chest and lower your back knee under control.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bodyweight box squats",
+          "equipment": "Bodyweight",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Sit back toward a bench or box and stand up without rocking.",
+          "role": "accessory"
+        },
+        {
+          "name": "Back squats",
+          "equipment": "Barbell",
+          "setsReps": "3×6–8",
+          "shoulderFriendly": false,
+          "shoulderNote": "The back-rack position can bother your shoulder; substitute hack or goblet squats.",
+          "cues": "Keep the bar stable across your upper back and your knees tracking over your toes.",
+          "role": "main"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Prone quad stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your stomach with your forehead resting on a towel and gently draw one heel toward your glutes."
+        },
+        {
+          "name": "Standing supported quad stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Hold a wall lightly with one hand at waist height and bend the opposite knee to hold your ankle."
+        },
+        {
+          "name": "Gentle kneeling hip flexor stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Tuck your pelvis slightly and shift forward with your hands resting on your front thigh."
+        }
+      ]
+    },
+    "hamstrings": {
+      "label": "Hamstrings",
+      "side": "back",
+      "splitDays": [
+        "Legs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "hamstring",
+        "romanian deadlift",
+        "rdl",
+        "leg curl",
+        "hamstring curl",
+        "nordic curl",
+        "stiff-leg deadlift",
+        "stiff leg deadlift",
+        "good morning",
+        "cable pull-through",
+        "split squat",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Bodyweight hip hinges",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10",
+          "shoulderFriendly": true,
+          "cues": "Place your hands on your hips and push your hips back with a flat back."
+        },
+        {
+          "name": "Standing leg swings",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 per side",
+          "shoulderFriendly": true,
+          "cues": "Hold a wall at waist height and swing one leg gently forward and back."
+        },
+        {
+          "name": "Light seated leg curls",
+          "equipment": "Machines",
+          "setsReps": "1–2×12",
+          "shoulderFriendly": true,
+          "cues": "Use a light load and move slowly to warm up your knees."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Romanian deadlift",
+          "equipment": "Barbell",
+          "setsReps": "3×8–10",
+          "shoulderFriendly": true,
+          "shoulderNote": "Let the bar hang naturally in front of your thighs.",
+          "cues": "Push your hips back and keep the bar close to your legs with slightly bent knees.",
+          "role": "main"
+        },
+        {
+          "name": "Seated leg curl",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Set the thigh pad firmly and curl your heels down and back under control.",
+          "role": "main"
+        },
+        {
+          "name": "Lying leg curl",
+          "equipment": "Machines",
+          "setsReps": "3×10–12",
+          "shoulderFriendly": true,
+          "cues": "Keep your hips on the pad and avoid arching your lower back.",
+          "role": "accessory"
+        },
+        {
+          "name": "DB Romanian deadlift",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Slide the dumbbells along the front of your legs until you feel your hamstrings stretch.",
+          "role": "main"
+        },
+        {
+          "name": "Single-leg DB Romanian deadlift",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Keep your hips square and reach your free leg straight behind you.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable pull-through",
+          "equipment": "Cables",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "shoulderNote": "Keep your arms relaxed and hands in front; use leg curls if this feels uncomfortable.",
+          "cues": "Hinge away from a low pulley and stand up by squeezing your glutes.",
+          "role": "accessory"
+        },
+        {
+          "name": "Sliding bodyweight leg curl",
+          "equipment": "Bodyweight",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back, lift your hips slightly, and slide your heels out and back on a smooth floor.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bulgarian split squats",
+          "equipment": "Dumbbells",
+          "setsReps": "3×8–10 per side",
+          "shoulderFriendly": true,
+          "cues": "Hinge your torso slightly forward and drive through your front heel.",
+          "role": "accessory"
+        },
+        {
+          "name": "Barbell good morning",
+          "equipment": "Barbell",
+          "setsReps": "3×8–12",
+          "shoulderFriendly": false,
+          "shoulderNote": "Holding the bar on your back can strain your shoulder; use Romanian deadlifts instead.",
+          "cues": "Place a light bar across your upper back and hinge forward at the hips.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Supine hamstring stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie on your back and hold behind one thigh, gently straightening that leg."
+        },
+        {
+          "name": "Seated hamstring stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Extend one leg and hinge forward from your hips with a long back."
+        },
+        {
+          "name": "Wall hamstring stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Lie near a wall and rest one leg against it at a comfortable height."
+        }
+      ]
+    },
+    "calves": {
+      "label": "Calves",
+      "side": "back",
+      "splitDays": [
+        "Legs",
+        "Muay Thai"
+      ],
+      "matchKeywords": [
+        "calf",
+        "calves",
+        "calf raise",
+        "heel raise",
+        "pogo hop",
+        "jump rope",
+        "muay thai",
+        "muay-thai",
+        "muaythai"
+      ],
+      "warmups": [
+        {
+          "name": "Ankle circles",
+          "equipment": "Bodyweight",
+          "setsReps": "2×10 each direction per side",
+          "shoulderFriendly": true,
+          "cues": "Lift one foot slightly and rotate your ankle slowly."
+        },
+        {
+          "name": "Standing bodyweight calf raise warm-up",
+          "equipment": "Bodyweight",
+          "setsReps": "2×12–15",
+          "shoulderFriendly": true,
+          "cues": "Rise onto your toes and lower with control on both feet."
+        },
+        {
+          "name": "Walking on toes and heels",
+          "equipment": "Bodyweight",
+          "setsReps": "2×20 sec",
+          "shoulderFriendly": true,
+          "cues": "Alternate short walks on your toes and on your heels."
+        }
+      ],
+      "exercises": [
+        {
+          "name": "Seated calf raises",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Lower your heels slowly, pause at the bottom, and rise onto the balls of your feet.",
+          "role": "main"
+        },
+        {
+          "name": "Standing machine calf raises",
+          "equipment": "Machines",
+          "setsReps": "3×10–15",
+          "shoulderFriendly": false,
+          "shoulderNote": "The shoulder pads can bother a healing shoulder; seated calf raises are a gentler choice.",
+          "cues": "Stand under the shoulder pads and raise your heels through a full controlled range.",
+          "role": "main"
+        },
+        {
+          "name": "Leg press calf raises",
+          "equipment": "Machines",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Keep your knees soft and push the platform away using only your ankles.",
+          "role": "accessory"
+        },
+        {
+          "name": "Standing DB calf raises",
+          "equipment": "Dumbbells",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Hold dumbbells at your sides and rise straight up onto your toes.",
+          "role": "main"
+        },
+        {
+          "name": "Single-leg DB calf raises",
+          "equipment": "Dumbbells",
+          "setsReps": "3×10–12 per side",
+          "shoulderFriendly": true,
+          "cues": "Stand on one foot with a light dumbbell and keep your balance steady.",
+          "role": "accessory"
+        },
+        {
+          "name": "Seated barbell calf raises",
+          "equipment": "Barbell",
+          "setsReps": "3×12–15",
+          "shoulderFriendly": true,
+          "cues": "Sit with a lightly loaded, padded bar across your knees and raise your heels.",
+          "role": "accessory"
+        },
+        {
+          "name": "Cable standing calf raises",
+          "equipment": "Cables",
+          "setsReps": "3×15–20",
+          "shoulderFriendly": true,
+          "cues": "Hold a low cable handle in front of you and rise onto your toes.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bodyweight single-leg calf raises",
+          "equipment": "Bodyweight",
+          "setsReps": "3×12–20 per side",
+          "shoulderFriendly": true,
+          "cues": "Touch a wall lightly for balance and lower your heel slowly.",
+          "role": "accessory"
+        },
+        {
+          "name": "Bodyweight pogo hops",
+          "equipment": "Bodyweight",
+          "setsReps": "3×15–20 sec",
+          "shoulderFriendly": true,
+          "cues": "Make small, springy hops with soft knees and quiet landings.",
+          "role": "accessory"
+        }
+      ],
+      "stretches": [
+        {
+          "name": "Wall calf stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "shoulderNote": "Place your forearms or hands on the wall below shoulder height.",
+          "cues": "Keep the back leg straight and its heel down while leaning gently toward the wall."
+        },
+        {
+          "name": "Bent-knee calf stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Bend the back knee slightly while keeping that heel on the floor."
+        },
+        {
+          "name": "Seated towel calf stretch",
+          "equipment": "Bodyweight",
+          "duration": "2×30 sec per side",
+          "shoulderFriendly": true,
+          "cues": "Loop a towel around the ball of your foot and gently pull your toes toward you."
+        }
+      ]
+    }
+  }
+}

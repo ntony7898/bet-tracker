@@ -358,6 +358,7 @@
   function renderTab(tab) {
     if (tab === "home") renderHome(); else renderList(tab);
     bindCommon($("#tab-" + tab));
+    if (window.MuscleGuide) window.MuscleGuide.onRender(tab);
   }
 
   function showTab(tab, keepScroll) {
