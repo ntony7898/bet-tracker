@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "319-452-1",
-   "52-87",
+   "319-456-1",
+   "52-88",
    "52-72",
    "11-10",
    "12-17",
    "77-117-1",
-   "115-149"
+   "115-152"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "162-286-1",
-   "25-63",
+   "162-290-1",
+   "25-64",
    "18-37",
    "0-0",
    "9-13",
    "23-61-1",
-   "87-112"
+   "87-115"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-18.66u",
-   "settled": 129,
+   "net": "-22.91u",
+   "settled": 133,
    "pending": 0
   },
   {
@@ -64,18 +64,157 @@
   },
   {
    "period": "Year 2026",
-   "net": "+42.34u",
-   "settled": 361,
+   "net": "+38.09u",
+   "settled": 365,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+42.34u",
-   "settled": 361,
+   "net": "+38.09u",
+   "settled": 365,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Monday, Dec 28   |   Day: 0-4   |   Tony played: 0-4   |   Net -4.25u   |   Running +38.09u",
+   "label": "Monday, Dec 28",
+   "tickets": [
+    {
+     "date": "2026-12-28",
+     "sport": "Ladder",
+     "game": "VGK @ MIN 12.00 PM / SJ @ WPG 5.10 PM / LA @ VAN 7.30 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 61.20 USD, payout 3.06u, Tony 'Put 30 USD' Dec 28 8.37 AM AZ in Sal's chat after the Max Day 1 NHL slip, +104 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n❌ Joel Eriksson Ek 2+ Shots on Goal -380\n✅ Macklin Celebrini 1+ Point -340\n✅ Alex Laferriere 2+ Shots on Goal -405",
+     "book": "FanDuel",
+     "odds": "+104",
+     "implied": "49.0%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": -1.5,
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Joel Eriksson Ek 2+ Shots on Goal -380"
+      },
+      {
+       "mark": "hit",
+       "text": "Macklin Celebrini 1+ Point -340"
+      },
+      {
+       "mark": "hit",
+       "text": "Alex Laferriere 2+ Shots on Goal -405"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "sport": "Ladder",
+     "game": "TB @ CAR 5.00 PM / NYG @ DET 6.15 PM AZ",
+     "pick": "Max 2 Ladder (payout 40.60 USD, payout 2.03u, Tony '20 USD' Dec 28 2.57 PM AZ in Sal's chat after lifting the one-Max-per-day rule for today only, +103 FanDuel AZ price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap, NYG @ DET also carries NFL SGP and Multi SGP+):\n❌ Brayden Point 2+ Shots on Goal -188\n❌ Cam Skattebo 30+ Rushing Yards -310",
+     "book": "FanDuel",
+     "odds": "+103",
+     "implied": "49.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "Max 2 Ladder",
+     "legs": [
+      {
+       "mark": "miss",
+       "text": "Brayden Point 2+ Shots on Goal -188"
+      },
+      {
+       "mark": "miss",
+       "text": "Cam Skattebo 30+ Rushing Yards -310"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "sport": "NFL",
+     "game": "NYG @ DET 6.15 PM AZ",
+     "pick": "NFL 5-leg SGP (payout 242.40 USD, payout 12.12u, Tony sent FanDuel SGP slip and '20 USD' Dec 28 4.18 PM AZ in Sal's chat, Tony's own build off Sal's TD lotto, within 2u cap, same game as Max 2 Skattebo leg and Multi SGP+):\n✅ Isaiah Likely Anytime TD\n✅ Jahmyr Gibbs 2+ TDs\n✅ Jahmyr Gibbs 80+ Rushing Yards\n❌ Malik Nabers 50+ Receiving Yards\n❌ Jared Goff 2+ Passing TDs",
+     "book": "FanDuel",
+     "odds": "+1112",
+     "implied": "8.3%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1,
+     "Profit (u)": -1,
+     "title": "NFL 5-leg SGP",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Isaiah Likely Anytime TD"
+      },
+      {
+       "mark": "hit",
+       "text": "Jahmyr Gibbs 2+ TDs"
+      },
+      {
+       "mark": "hit",
+       "text": "Jahmyr Gibbs 80+ Rushing Yards"
+      },
+      {
+       "mark": "miss",
+       "text": "Malik Nabers 50+ Receiving Yards"
+      },
+      {
+       "mark": "miss",
+       "text": "Jared Goff 2+ Passing TDs"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "sport": "Multi",
+     "game": "SJ @ WPG 5.10 PM / CLE @ BOS 6.10 PM / NYG @ DET 6.15 PM AZ",
+     "pick": "Multi 4-leg SGP+ (payout 93.15 USD, payout 4.66u, Tony sent FanDuel SGP+ slip and '15 USD' Dec 28 5.15 PM AZ in Sal's chat, Tony's variant of Sal's multi-sport parlay, within 2u cap, shares SJ @ WPG with Max Day 1 and NYG @ DET with Max 2 and NFL SGP):\n✅ Will Smith 1+ Points\n❌ Jayson Tatum 30+ Points\n✅ Jameson Williams 30+ Receiving Yards\n✅ Sam LaPorta 3+ Receptions",
+     "book": "FanDuel",
+     "odds": "+521",
+     "implied": "16.1%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": -0.75,
+     "title": "Multi 4-leg SGP+",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Will Smith 1+ Points"
+      },
+      {
+       "mark": "miss",
+       "text": "Jayson Tatum 30+ Points"
+      },
+      {
+       "mark": "hit",
+       "text": "Jameson Williams 30+ Receiving Yards"
+      },
+      {
+       "mark": "hit",
+       "text": "Sam LaPorta 3+ Receptions"
+      }
+     ]
+    }
+   ],
+   "day": "0-4",
+   "tony_played": "0-4",
+   "net": "-4.25u",
+   "running": "+38.09u",
+   "date": "2026-12-28"
+  },
   {
    "banner": "Sunday, Dec 27   |   Day: 0-2   |   Tony played: 0-2   |   Net -4.00u   |   Running +42.34u",
    "label": "Sunday, Dec 27",
@@ -14631,200 +14770,10 @@
    "date": "2026-10-28"
   },
   {
+   "date": "2026-10-27",
    "banner": "Tuesday, Oct 27   |   Day: 7-3   |   Tony played: 1-0",
-   "label": "Tuesday, Oct 27",
-   "tickets": [
-    {
-     "date": "2026-10-27",
-     "sport": "Multi",
-     "game": "DET@NYK / MIN@UTA / POR@LAL / FLA@WPG",
-     "pick": "LADDER (4-leg):\n- Jalen Brunson 20+ pts -440 (DET@NYK)\n- Kirill Kaprizov 1+ pts -330 (MIN@UTA)\n- Luka Doncic 6+ ast -500 (POR@LAL)\n- Matthew Tkachuk 1+ pts -260 (FLA@WPG)",
-     "book": "FD",
-     "odds": "+165",
-     "implied": "37.7%",
-     "est": "42%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "LADDER",
-     "legs": [
-      {
-       "mark": "none",
-       "text": "Jalen Brunson 20+ pts -440 (DET@NYK)"
-      },
-      {
-       "mark": "none",
-       "text": "Kirill Kaprizov 1+ pts -330 (MIN@UTA)"
-      },
-      {
-       "mark": "none",
-       "text": "Luka Doncic 6+ ast -500 (POR@LAL)"
-      },
-      {
-       "mark": "none",
-       "text": "Matthew Tkachuk 1+ pts -260 (FLA@WPG)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NBA",
-     "game": "DET @ NYK",
-     "pick": "NYK -4.5",
-     "book": "FD",
-     "odds": "-105",
-     "implied": "51.2%",
-     "est": "55%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "NYK -4.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NBA",
-     "game": "POR @ LAL",
-     "pick": "LAL -2.5",
-     "book": "FD",
-     "odds": "-106",
-     "implied": "51.5%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "LAL -2.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NHL",
-     "game": "NJ @ DAL",
-     "pick": "DAL ML",
-     "book": "FD",
-     "odds": "-125",
-     "implied": "55.6%",
-     "est": "59%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "DAL ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "MLB",
-     "game": "MIL @ TB",
-     "pick": "MIL ML (WS Game 4)",
-     "book": "FD",
-     "odds": "-124",
-     "implied": "55.4%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MIL ML (WS Game 4)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NBA",
-     "game": "DET @ NYK",
-     "pick": "Karl-Anthony Towns o11.5 reb",
-     "book": "FD",
-     "odds": "-136",
-     "implied": "57.6%",
-     "est": "62%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Karl-Anthony Towns o11.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NBA",
-     "game": "POR @ LAL",
-     "pick": "Austin Reaves o23.5 pts",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Austin Reaves o23.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NBA",
-     "game": "POR @ LAL",
-     "pick": "Luka Doncic o7.5 ast",
-     "book": "FD",
-     "odds": "-130",
-     "implied": "56.5%",
-     "est": "59%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Luka Doncic o7.5 ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NHL",
-     "game": "FLA @ WPG",
-     "pick": "Matthew Tkachuk 1+ pts",
-     "book": "FD",
-     "odds": "-250",
-     "implied": "71.4%",
-     "est": "78%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Matthew Tkachuk 1+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-27",
-     "sport": "NHL",
-     "game": "MIN @ UTA",
-     "pick": "Sleeper: Kirill Kaprizov 2+ pts",
-     "book": "FD",
-     "odds": "+172",
-     "implied": "36.8%",
-     "est": "42%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Kirill Kaprizov 2+ pts",
-     "legs": []
-    }
-   ],
-   "day": "7-3",
-   "tony_played": "1-0",
-   "date": "2026-10-27"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-26",
@@ -15303,13 +15252,13 @@
    "rows": [
     [
      "All picks",
-     "44-85",
-     "7-14",
+     "44-89",
+     "7-15",
      "5-14",
      "0-0",
      "1-0",
      "10-24",
-     "21-33"
+     "21-36"
     ],
     [
      "Favorites",
@@ -15323,17 +15272,17 @@
     ],
     [
      "Tony played",
-     "44-85",
-     "7-14",
+     "44-89",
+     "7-15",
      "5-14",
      "0-0",
      "1-0",
      "10-24",
-     "21-33"
+     "21-36"
     ]
    ],
    "units": {
-    "net": "-18.66u",
+    "net": "-22.91u",
     "pending": ""
    }
   },
@@ -15435,23 +15384,23 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 844,
- "version": "d9bb54ab45",
+ "ticket_count": 848,
+ "version": "28aa0414d7",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
    "W": 7,
-   "L": 8,
+   "L": 9,
    "v": 1,
-   "n": 16,
+   "n": 17,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 23,
-   "L": 21,
+   "W": 25,
+   "L": 22,
    "v": 2,
-   "n": 46,
+   "n": 49,
    "h": 0
   },
   "Soccer": {
@@ -15480,29 +15429,29 @@
   },
   "NBA": {
    "u": 0.0,
-   "W": 36,
-   "L": 50,
+   "W": 40,
+   "L": 51,
    "v": 0,
-   "n": 86,
+   "n": 91,
    "h": 0
   },
   "Ladder": {
    "u": 0.0,
-   "W": 2,
+   "W": 3,
    "L": 1,
    "v": 0,
-   "n": 3,
+   "n": 4,
    "h": 0
   }
  },
- "live_ticket_count": 564,
+ "live_ticket_count": 558,
  "totals": {
   "grand": [
-   42.34,
+   38.09,
    319,
-   452,
+   456,
    69,
-   844
+   848
   ],
   "m2026-10": [
    14.32,
@@ -15519,18 +15468,18 @@
    307
   ],
   "m2026-12": [
-   -18.66,
+   -22.91,
    44,
-   85,
+   89,
    0,
-   129
+   133
   ],
   "sLadder": [
-   43.19,
+   40.69,
    34,
-   24,
+   26,
    0,
-   59
+   61
   ],
   "sMLB": [
    0.0,
@@ -15540,11 +15489,11 @@
    22
   ],
   "sMulti": [
-   39.33,
+   38.58,
    3,
-   8,
+   9,
    0,
-   11
+   12
   ],
   "sNBA": [
    -18.12,
@@ -15568,11 +15517,11 @@
    17
   ],
   "sNFL": [
-   -11.03,
+   -12.03,
    52,
-   87,
+   88,
    0,
-   145
+   146
   ],
   "sNHL": [
    -15.46,
@@ -15596,14 +15545,14 @@
    2
   ],
   "y2026": [
-   42.34,
+   38.09,
    319,
-   452,
+   456,
    69,
-   844
+   848
   ]
  },
- "prune_cutoff": "2026-10-27",
+ "prune_cutoff": "2026-10-28",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -15619,16 +15568,16 @@
    {
     "period": "December 2026",
     "units": {
-     "NFL": -11.48,
+     "NFL": -12.48,
      "NHL": -10.03,
      "NBA": -9.49,
      "WNBA": 0,
      "Soccer": -17.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 29.24
+     "Multi": 25.99
     },
-    "total": -18.66
+    "total": -22.91
    },
    {
     "period": "November 2026",
@@ -15661,16 +15610,16 @@
    {
     "period": "Grand total",
     "units": {
-     "NFL": -11.03,
+     "NFL": -12.03,
      "NHL": -15.46,
      "NBA": -18.12,
      "WNBA": -1.0,
      "Soccer": 10.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 77.91
+     "Multi": 74.66
     },
-    "total": 42.34
+    "total": 38.09
    }
   ]
  }
