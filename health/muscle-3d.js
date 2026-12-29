@@ -74,7 +74,7 @@
   var GLOW = { stone: 0, recent: 0.03, mid: 0, old: 0 };
   var CSS_COLORS = { stone: "#8A2624", recent: "#CF7F2E", mid: "#C0A880", old: "#9A7570", selected: "#FF4A2E" };
 
-  var S = { mode: "sessions", selected: "chest", recency: true, sub: "exercises", equip: "All", shoulder: false, rotY: 0, rotX: 0 };
+  var S = { mode: "sessions", guideView: "workouts", day: null, ex: null, focus: null, selected: "chest", recency: true, sub: "exercises", equip: "All", shoulder: false, rotY: 0, rotX: 0 };
   var guide = null, guideState = "idle";
   var health = null;
   var recencyMap = {};
@@ -287,7 +287,7 @@
     var tmpV = new THREE.Vector3(), tmpN = new THREE.Vector3();
 
     function placeCallout() {
-      var an = v.anchors[S.selected];
+      var an = v.calloutHide ? null : v.anchors[v.calloutId || S.selected];
       if (!an) { callout.style.display = "none"; return; }
       var w = stage.clientWidth, h = stage.clientHeight, best = null, bs = -9;
       pivot.updateMatrixWorld();
@@ -299,7 +299,7 @@
       });
       if (!best || best.z < 0.25) { callout.style.display = "none"; return; }
       callout.style.display = "";
-      var label = muscleInfo(S.selected).label;
+      var label = v.calloutLabel || muscleInfo(S.selected).label;
       if (cLab.textContent !== label) cLab.textContent = label;
       var lw = cLab.offsetWidth;
       var right = best.x >= w / 2 - 4;
@@ -461,7 +461,7 @@
       var d = down; down = null;
       if (!d.moved) {
         var hit = v.pick(e.clientX, e.clientY);
-        if (hit) selectMuscle(hit, true);
+        if (hit) { if (inWorkouts()) tapWorkoutMuscle(hit); else selectMuscle(hit, true); }
         return;
       }
       S.rotY = pivot.rotation.y; S.rotX = pivot.rotation.x;
@@ -484,6 +484,8 @@
 
   function applyShading() {
     if (!viewer || !viewer.loaded) return;
+    if (inWorkouts()) return applyWorkoutShading();
+    viewer.calloutId = null; viewer.calloutLabel = null; viewer.calloutHide = false;
     IDS.forEach(function (id) {
       var m = viewer.mats[id];
       if (!m) return;
@@ -580,18 +582,29 @@
   }
 
   function guideHTML() {
+    return subSwitchHTML() + '<div class="m3-lib"' + (S.guideView === "library" ? "" : " hidden") + '>' + libraryHTML() + "</div>" +
+      '<div class="m3-wk"' + (S.guideView === "workouts" ? "" : " hidden") + ">" + workoutsHTML() + "</div>";
+  }
+  function subSwitchHTML() {
+    return '<div class="seg m3-submode" role="tablist" aria-label="3D Muscle Guide view">' +
+      '<button role="tab" data-m3subview="workouts" class="' + (S.guideView === "workouts" ? "on" : "") + '" aria-selected="' + (S.guideView === "workouts") + '">My Workouts</button>' +
+      '<button role="tab" data-m3subview="library" class="' + (S.guideView === "library" ? "on" : "") + '" aria-selected="' + (S.guideView === "library") + '">Muscle Library</button>' +
+      "</div>";
+  }
+  function libraryHTML() {
     return '<div class="m3-card">' +
       '<div class="m3-top"><div class="m3-tophint">Drag to rotate · tap a muscle</div>' +
       '<button class="m3-toggle" data-m3recency="1" aria-pressed="' + S.recency + '"><span class="m3-sw"></span>7-Day Recency</button></div>' +
-      '<div class="m3-stage"><div class="m3-views"><button data-m3view="front">Front</button><button data-m3view="back">Back</button><button data-m3view="reset">Reset</button></div><div class="m3-sidetag">Front</div></div>' +
+      '<div class="m3-libstagehost"><div class="m3-stage"><div class="m3-views"><button data-m3view="front">Front</button><button data-m3view="back">Back</button><button data-m3view="reset">Reset</button></div><div class="m3-sidetag">Front</div></div></div>' +
       legendHTML() + pillsHTML() + "</div>" + detailHTML() +
       '<p class="m3-credit">3D body adapted from <a href="https://github.com/robin38n/human-muscle-rig" target="_blank" rel="noopener">human-muscle-rig</a> © 2026 Robin Neubauer, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science licensed under CC Attribution 4.0 International. <a href="models/ATTRIBUTION.txt" target="_blank" rel="noopener">Changes made</a></p>';
   }
 
   function refreshGuideParts() {
     if (!wrap) return;
-    var card = wrap.querySelector(".m3-card");
-    if (!card) return;
+    refreshWorkouts();
+    var card = wrap.querySelector(".m3-lib .m3-card");
+    if (!card) { applyShading(); return; }
     var lg = card.querySelector(".m3-legend"); if (lg) lg.outerHTML = legendHTML();
     var pl = card.querySelector(".m3-pills");
     if (pl) { var sl = pl.scrollLeft; pl.outerHTML = pillsHTML(); card.querySelector(".m3-pills").scrollLeft = sl; }
@@ -626,9 +639,21 @@
     var sh = wrap.querySelector("[data-m3shoulder]"); if (sh) sh.onclick = function () { S.shoulder = !S.shoulder; refreshGuideParts(); };
   }
 
+  function stageHost() {
+    if (!wrap) return null;
+    return S.guideView === "workouts" ? wrap.querySelector(".m3-wkstagehost") : wrap.querySelector(".m3-libstagehost");
+  }
+  function placeStage() {
+    var stage = wrap && wrap.querySelector(".m3-stage");
+    var host = stageHost();
+    if (stage && host && stage.parentNode !== host) host.appendChild(stage);
+    if (viewer && stage) viewer.resize();
+  }
   function mountViewer() {
     var stage = wrap && wrap.querySelector(".m3-stage");
     if (!stage) return;
+    var host = stageHost();
+    if (host && stage.parentNode !== host) host.appendChild(stage);
     if (viewer) { viewer.dispose(); viewer = null; }
     if (!window.THREE) { stage.insertAdjacentHTML("beforeend", '<div class="m3-fallback">3D view could not load.</div>'); return; }
     viewer = createViewer(stage);
@@ -652,6 +677,7 @@
       b.classList.toggle("on", on); b.setAttribute("aria-selected", String(on));
     });
     sessionsNodes.forEach(function (n) { n.hidden = mode !== "sessions"; });
+    tab.querySelectorAll(".m3-v3d").forEach(function (n) { n.hidden = mode !== "sessions"; });
     if (!wrap) return;
     wrap.hidden = mode !== "guide";
     if (mode === "guide") {
@@ -661,10 +687,14 @@
         mountViewer();
         Promise.all([loadHealth().catch(function () { return null; }), loadGuide()]).then(function () {
           computeRecency();
+          buildWorkoutDays();
           refreshGuideParts();
+          if (pendingDay) { var pd = pendingDay; pendingDay = null; openWorkoutDay(pd, false); }
+          else if (inWorkouts()) rotateForWorkout(false);
         });
       } else if (viewer) {
         viewer.resize();
+        if (pendingDay) { var pd2 = pendingDay; pendingDay = null; openWorkoutDay(pd2, false); }
       }
     }
   }
@@ -686,6 +716,7 @@
     viewer = null;
     sw.querySelectorAll("[data-m3mode]").forEach(function (b) { b.onclick = function () { setMode(b.dataset.m3mode); }; });
     if (S.mode === "guide") setMode("guide");
+    injectSessionButtons();
   }
 
   document.addEventListener("click", function (e) {
@@ -695,10 +726,406 @@
     refreshGuideParts();
   });
 
+
+  // ================= My Workouts: per-day logged workouts + per-exercise 3D muscle view =================
+  // Reads data/health.json at runtime, so every nightly update shows up automatically.
+  var workoutDays = [];      // newest first: { date, title, duration, burn, notes, groups: [...] }
+  var pendingDay = null;
+  var DAYS_BUILT = false;
+
+  function inWorkouts() { return S.mode === "guide" && S.guideView === "workouts"; }
+
+  // Cardio / recovery items are listed but never shade muscles.
+  var CARDIO_ITEM = /^(sauna|.*incline walk|.*treadmill.*walk|walk|warm-?up.*walk)$/i;
+  var SPORT_ITEM = /\b(golf|pickleball|tennis|basketball|soccer|run|running|jog|cycling|bike|swim|hike|hiking)\b/i;
+  var RECOVERY_ITEM = /sauna|stretch|foam roll|mobility/i;
+  // Extra exercise -> muscle rules for logged gym movements (checked in addition to Hank's matchKeywords).
+  // Each rule: pattern on the cleaned exercise name, muscles to add, muscles to remove.
+  var EXTRA_RULES = [
+    { re: /\bdb curls?\b|\bdumbbell curls?\b|\bstanding (db |dumbbell )?curls?\b|\bcurls?\b/i, unless: /leg curls?|forearm|wrist|nordic|hamstring/i, add: ["biceps"] },
+    { re: /hammer curls?/i, add: ["biceps", "forearms"] },
+    { re: /forearm/i, add: ["forearms"], remove: ["biceps"] },
+    { re: /leg curls?/i, add: ["hamstrings"], remove: ["biceps"] },
+    { re: /straight[- ]arm pulldown/i, add: ["lats"], remove: ["triceps"] },
+    { re: /reverse crunch|dead ?bugs?|plank|flutter kicks?|heel taps?|knee raises?|leg raises?/i, add: ["abs"] },
+    { re: /heel taps?/i, add: ["obliques"] },
+    { re: /glute bridge|hip thrust/i, add: ["glutes", "hamstrings"] },
+    { re: /romanian deadlift|\brdl\b/i, add: ["hamstrings", "glutes", "lower_back"] },
+    { re: /bulgarian|split squat/i, add: ["quads", "glutes"] },
+    { re: /leg press/i, add: ["quads", "glutes"] },
+    { re: /face pulls?/i, add: ["rear_delts", "mid_back", "traps"] },
+    { re: /lateral raises?/i, add: ["side_delts"] },
+    { re: /shoulder press|overhead press/i, add: ["front_delts", "side_delts", "triceps"] },
+    { re: /triceps extension|overhead extension/i, add: ["triceps"] },
+    { re: /rope pushdowns?|pushdowns?/i, add: ["triceps"] },
+    { re: /neutral[- ]grip (db |dumbbell )?bench|(db |dumbbell |barbell )?bench press/i, add: ["chest", "triceps"] },
+    { re: /slight[- ]incline press|incline (db |dumbbell )?press/i, add: ["chest", "front_delts"] },
+    { re: /pec fly|chest fly/i, add: ["chest"] },
+    { re: /calf raises?|calves/i, add: ["calves"] },
+    { re: /single[- ]arm (db |dumbbell )?row|seated cable row/i, add: ["lats", "mid_back", "biceps"] },
+    { re: /lat pulldown/i, add: ["lats", "biceps"] },
+    // "Neutral-grip DB bench" is a grip style, not forearm work.
+    { re: /grip/i, unless: /forearm|wrist|farmer|hammer|dead hang|carry/i, remove: ["forearms"] }
+  ];
+
+  function isSkippedItem(it) { return /^\s*(skipped|none)\b/i.test(String(it && it.detail || "")); }
+  function itemKind(it) {
+    var name = String(it && it.name || "").trim();
+    if (isSkippedItem(it)) return "skipped";
+    if (RECOVERY_ITEM.test(name)) return "recovery";
+    if (CARDIO_ITEM.test(name) || /^warm-?up\b/i.test(name)) return "cardio";
+    if (SPORT_ITEM.test(name)) return "sport";
+    return "strength";
+  }
+  // Muscles worked by one logged exercise (name only; details, titles and notes are never matched).
+  function exerciseMuscles(it) {
+    var kind = itemKind(it);
+    if (kind === "skipped" || kind === "recovery" || kind === "cardio") return [];
+    var name = cleanText(it.name);
+    var hits = musclesInText(name, false);
+    EXTRA_RULES.forEach(function (r) {
+      if (!r.re.test(name)) return;
+      if (r.unless && r.unless.test(name)) return;
+      (r.add || []).forEach(function (id) { hits[id] = true; });
+      (r.remove || []).forEach(function (id) { delete hits[id]; });
+    });
+    if (kind === "sport" && !Object.keys(hits).length) return [];
+    return IDS.filter(function (id) { return hits[id]; });
+  }
+  function baseExerciseName(name) {
+    return String(name || "").replace(/[,\s]*[-–]?\s*\bset\s*#?\s*\d+\s*$/i, "").replace(/[,\s]+$/, "").trim() || String(name || "");
+  }
+  function setNumber(name) { var m = String(name || "").match(/\bset\s*#?\s*(\d+)\s*$/i); return m ? Number(m[1]) : null; }
+
+  function buildWorkoutDays() {
+    workoutDays = [];
+    DAYS_BUILT = true;
+    if (!health || !Array.isArray(health.days)) return workoutDays;
+    health.days.slice().sort(function (a, b) { return b.date.localeCompare(a.date); }).forEach(function (d) {
+      var w = d.workout;
+      if (!w || w.status !== "done") return;
+      var items = Array.isArray(w.items) ? w.items : [];
+      var groups = [];
+      items.forEach(function (it, idx) {
+        if (!it) return;
+        var base = baseExerciseName(it.name);
+        var last = groups[groups.length - 1];
+        var entry = { name: it.name || "", detail: it.detail == null ? "" : String(it.detail), set: setNumber(it.name), idx: idx };
+        if (last && last.key === base.toLowerCase() && last.kind === itemKind(it)) { last.sets.push(entry); return; }
+        groups.push({ key: base.toLowerCase(), name: base, kind: itemKind(it), sets: [entry], muscles: exerciseMuscles(it), first: it });
+      });
+      var dayMuscles = {};
+      groups.forEach(function (g) { g.muscles.forEach(function (id) { dayMuscles[id] = true; }); });
+      workoutDays.push({
+        date: d.date, title: w.title || "Workout", duration: w.duration || null, burn: w.burn || null,
+        notes: Array.isArray(w.notes) ? w.notes : [], groups: groups,
+        muscles: IDS.filter(function (id) { return dayMuscles[id]; })
+      });
+    });
+    if (!S.day || !workoutDays.some(function (x) { return x.date === S.day; })) { S.day = workoutDays.length ? workoutDays[0].date : null; S.ex = null; }
+    return workoutDays;
+  }
+  function currentDay() {
+    if (!DAYS_BUILT) buildWorkoutDays();
+    for (var i = 0; i < workoutDays.length; i++) if (workoutDays[i].date === S.day) return workoutDays[i];
+    return workoutDays[0] || null;
+  }
+  function dayIndex() { var d = currentDay(); return d ? workoutDays.indexOf(d) : -1; }
+  function fmtMDShort(iso) { var d = parseDate(iso); return MON[d.getMonth()] + " " + d.getDate(); }
+
+  // Which muscles glow right now, and which one gets the pointer label.
+  function workoutHighlight() {
+    var d = currentDay();
+    if (!d) return { ids: [], label: null, anchor: null, ex: null };
+    var g = S.ex != null ? d.groups[S.ex] : null;
+    if (g && S.ex >= d.groups.length) { g = null; S.ex = null; }
+    var ids = g ? g.muscles.slice() : d.muscles.slice();
+    var anchor = null;
+    if (S.focus && ids.indexOf(S.focus) >= 0) anchor = S.focus;
+    else if (ids.length) anchor = pickAnchor(ids);
+    var label = null;
+    if (anchor) label = g ? g.name + " · " + muscleInfo(anchor).label : muscleInfo(anchor).label;
+    return { ids: ids, label: label, anchor: anchor, ex: g, day: d };
+  }
+  // Prefer a primary mover that is clearly on one side, in body order.
+  function pickAnchor(ids) {
+    var side = sideForMuscles(ids);
+    for (var i = 0; i < ids.length; i++) { var s = muscleInfo(ids[i]).side; if (s === side || s === "both") return ids[i]; }
+    return ids[0];
+  }
+  function sideForMuscles(ids) {
+    var f = 0, b = 0;
+    ids.forEach(function (id) { var s = muscleInfo(id).side; if (s === "front") f++; else if (s === "back") b++; });
+    return b > f ? "back" : "front";
+  }
+
+  function applyWorkoutShading() {
+    if (!viewer || !viewer.loaded) return;
+    var hl = workoutHighlight();
+    IDS.forEach(function (id) {
+      var m = viewer.mats[id];
+      if (!m) return;
+      var on = hl.ids.indexOf(id) >= 0;
+      m.color.copy(lin(on ? COLORS.selected : COLORS.stone));
+      m.userData.u.uGlow.value = on ? (id === hl.anchor && hl.ex ? 0.85 : 0.7) : 0;
+      m.userData.u.uGlowCol.value.copy(lin(on ? COLORS.glow : COLORS.stone));
+      m.userData.state = on ? "worked" : "rest";
+    });
+    viewer.calloutId = hl.anchor;
+    viewer.calloutLabel = hl.label;
+    viewer.calloutHide = !hl.anchor;
+    if (hl.anchor) viewer.anchorsFor(hl.anchor);
+    viewer.render();
+  }
+
+  function rotateForWorkout(animate) {
+    if (!viewer) return;
+    var hl = workoutHighlight();
+    if (!hl.ids.length) return;
+    var side = hl.anchor && S.focus ? muscleInfo(hl.anchor).side : sideForMuscles(hl.ids);
+    if (side === "both") side = sideForMuscles(hl.ids);
+    var facing = Math.cos(viewer.anim ? viewer.anim.y1 : viewer.pivot.rotation.y) >= 0 ? "front" : "back";
+    if (facing === side) return;
+    var y = side === "back" ? Math.PI : 0;
+    if (animate === false) { viewer.pivot.rotation.set(0, y, 0); S.rotY = y; S.rotX = 0; viewer.render(); updateSideTag(); }
+    else viewer.animateTo(y, 0);
+  }
+
+  function tapWorkoutMuscle(id) {
+    var hl = workoutHighlight();
+    S.focus = hl.ids.indexOf(id) >= 0 ? id : null;
+    if (!S.focus) return; // tapping a muscle that wasn't worked keeps the current highlight
+    refreshWorkouts();
+    applyShading();
+    var side = muscleInfo(id).side;
+    if (viewer && side !== "both") {
+      var facing = Math.cos(viewer.anim ? viewer.anim.y1 : viewer.pivot.rotation.y) >= 0 ? "front" : "back";
+      if (facing !== side) viewer.animateTo(side === "back" ? Math.PI : 0, 0);
+    }
+    var chip = wrap && wrap.querySelector('.m3-wchip[data-m3wm="' + id + '"]');
+    if (chip && chip.scrollIntoView) chip.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+  }
+
+  function kindLabel(k) { return k === "skipped" ? "Skipped" : k === "cardio" ? "Cardio" : k === "recovery" ? "Recovery" : k === "sport" ? "Sport" : ""; }
+
+  function workoutsHTML() {
+    var d = currentDay();
+    var h = '<div class="m3-card m3-wcard">';
+    if (!DAYS_BUILT) {
+      h += '<div class="m3-daypick m3-loading">Loading your logged workouts…</div>';
+    } else if (!d) {
+      h += '<div class="m3-empty">No workouts logged as done yet.</div>';
+    } else {
+      var i = dayIndex();
+      h += '<div class="m3-daypick">' +
+        '<button class="m3-daynav" data-m3daynav="1" aria-label="Newer workout"' + (i <= 0 ? " disabled" : "") + '>‹</button>' +
+        '<label class="m3-daysel"><span class="sr-only">Workout day</span><select data-m3daysel aria-label="Workout day">' +
+        workoutDays.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === d.date ? " selected" : "") + ">" + esc(fmtMDShort(x.date) + " · " + x.title) + "</option>"; }).join("") +
+        '</select></label>' +
+        '<button class="m3-daynav" data-m3daynav="-1" aria-label="Older workout"' + (i >= workoutDays.length - 1 ? " disabled" : "") + '>›</button>' +
+        "</div>";
+      h += '<div class="m3-daychips" role="listbox" aria-label="Logged workout days">' + workoutDays.map(function (x) {
+        return '<button class="m3-daychip' + (x.date === d.date ? " on" : "") + '" data-m3daychip="' + esc(x.date) + '" role="option" aria-selected="' + (x.date === d.date) + '"><b>' + esc(fmtMDShort(x.date)) + "</b><span>" + esc(x.title) + "</span></button>";
+      }).join("") + "</div>";
+    }
+    h += '<div class="m3-whead">' + workoutHeadHTML() + "</div>";
+    h += '<div class="m3-wkstagehost"></div>';
+    h += '<div class="m3-legend m3-wlegend"><span><i class="m3-selkey" style="background:' + CSS_COLORS.selected + '"></i><span class="m3-wlegendtxt">' + (S.ex != null ? "Worked by this exercise" : "Worked this day") + '</span></span>' +
+      '<span><i style="background:' + CSS_COLORS.stone + '"></i>Not worked</span></div>';
+    h += '<div class="m3-wchips">' + workoutChipsHTML() + "</div>";
+    h += "</div>";
+    h += '<div class="m3-detail m3-wlist">' + workoutListHTML() + "</div>";
+    h += '<p class="m3-credit">3D body adapted from <a href="https://github.com/robin38n/human-muscle-rig" target="_blank" rel="noopener">human-muscle-rig</a> © 2026 Robin Neubauer, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Adapted from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science licensed under CC Attribution 4.0 International. <a href="models/ATTRIBUTION.txt" target="_blank" rel="noopener">Changes made</a></p>';
+    return h;
+  }
+
+  function workoutHeadHTML() {
+    var hl = workoutHighlight();
+    var d = hl.day;
+    if (!d) return "";
+    var n = hl.ids.length;
+    var title = fmtMDShort(d.date) + " · " + d.title;
+    var sub;
+    if (hl.ex) {
+      sub = hl.ex.muscles.length ? esc(hl.ex.name) + " — " + n + " muscle" + (n === 1 ? "" : "s") + " worked" : esc(hl.ex.name) + " — " + (hl.ex.kind === "skipped" ? "skipped, no muscles highlighted" : "no specific muscles highlighted");
+    } else {
+      var onlyOther = d.groups.length && d.groups.every(function (g) { return g.kind !== "strength"; });
+      sub = n ? n + " muscle" + (n === 1 ? "" : "s") + " worked" : (onlyOther ? "sport / cardio day — no specific muscles to highlight" : "no muscles highlighted");
+    }
+    var meta = [];
+    if (d.duration) meta.push(esc(d.duration));
+    if (d.burn && d.burn.low != null) meta.push("Burn ~" + esc(d.burn.low) + "–" + esc(d.burn.high) + " kcal");
+    return '<div class="m3-wtitle">' + esc(fmtShort(d.date)) + '</div><div class="m3-wname">' + esc(d.title) + '</div>' +
+      '<div class="m3-wsub' + (hl.ex ? " ex" : "") + '">' + (hl.ex ? sub : esc(title) + " — " + sub) + "</div>" +
+      (meta.length && !hl.ex ? '<div class="m3-wmeta">' + meta.join(" · ") + "</div>" : "");
+  }
+  function workoutChipsHTML() {
+    var hl = workoutHighlight();
+    if (!hl.day) return "";
+    if (!hl.ids.length) return '<div class="m3-empty">' + (hl.ex ? "This entry doesn’t target specific muscles." : "No muscle work logged for this day.") + "</div>";
+    return hl.ids.map(function (id) {
+      return '<button class="m3-wchip' + (id === hl.anchor ? " on" : "") + '" data-m3wm="' + id + '"><i></i>' + esc(muscleInfo(id).label) + "</button>";
+    }).join("");
+  }
+  function muscleBadges(g) {
+    if (g.kind !== "strength" && g.kind !== "sport") return "";
+    if (!g.muscles.length) return "";
+    return '<div class="m3-wbadges">' + g.muscles.map(function (id) { return '<span class="m3-wbadge">' + esc(muscleInfo(id).label) + "</span>"; }).join("") + "</div>";
+  }
+  function workoutListHTML() {
+    var d = currentDay();
+    if (!d) return DAYS_BUILT ? "" : '<div class="m3-empty">Loading…</div>';
+    var h = '<div class="m3-wlhead"><h3>Logged exercises</h3><span class="m3-count">' + d.groups.length + " entr" + (d.groups.length === 1 ? "y" : "ies") + "</span></div>";
+    h += '<div class="m3-wallrow"><button class="m3-wall' + (S.ex == null ? " on" : "") + '" data-m3wall="1" aria-pressed="' + (S.ex == null) + '">All exercises this day</button><span class="m3-whint">Tap an exercise to see where it worked</span></div>';
+    h += '<div class="m3-witems">' + d.groups.map(function (g, gi) {
+      var multi = g.sets.length > 1;
+      var cls = "m3-witem k-" + g.kind + (S.ex === gi ? " on" : "");
+      var s = '<button class="' + cls + '" data-m3ex="' + gi + '" aria-pressed="' + (S.ex === gi) + '">';
+      s += '<div class="m3-wtop"><span class="m3-wexname">' + esc(g.name) + "</span>";
+      if (multi) s += '<span class="m3-wsets">' + g.sets.length + " sets</span>";
+      var kl = kindLabel(g.kind);
+      if (kl) s += '<span class="m3-wkind ' + g.kind + '">' + kl + "</span>";
+      s += '<span class="m3-wchev" aria-hidden="true">' + (S.ex === gi ? "●" : "›") + "</span></div>";
+      if (multi) {
+        s += '<ul class="m3-wsetlist">' + g.sets.map(function (st, si) {
+          return "<li><b>Set " + (st.set != null ? st.set : si + 1) + "</b> " + esc(st.detail) + "</li>";
+        }).join("") + "</ul>";
+      } else if (g.sets[0].detail) {
+        s += '<div class="m3-wdetail">' + esc(g.sets[0].detail) + "</div>";
+      }
+      s += muscleBadges(g);
+      return s + "</button>";
+    }).join("") + "</div>";
+    if (d.notes.length) h += '<div class="m3-wnotes">' + d.notes.map(function (n) { return "<div>" + esc(n) + "</div>"; }).join("") + "</div>";
+    return h;
+  }
+
+  function refreshWorkouts() {
+    if (!wrap) return;
+    var wk = wrap.querySelector(".m3-wk");
+    if (!wk) return;
+    if (!DAYS_BUILT && health) buildWorkoutDays();
+    var stage = wk.querySelector(".m3-stage");
+    var chipsScroll = wk.querySelector(".m3-daychips"); var sl = chipsScroll ? chipsScroll.scrollLeft : 0;
+    var tmp = document.createElement("div");
+    tmp.innerHTML = workoutsHTML();
+    var fresh = tmp.firstChild;
+    if (stage && stage.parentNode) stage.parentNode.removeChild(stage);
+    wk.innerHTML = "";
+    while (tmp.firstChild) wk.appendChild(tmp.firstChild);
+    if (stage) { var fh = wk.querySelector(".m3-wkstagehost"); if (fh) fh.appendChild(stage); }
+    if (!stage) placeStage();
+    var cs = wk.querySelector(".m3-daychips"); if (cs) cs.scrollLeft = sl;
+    bindWorkouts();
+    if (inWorkouts()) applyShading();
+  }
+
+  function selectDay(date) {
+    if (!workoutDays.some(function (x) { return x.date === date; })) return;
+    S.day = date; S.ex = null; S.focus = null;
+    refreshWorkouts();
+    scrollDayChip();
+    rotateForWorkout(true);
+  }
+  function scrollDayChip() {
+    var c = wrap && wrap.querySelector(".m3-daychip.on");
+    if (c && c.scrollIntoView) c.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+  }
+  function selectExercise(gi) {
+    var d = currentDay();
+    if (!d || !d.groups[gi]) return;
+    S.ex = S.ex === gi ? null : gi;
+    S.focus = null;
+    refreshWorkouts();
+    rotateForWorkout(true);
+  }
+  function bindWorkouts() {
+    if (!wrap) return;
+    wrap.querySelectorAll("[data-m3daynav]").forEach(function (b) { b.onclick = function () {
+      var i = dayIndex() + Number(b.dataset.m3daynav) * -1; // +1 (newer) moves toward index 0
+      if (i >= 0 && i < workoutDays.length) selectDay(workoutDays[i].date);
+    }; });
+    var sel = wrap.querySelector("[data-m3daysel]");
+    if (sel) sel.onchange = function () { selectDay(sel.value); };
+    wrap.querySelectorAll("[data-m3daychip]").forEach(function (b) { b.onclick = function () { selectDay(b.dataset.m3daychip); }; });
+    wrap.querySelectorAll("[data-m3ex]").forEach(function (b) { b.onclick = function () { selectExercise(Number(b.dataset.m3ex)); }; });
+    var all = wrap.querySelector("[data-m3wall]");
+    if (all) all.onclick = function () { if (S.ex != null || S.focus) { S.ex = null; S.focus = null; refreshWorkouts(); rotateForWorkout(true); } };
+    wrap.querySelectorAll("[data-m3wm]").forEach(function (b) { b.onclick = function () { tapWorkoutMuscle(b.dataset.m3wm); }; });
+  }
+
+  function setGuideView(view) {
+    S.guideView = view === "library" ? "library" : "workouts";
+    if (!wrap) return;
+    var lib = wrap.querySelector(".m3-lib"), wk = wrap.querySelector(".m3-wk");
+    if (lib) lib.hidden = S.guideView !== "library";
+    if (wk) wk.hidden = S.guideView !== "workouts";
+    wrap.querySelectorAll("[data-m3subview]").forEach(function (b) {
+      var on = b.dataset.m3subview === S.guideView;
+      b.classList.toggle("on", on); b.setAttribute("aria-selected", String(on));
+    });
+    placeStage();
+    if (inWorkouts()) refreshWorkouts();
+    applyShading();
+    if (inWorkouts()) rotateForWorkout(true);
+  }
+
+  // Open 3D Muscle Guide → My Workouts on a specific logged day (from a Sessions card).
+  function openWorkoutDay(date, scroll) {
+    S.guideView = "workouts";
+    if (DAYS_BUILT) {
+      if (workoutDays.some(function (x) { return x.date === date; })) { S.day = date; S.ex = null; S.focus = null; }
+    } else pendingDay = date;
+    setMode("guide");
+    if (wrap && wrap.firstChild) {
+      setGuideView("workouts");
+      if (DAYS_BUILT) { refreshWorkouts(); scrollDayChip(); rotateForWorkout(true); }
+    }
+    if (scroll !== false) {
+      var sw = document.querySelector("#tab-workout .m3-mode");
+      if (sw) window.scrollTo({ top: Math.max(0, sw.getBoundingClientRect().top + window.scrollY - 8), behavior: "smooth" });
+    }
+  }
+
+  function injectSessionButtons() {
+    var el = document.getElementById("tab-workout");
+    if (!el) return;
+    var add = function () {
+      if (!health) return;
+      var done = {};
+      (health.days || []).forEach(function (d) { if (d.workout && d.workout.status === "done") done[d.date] = true; });
+      el.querySelectorAll(".wkrow[data-date]").forEach(function (row) {
+        var date = row.dataset.date;
+        if (!done[date]) return;
+        var nx = row.nextElementSibling;
+        if (nx && nx.classList.contains("m3-v3d") && nx.dataset.m3v3d === date) return;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "m3-v3d";
+        b.dataset.m3v3d = date;
+        b.hidden = S.mode !== "sessions";
+        b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.6"/><path d="M12 8v7M12 10.5 7.5 8.5M12 10.5l4.5-2M12 15l-3 6M12 15l3 6"/></svg>View on 3D body';
+        b.onclick = function (e) { e.stopPropagation(); openWorkoutDay(date, true); };
+        row.insertAdjacentElement("afterend", b);
+      });
+    };
+    if (health) add(); else loadHealth().then(add).catch(function () {});
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest("[data-m3subview]");
+    if (!t) return;
+    setGuideView(t.dataset.m3subview);
+  });
+
   window.MuscleGuide = {
     onRender: onRender,
     state: S,
     recency: function () { return recencyMap; },
+    workoutDays: function () { if (!DAYS_BUILT) buildWorkoutDays(); return workoutDays; },
+    exerciseMuscles: exerciseMuscles,
+    openWorkoutDay: openWorkoutDay,
+    setGuideView: setGuideView,
     select: selectMuscle,
     setMode: setMode,
     debug: function () { return { viewer: viewer, guideState: guideState, recencyMap: recencyMap }; }
