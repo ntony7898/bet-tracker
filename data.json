@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 5
+   "pending": 6
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 13
+   "pending": 14
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 13
+   "pending": 14
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (5 pending)   |   Tony played: 0-0   |   Net +0.00u (5 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (6 pending)   |   Tony played: 0-0   |   Net +0.00u (6 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -216,11 +216,57 @@
        "text": "Dundee United +2.5 -420"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Soccer",
+     "game": "BRE @ COV 12.30 PM / SUN @ MUN 12.30 PM / CHE @ IPS 1.15 PM AZ",
+     "pick": "Soccer 7-leg EPL lotto (payout 81.60 USD, payout 4.08u, Tony '10 USD' Dec 30 12.22 PM AZ in Sal's chat after the EPL lotto card, +716 FanDuel AZ multiplied price quoted by Sal at 12.14 PM, same-game slip price not confirmed, above the 0.25u lotto limit, legs share games):\n⏳ Brentford @ Coventry Over 1.5 goals -550\n⏳ Coventry over 3.5 corners -210\n⏳ Bruno Fernandes 3+ shots -300\n⏳ Bryan Mbeumo 1+ shot on target -310\n⏳ Sunderland 10+ team shots -195\n⏳ Chelsea @ Ipswich Over 1.5 goals -420\n⏳ Morgan Rogers 1+ shot on target -240",
+     "book": "FanDuel",
+     "odds": "+716",
+     "implied": "12.3%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": "",
+     "title": "Soccer 7-leg EPL lotto",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Brentford @ Coventry Over 1.5 goals -550"
+      },
+      {
+       "mark": "pending",
+       "text": "Coventry over 3.5 corners -210"
+      },
+      {
+       "mark": "pending",
+       "text": "Bruno Fernandes 3+ shots -300"
+      },
+      {
+       "mark": "pending",
+       "text": "Bryan Mbeumo 1+ shot on target -310"
+      },
+      {
+       "mark": "pending",
+       "text": "Sunderland 10+ team shots -195"
+      },
+      {
+       "mark": "pending",
+       "text": "Chelsea @ Ipswich Over 1.5 goals -420"
+      },
+      {
+       "mark": "pending",
+       "text": "Morgan Rogers 1+ shot on target -240"
+      }
+     ]
     }
    ],
-   "day": "0-0 (5 pending)",
+   "day": "0-0 (6 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (5 pending)",
+   "net": "+0.00u (6 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14629,7 +14675,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "5 pending"
+    "pending": "6 pending"
    }
   },
   {
@@ -14730,8 +14776,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 859,
- "version": "bbc25e837b",
+ "ticket_count": 860,
+ "version": "2a2005d9ab",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14798,14 +14844,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 526,
+ "live_ticket_count": 527,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   74,
-   859
+   75,
+   860
   ],
   "m2026-10": [
    14.32,
@@ -14825,8 +14871,8 @@
    -27.91,
    44,
    95,
-   5,
-   144
+   6,
+   145
   ],
   "sLadder": [
    39.19,
@@ -14889,7 +14935,7 @@
    73,
    107,
    0,
-   191
+   192
   ],
   "sWNBA": [
    -1.0,
@@ -14902,8 +14948,8 @@
    33.09,
    319,
    462,
-   74,
-   859
+   75,
+   860
   ]
  },
  "prune_cutoff": "2026-10-30",
