@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 4
+   "pending": 5
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 12
+   "pending": 13
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 12
+   "pending": 13
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (4 pending)   |   Tony played: 0-0   |   Net +0.00u (4 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (5 pending)   |   Tony played: 0-0   |   Net +0.00u (5 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -186,11 +186,41 @@
        "text": "Adrian Kempe 2+ shots on goal -590"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Soccer",
+     "game": "NFO @ NEW 12.30 PM / HEA @ STJ 12.45 PM / CEL @ DUN 12.45 PM AZ",
+     "pick": "Soccer 3-leg parlay (payout 61.50 USD, payout 3.08u, Tony '30 USD' Dec 30 12.06 PM AZ in Sal's chat after the midday soccer parlay card, +105 FanDuel AZ multiplied price quoted by Sal at 12.02 PM, slip price not confirmed, Sal recommended 0.25u near pass, each game now at the 1.5u per-game cap):\n⏳ Harvey Barnes 1+ shots on target -240\n⏳ Hearts @ St Johnstone Over 1.5 goals -600\n⏳ Dundee United +2.5 -420",
+     "book": "FanDuel",
+     "odds": "+105",
+     "implied": "48.8%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": "",
+     "title": "Soccer 3-leg parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Harvey Barnes 1+ shots on target -240"
+      },
+      {
+       "mark": "pending",
+       "text": "Hearts @ St Johnstone Over 1.5 goals -600"
+      },
+      {
+       "mark": "pending",
+       "text": "Dundee United +2.5 -420"
+      }
+     ]
     }
    ],
-   "day": "0-0 (4 pending)",
+   "day": "0-0 (5 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (4 pending)",
+   "net": "+0.00u (5 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14599,7 +14629,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "4 pending"
+    "pending": "5 pending"
    }
   },
   {
@@ -14700,8 +14730,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 858,
- "version": "55c06d9522",
+ "ticket_count": 859,
+ "version": "bbc25e837b",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14768,14 +14798,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 525,
+ "live_ticket_count": 526,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   73,
-   858
+   74,
+   859
   ],
   "m2026-10": [
    14.32,
@@ -14795,8 +14825,8 @@
    -27.91,
    44,
    95,
-   4,
-   143
+   5,
+   144
   ],
   "sLadder": [
    39.19,
@@ -14859,7 +14889,7 @@
    73,
    107,
    0,
-   190
+   191
   ],
   "sWNBA": [
    -1.0,
@@ -14872,8 +14902,8 @@
    33.09,
    319,
    462,
-   73,
-   858
+   74,
+   859
   ]
  },
  "prune_cutoff": "2026-10-30",
