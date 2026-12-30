@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 6
+   "pending": 8
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 14
+   "pending": 16
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 14
+   "pending": 16
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (6 pending)   |   Tony played: 0-0   |   Net +0.00u (6 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (8 pending)   |   Tony played: 0-0   |   Net +0.00u (8 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -101,7 +101,7 @@
      "date": "2026-12-30",
      "sport": "Ladder",
      "game": "EDM @ BOS 5.30 PM / NY @ UTAH 7.00 PM / HOU @ GS 8.00 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 90.98 USD, payout 4.55u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call):\n⏳ Evan Bouchard 1+ Points -280\n⏳ Karl-Anthony Towns 10+ Rebounds -620\n⏳ Kevin Durant 15+ Points -650",
+     "pick": "Max Day 1 Ladder (payout 90.98 USD, payout 4.55u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call, Sal reported 4.39 PM AZ Durant out resting so the Durant leg should void and the Max becomes Bouchard plus Towns at about +58, confirm at grading):\n⏳ Evan Bouchard 1+ Points -280\n⏳ Karl-Anthony Towns 10+ Rebounds -620\n⏳ Kevin Durant 15+ Points -650",
      "book": "FanDuel",
      "odds": "-122",
      "implied": "55.0%",
@@ -262,11 +262,91 @@
        "text": "Morgan Rogers 1+ shot on target -240"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "NBA",
+     "game": "NO @ DET 5.00 PM / BOS @ CHI 6.00 PM / PHI @ PHX 7.00 PM AZ",
+     "pick": "NBA 6-leg +700 parlay (payout 122.40 USD, payout 6.12u, Tony '15 USD on both' Dec 30 4.39 PM AZ in Sal's chat after the 700 parlays card, +716 FanDuel AZ multiplied price quoted by Sal at 4.24 PM, slip price not confirmed, above the 0.25u lotto limit):\n⏳ Zion Williamson 20+ points -205\n⏳ Ausar Thompson 15+ points and rebounds -500\n⏳ Duncan Robinson 3+ threes -188\n⏳ Derrick White 20+ PRA -260\n⏳ Josh Giddey 6+ assists -350\n⏳ Miles Bridges 2+ threes -148",
+     "book": "FanDuel",
+     "odds": "+716",
+     "implied": "12.3%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "NBA 6-leg +700 parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Zion Williamson 20+ points -205"
+      },
+      {
+       "mark": "pending",
+       "text": "Ausar Thompson 15+ points and rebounds -500"
+      },
+      {
+       "mark": "pending",
+       "text": "Duncan Robinson 3+ threes -188"
+      },
+      {
+       "mark": "pending",
+       "text": "Derrick White 20+ PRA -260"
+      },
+      {
+       "mark": "pending",
+       "text": "Josh Giddey 6+ assists -350"
+      },
+      {
+       "mark": "pending",
+       "text": "Miles Bridges 2+ threes -148"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Multi",
+     "game": "NO @ DET 5.00 PM / BUF @ FLA 5.00 PM / BOS @ CHI 6.00 PM AZ",
+     "pick": "Multi 5-leg +700 parlay (payout 126.45 USD, payout 6.32u, Tony '15 USD on both' Dec 30 4.39 PM AZ in Sal's chat after the 700 parlays card, +743 FanDuel AZ multiplied price quoted by Sal at 4.24 PM, slip price not confirmed, above the 0.25u lotto limit):\n⏳ Jeremiah Fears 4+ assists -250\n⏳ Seth Jones 1+ point -160\n⏳ Rasmus Dahlin 1+ point -172\n⏳ Aleksander Barkov 1+ point -205\n⏳ Paul George 25+ PRA -174",
+     "book": "FanDuel",
+     "odds": "+743",
+     "implied": "11.9%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "Multi 5-leg +700 parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Jeremiah Fears 4+ assists -250"
+      },
+      {
+       "mark": "pending",
+       "text": "Seth Jones 1+ point -160"
+      },
+      {
+       "mark": "pending",
+       "text": "Rasmus Dahlin 1+ point -172"
+      },
+      {
+       "mark": "pending",
+       "text": "Aleksander Barkov 1+ point -205"
+      },
+      {
+       "mark": "pending",
+       "text": "Paul George 25+ PRA -174"
+      }
+     ]
     }
    ],
-   "day": "0-0 (6 pending)",
+   "day": "0-0 (8 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (6 pending)",
+   "net": "+0.00u (8 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14675,7 +14755,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "6 pending"
+    "pending": "8 pending"
    }
   },
   {
@@ -14776,8 +14856,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 860,
- "version": "2a2005d9ab",
+ "ticket_count": 862,
+ "version": "e770fd23d4",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14844,14 +14924,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 527,
+ "live_ticket_count": 529,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   75,
-   860
+   77,
+   862
   ],
   "m2026-10": [
    14.32,
@@ -14871,8 +14951,8 @@
    -27.91,
    44,
    95,
-   6,
-   145
+   8,
+   147
   ],
   "sLadder": [
    39.19,
@@ -14893,14 +14973,14 @@
    3,
    10,
    0,
-   14
+   15
   ],
   "sNBA": [
    -18.87,
    77,
    117,
    0,
-   219
+   220
   ],
   "sNCAAF": [
    -0.83,
@@ -14948,8 +15028,8 @@
    33.09,
    319,
    462,
-   75,
-   860
+   77,
+   862
   ]
  },
  "prune_cutoff": "2026-10-30",
