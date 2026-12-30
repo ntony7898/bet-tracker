@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-22.91u",
    "settled": 133,
-   "pending": 0
+   "pending": 6
   },
   {
    "period": "November 2026",
@@ -66,16 +66,210 @@
    "period": "Year 2026",
    "net": "+38.09u",
    "settled": 365,
-   "pending": 8
+   "pending": 14
   },
   {
    "period": "Grand total",
    "net": "+38.09u",
    "settled": 365,
-   "pending": 8
+   "pending": 14
   }
  ],
  "days": [
+  {
+   "banner": "Tuesday, Dec 29   |   Day: 0-0 (6 pending)   |   Tony played: 0-0   |   Net +0.00u (6 pending)   |   Running +38.09u",
+   "label": "Tuesday, Dec 29",
+   "tickets": [
+    {
+     "date": "2026-12-29",
+     "sport": "Ladder",
+     "game": "DAL @ OTT 5.00 PM / MIA @ DAL 6.00 PM / HOU @ LAL 8.30 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 54.59 USD, payout 2.73u, Tony '30 USD on max' Dec 29 8.46 AM AZ in Sal's chat, -122 FanDuel price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Wyatt Johnston 2+ Shots on Goal -405\n⏳ Giannis Antetokounmpo 20+ Points -460\n⏳ Kevin Durant 15+ Points -500",
+     "book": "FanDuel",
+     "odds": "-122",
+     "implied": "55.0%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": "",
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Wyatt Johnston 2+ Shots on Goal -405"
+      },
+      {
+       "mark": "pending",
+       "text": "Giannis Antetokounmpo 20+ Points -460"
+      },
+      {
+       "mark": "pending",
+       "text": "Kevin Durant 15+ Points -500"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "sport": "Soccer",
+     "game": "Blackburn @ Wrexham 11.00 AM AZ",
+     "pick": "Soccer straight (payout 20.00 USD, payout 1.00u, Tony 'I put 10 USD for fun' Dec 29 10.44 AM AZ in Sal's chat, +100 FanDuel price quoted by Sal, Sal verdict Pass, within 2u cap): Kieffer Moore To Score or Assist +100",
+     "book": "FanDuel",
+     "odds": "+100",
+     "implied": "50.0%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.5,
+     "Profit (u)": "",
+     "title": "Soccer straight (payout 20.00 USD, payout 1.00u, Tony 'I put 10 USD for fun' Dec 29 10.44 AM AZ in Sal's chat, +100 FanDuel price quoted by Sal, Sal verdict Pass, within 2u cap): Kieffer Moore To Score or Assist +100",
+     "legs": []
+    },
+    {
+     "date": "2026-12-29",
+     "sport": "Soccer",
+     "game": "Brighton @ Tottenham / Leeds @ Hull 12.30 PM AZ",
+     "pick": "Soccer 2-leg SOA parlay (payout 96.90 USD, payout 4.85u, Tony '15 USD' Dec 29 12.01 PM AZ in Sal's chat, +546 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap):\n⏳ Pascal Gross To Score or Assist +135\n⏳ Mohamed Belloumi To Score or Assist +175",
+     "book": "FanDuel",
+     "odds": "+546",
+     "implied": "15.5%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "Soccer 2-leg SOA parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Pascal Gross To Score or Assist +135"
+      },
+      {
+       "mark": "pending",
+       "text": "Mohamed Belloumi To Score or Assist +175"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "sport": "Soccer",
+     "game": "Man City @ Everton 1.15 PM AZ",
+     "pick": "Soccer straight (payout 28.04 USD, payout 1.40u, Tony 'took Haaland for goal -115' and '15 USD' Dec 29 1.39 PM AZ in Sal's chat, missed Moylan leg so straight only, within 2u cap):\n⏳ Erling Haaland Anytime Goalscorer -115",
+     "book": "FanDuel",
+     "odds": "-115",
+     "implied": "53.5%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "Soccer straight",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Erling Haaland Anytime Goalscorer -115"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "sport": "NBA",
+     "game": "ORL @ CHA / LAC @ IND / MIL @ OKC / SA @ MEM / BKN @ POR / PHI @ SAC / HOU @ LAL AZ",
+     "pick": "NBA 7-leg lotto parlay (payout 134.40 USD, payout 6.72u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +796 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares HOU @ LAL with Max Day 1 and SA @ MEM with Multi parlay):\n⏳ Desmond Bane 3+ Threes -235\n⏳ Pascal Siakam 20+ Points -205\n⏳ Tyler Herro 2+ Threes -400\n⏳ Stephon Castle 15+ Points -186\n⏳ Julius Randle 20+ Pts+Ast -425\n⏳ Darius Acuff Jr. 2+ Threes -350\n⏳ Alperen Sengun 25+ Pts+Ast -260",
+     "book": "FanDuel",
+     "odds": "+796",
+     "implied": "11.2%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "NBA 7-leg lotto parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Desmond Bane 3+ Threes -235"
+      },
+      {
+       "mark": "pending",
+       "text": "Pascal Siakam 20+ Points -205"
+      },
+      {
+       "mark": "pending",
+       "text": "Tyler Herro 2+ Threes -400"
+      },
+      {
+       "mark": "pending",
+       "text": "Stephon Castle 15+ Points -186"
+      },
+      {
+       "mark": "pending",
+       "text": "Julius Randle 20+ Pts+Ast -425"
+      },
+      {
+       "mark": "pending",
+       "text": "Darius Acuff Jr. 2+ Threes -350"
+      },
+      {
+       "mark": "pending",
+       "text": "Alperen Sengun 25+ Pts+Ast -260"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "sport": "Multi",
+     "game": "CBJ @ MTL / MIA @ DAL / SA @ MEM / STL @ COL / NJ @ UTA / TOR @ ANA AZ",
+     "pick": "Multi 6-leg lotto parlay (payout 141.60 USD, payout 7.08u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +844 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares MIA @ DAL with Max Day 1 and SA @ MEM with NBA parlay):\n⏳ Zach Werenski 3+ Shots on Goal -176\n⏳ Bam Adebayo 25+ Pts+Reb -184\n⏳ Cedric Coward 2+ Threes -265\n⏳ Cale Makar 2+ Shots on Goal -490\n⏳ Jack Hughes 3+ Shots on Goal -178\n⏳ Auston Matthews 3+ Shots on Goal -198",
+     "book": "FanDuel",
+     "odds": "+844",
+     "implied": "10.6%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "Multi 6-leg lotto parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Zach Werenski 3+ Shots on Goal -176"
+      },
+      {
+       "mark": "pending",
+       "text": "Bam Adebayo 25+ Pts+Reb -184"
+      },
+      {
+       "mark": "pending",
+       "text": "Cedric Coward 2+ Threes -265"
+      },
+      {
+       "mark": "pending",
+       "text": "Cale Makar 2+ Shots on Goal -490"
+      },
+      {
+       "mark": "pending",
+       "text": "Jack Hughes 3+ Shots on Goal -178"
+      },
+      {
+       "mark": "pending",
+       "text": "Auston Matthews 3+ Shots on Goal -198"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (6 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (6 pending)",
+   "running": "+38.09u",
+   "date": "2026-12-29"
+  },
   {
    "banner": "Monday, Dec 28   |   Day: 0-4   |   Tony played: 0-4   |   Net -4.25u   |   Running +38.09u",
    "label": "Monday, Dec 28",
@@ -14248,526 +14442,10 @@
    "date": "2026-10-29"
   },
   {
+   "date": "2026-10-28",
    "banner": "Wednesday, Oct 28   |   Day: 13-12   |   Tony played: 5-6   |   Net +15.60u   |   Running +15.60u",
-   "label": "Wednesday, Oct 28",
-   "tickets": [
-    {
-     "date": "2026-10-28",
-     "sport": "Multi",
-     "game": "PHI@IND / WSH@CLE / CGY@EDM",
-     "pick": "LADDER (3-leg):\n✅ Tyrese Maxey 20+ pts -310 (PHI@IND)\n✅ Trae Young 8+ ast -320 (WSH@CLE)\n✅ Connor McDavid 1+ pts -650 (CGY@EDM)",
-     "book": "FD",
-     "odds": "+99",
-     "implied": "50.3%",
-     "est": "59%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 5,
-     "Profit (u)": 4.95,
-     "title": "LADDER",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Tyrese Maxey 20+ pts -310 (PHI@IND)"
-      },
-      {
-       "mark": "hit",
-       "text": "Trae Young 8+ ast -320 (WSH@CLE)"
-      },
-      {
-       "mark": "hit",
-       "text": "Connor McDavid 1+ pts -650 (CGY@EDM)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "GS @ MIN",
-     "pick": "GS +3.5",
-     "book": "FD",
-     "odds": "-106",
-     "implied": "51.5%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "GS +3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "DEN @ NO",
-     "pick": "DEN -4.5",
-     "book": "FD",
-     "odds": "-118",
-     "implied": "54.1%",
-     "est": "57%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "DEN -4.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NHL",
-     "game": "CGY @ EDM",
-     "pick": "EDM ML",
-     "book": "FD",
-     "odds": "-182",
-     "implied": "64.5%",
-     "est": "67%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "EDM ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "MLB",
-     "game": "MIL @ TB",
-     "pick": "MIL ML (WS Game 5)",
-     "book": "FD",
-     "odds": "-156",
-     "implied": "60.9%",
-     "est": "62%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MIL ML (WS Game 5)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NHL",
-     "game": "CGY @ EDM",
-     "pick": "Connor McDavid 2+ pts",
-     "book": "FD",
-     "odds": "-130",
-     "implied": "56.5%",
-     "est": "65%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Connor McDavid 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "PHI @ IND",
-     "pick": "Tyrese Maxey o24.5 pts",
-     "book": "FD",
-     "odds": "+104",
-     "implied": "49.0%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tyrese Maxey o24.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "LAL @ LAC",
-     "pick": "Austin Reaves o22.5 pts",
-     "book": "FD",
-     "odds": "-125",
-     "implied": "55.6%",
-     "est": "60%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Austin Reaves o22.5 pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "WSH @ CLE",
-     "pick": "Trae Young o9.5 ast",
-     "book": "FD",
-     "odds": "-122",
-     "implied": "55.0%",
-     "est": "58%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Trae Young o9.5 ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NHL",
-     "game": "NJ @ COL",
-     "pick": "Sleeper: Nathan MacKinnon 2+ pts",
-     "book": "FD",
-     "odds": "+148",
-     "implied": "40.3%",
-     "est": "47%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Nathan MacKinnon 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "NBA",
-     "game": "GS @ MIN / DEN @ NO / MIA @ ATL",
-     "pick": "NBA LOTTO 3-leg:\n✅ Stephen Curry 30+ pts +210 (GS@MIN)\n❌ Nikola Jokic 30+ pts +164 (DEN@NO)\n❌ Giannis Antetokounmpo 35+ pts +182 (MIA@ATL)",
-     "book": "FD",
-     "odds": "+2208",
-     "implied": "4.3%",
-     "est": "2.8%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "NBA LOTTO 3-leg:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Stephen Curry 30+ pts +210 (GS@MIN)"
-      },
-      {
-       "mark": "miss",
-       "text": "Nikola Jokic 30+ pts +164 (DEN@NO)"
-      },
-      {
-       "mark": "miss",
-       "text": "Giannis Antetokounmpo 35+ pts +182 (MIA@ATL)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Man City v Brighton (Carabao)",
-     "pick": "Man City ML (90 min) -115 [DK via ESPN]",
-     "book": "DK",
-     "odds": "-115",
-     "implied": "53.5%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Man City ML (90 min) -115 [DK via ESPN]",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Fulham v Crystal Palace (Carabao)",
-     "pick": "Fulham ML (90 min) -150 [DK via ESPN]",
-     "book": "DK",
-     "odds": "-150",
-     "implied": "60.0%",
-     "est": "60%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Fulham ML (90 min) -150 [DK via ESPN]",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Venezia v Inter (Serie A)",
-     "pick": "Under 3.5 goals -120 [DK via ESPN]",
-     "book": "DK",
-     "odds": "-120",
-     "implied": "54.5%",
-     "est": "58%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Under 3.5 goals -120 [DK via ESPN]",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Man City v Brighton (Carabao)",
-     "pick": "Sleeper: Phil Foden anytime goal +185 (stale price; starts)",
-     "book": "DK",
-     "odds": "+185",
-     "implied": "35.1%",
-     "est": "36%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Phil Foden anytime goal +185 (stale price; starts)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Fulham v Crystal Palace (Carabao)",
-     "pick": "Sleeper: Eddie Nketiah anytime goal +210 (stale price; starts)",
-     "book": "DK",
-     "odds": "+210",
-     "implied": "32.3%",
-     "est": "32%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Sleeper: Eddie Nketiah anytime goal +210 (stale price; starts)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Sunderland v Brentford (Carabao)",
-     "pick": "SOA: Igor Thiago score or assist (AGS +125 DK stale; price to check)",
-     "book": "DK",
-     "odds": "+125",
-     "implied": "44.4%",
-     "est": "46%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOA: Igor Thiago score or assist (AGS +125 DK stale; price to check)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Liverpool v Chelsea (Carabao)",
-     "pick": "SOA: Cody Gakpo score or assist (AGS +240 DK stale; price to check)",
-     "book": "DK",
-     "odds": "+240",
-     "implied": "29.4%",
-     "est": "32%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOA: Cody Gakpo score or assist (AGS +240 DK stale; price to check)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Man City v Brighton (Carabao)",
-     "pick": "SOA: Phil Foden score or assist (AGS +235 DK stale; price to check)",
-     "book": "DK",
-     "odds": "+235",
-     "implied": "29.9%",
-     "est": "33%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOA: Phil Foden score or assist (AGS +235 DK stale; price to check)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Fulham v Crystal Palace (Carabao)",
-     "pick": "SOA: Oscar Bobb score or assist (AGS +260 DK stale; price to check)",
-     "book": "DK",
-     "odds": "+260",
-     "implied": "27.8%",
-     "est": "28%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOA: Oscar Bobb score or assist (AGS +260 DK stale; price to check)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Bournemouth v Aston Villa (Carabao)",
-     "pick": "SOA: Marcus Tavernier score or assist (AGS +190 DK stale; price to check)",
-     "book": "DK",
-     "odds": "+190",
-     "implied": "34.5%",
-     "est": "33%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOA: Marcus Tavernier score or assist (AGS +190 DK stale; price to check)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "Carabao Cup x5 (MCI/FUL/BRE/BOU-AVL/LIV-CHE)",
-     "pick": "SOCCER PARLAY 5-leg (slip +511):\n✅ Man City to qualify -194\n❌ Fulham to qualify -260\n❌ Brentford to qualify -310\n✅ Bournemouth-Villa u3.5 -194\n✅ Liverpool-Chelsea u3.5 -220",
-     "book": "FD",
-     "odds": "+511",
-     "implied": "16.4%",
-     "est": "15%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "SOCCER PARLAY 5-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Man City to qualify -194"
-      },
-      {
-       "mark": "miss",
-       "text": "Fulham to qualify -260"
-      },
-      {
-       "mark": "miss",
-       "text": "Brentford to qualify -310"
-      },
-      {
-       "mark": "hit",
-       "text": "Bournemouth-Villa u3.5 -194"
-      },
-      {
-       "mark": "hit",
-       "text": "Liverpool-Chelsea u3.5 -220"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "MLS x4 (CLT-MTL/TOR-DC/NYC-ATL/MIA-CIN)",
-     "pick": "MLS SOA PARLAY 4-leg (slip +1165):\n✅ Allan Saint-Maximin SOA -135\n✅ Josh Sargent SOA -135\n✅ Breel Embolo SOA +140\n- Riqueme Fillipi SOA -135 (replaced Berterame)",
-     "book": "FD",
-     "odds": "+1165",
-     "implied": "7.9%",
-     "est": "9%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 11.65,
-     "title": "MLS SOA PARLAY 4-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Allan Saint-Maximin SOA -135"
-      },
-      {
-       "mark": "hit",
-       "text": "Josh Sargent SOA -135"
-      },
-      {
-       "mark": "hit",
-       "text": "Breel Embolo SOA +140"
-      },
-      {
-       "mark": "none",
-       "text": "Riqueme Fillipi SOA -135 (replaced Berterame)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "SD@VAN / HOU@SEA (MLS)",
-     "pick": "MLS PARLAY 2-leg (slip +185):\n✅ SD@VAN over 3.5 goals -140\n❌ Seattle ML -150 (3-way)",
-     "book": "FD",
-     "odds": "+185",
-     "implied": "35.1%",
-     "est": "35%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "MLS PARLAY 2-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "SD@VAN over 3.5 goals -140"
-      },
-      {
-       "mark": "miss",
-       "text": "Seattle ML -150 (3-way)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "sport": "Soccer",
-     "game": "SJ-COL / SEA-HOU / VAN-SD (MLS)",
-     "pick": "MLS SOA PARLAY 3-leg (slip +615):\n❌ Preston Judd SOA -110\n❌ Dejan Joveljic SOA -150\n❌ Cedric Bakambu SOA +125",
-     "book": "FD",
-     "odds": "+615",
-     "implied": "12.2%",
-     "est": "13%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "MLS SOA PARLAY 3-leg",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Preston Judd SOA -110"
-      },
-      {
-       "mark": "miss",
-       "text": "Dejan Joveljic SOA -150"
-      },
-      {
-       "mark": "miss",
-       "text": "Cedric Bakambu SOA +125"
-      }
-     ]
-    }
-   ],
-   "day": "13-12",
-   "tony_played": "5-6",
-   "net": "+15.60u",
-   "running": "+15.60u",
-   "date": "2026-10-28"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-27",
@@ -15283,7 +14961,7 @@
    ],
    "units": {
     "net": "-22.91u",
-    "pending": ""
+    "pending": "6 pending"
    }
   },
   {
@@ -15384,32 +15062,32 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 848,
- "version": "28aa0414d7",
+ "ticket_count": 854,
+ "version": "97cc565220",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
-   "W": 7,
+   "W": 8,
    "L": 9,
    "v": 1,
-   "n": 17,
+   "n": 18,
    "h": 0
   },
   "NHL": {
    "u": 0.0,
-   "W": 25,
-   "L": 22,
+   "W": 27,
+   "L": 23,
    "v": 2,
-   "n": 49,
+   "n": 52,
    "h": 0
   },
   "Soccer": {
-   "u": 0.0,
-   "W": 38,
-   "L": 37,
+   "u": 10.65,
+   "W": 44,
+   "L": 45,
    "v": 1,
-   "n": 76,
-   "h": 0
+   "n": 90,
+   "h": 1
   },
   "NFL": {
    "u": 0.0,
@@ -15429,29 +15107,29 @@
   },
   "NBA": {
    "u": 0.0,
-   "W": 40,
-   "L": 51,
+   "W": 43,
+   "L": 54,
    "v": 0,
-   "n": 91,
+   "n": 97,
    "h": 0
   },
   "Ladder": {
-   "u": 0.0,
-   "W": 3,
+   "u": 4.95,
+   "W": 4,
    "L": 1,
    "v": 0,
-   "n": 4,
-   "h": 0
+   "n": 5,
+   "h": 1
   }
  },
- "live_ticket_count": 558,
+ "live_ticket_count": 539,
  "totals": {
   "grand": [
    38.09,
    319,
    456,
-   69,
-   848
+   75,
+   854
   ],
   "m2026-10": [
    14.32,
@@ -15471,15 +15149,15 @@
    -22.91,
    44,
    89,
-   0,
-   133
+   6,
+   139
   ],
   "sLadder": [
    40.69,
    34,
    26,
    0,
-   61
+   62
   ],
   "sMLB": [
    0.0,
@@ -15493,14 +15171,14 @@
    3,
    9,
    0,
-   12
+   13
   ],
   "sNBA": [
    -18.12,
    77,
    116,
    0,
-   218
+   219
   ],
   "sNCAAF": [
    -0.83,
@@ -15535,7 +15213,7 @@
    73,
    104,
    0,
-   186
+   189
   ],
   "sWNBA": [
    -1.0,
@@ -15548,11 +15226,11 @@
    38.09,
    319,
    456,
-   69,
-   848
+   75,
+   854
   ]
  },
- "prune_cutoff": "2026-10-28",
+ "prune_cutoff": "2026-10-29",
  "units_by_sport": {
   "sports": [
    "NFL",
