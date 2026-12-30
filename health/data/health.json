@@ -2946,23 +2946,107 @@
   },
   {
    "date": "2026-12-29",
-   "meals": [],
+   "meals": [
+    {
+     "slot": "Breakfast",
+     "time": null,
+     "name": "Small chorizo, potato, egg and cheese breakfast burrito",
+     "kcal": 650,
+     "protein_g": 26,
+     "carbs_g": 50,
+     "fat_g": 38,
+     "sodium_mg": null,
+     "fiber_g": 4.8,
+     "sugar_g": 5.4,
+     "potassium_mg": null,
+     "approx": true,
+     "note": "Smaller size assumed",
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Lunch",
+     "time": null,
+     "name": "1 full glass container of turkey lentil soup with Greek yogurt topping",
+     "kcal": 520,
+     "protein_g": 53.5,
+     "carbs_g": 58.5,
+     "fat_g": 10,
+     "sodium_mg": null,
+     "fiber_g": 8.4,
+     "sugar_g": 12.7,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Protein drink",
+     "time": null,
+     "name": "Usual mix (1 scoop Equip Prime Protein + 1 scoop N2S BCAA + 2 scoops Kre-Alkalyn creatine in water)",
+     "kcal": 110,
+     "protein_g": 20,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "sodium_mg": null,
+     "fiber_g": 1,
+     "sugar_g": 0,
+     "potassium_mg": null,
+     "approx": false,
+     "fiber_approx": true,
+     "sugar_approx": true
+    },
+    {
+     "slot": "Dinner",
+     "time": null,
+     "name": "Homemade penne with tomato, cottage cheese, and leftover 97/3 beef and onions sauce, 1/3 of the batch",
+     "kcal": 412,
+     "protein_g": 28.4,
+     "carbs_g": 61.5,
+     "fat_g": 5.1,
+     "sodium_mg": null,
+     "fiber_g": 7.3,
+     "sugar_g": 11.4,
+     "potassium_mg": null,
+     "approx": true,
+     "fiber_approx": true,
+     "sugar_approx": true
+    }
+   ],
    "totals": {
-    "kcal": null,
-    "protein_g": null,
-    "carbs_g": null,
-    "fat_g": null,
-    "sodium_mg": null,
-    "sodium_note": null,
-    "potassium_mg": null,
-    "potassium_note": null,
-    "fiber_g": null,
-    "sugar_g": null,
-    "approx": false,
-    "status": "partial",
-    "note": "Food not logged yet (Hal's nightly report pending)."
+    "kcal": 1692,
+    "protein_g": 127.9,
+    "carbs_g": 170,
+    "fat_g": 55.1,
+    "sodium_mg": 4410,
+    "sodium_note": "about",
+    "potassium_mg": 3373,
+    "potassium_note": "about",
+    "fiber_g": 21.5,
+    "sugar_g": 29.5,
+    "fiber_approx": true,
+    "sugar_approx": true,
+    "approx": true,
+    "status": "complete",
+    "note": "About 58 under the flexible winter target of about 1,750 kcal. Hal's net (food minus Hank's burn of about 350): about 1,342 kcal (range about 1,307–1,377 kcal)."
    },
-   "supplements": [],
+   "supplements": [
+    {
+     "name": "BoySea Shilajit 8-in-1 (1)",
+     "detail": "0 kcal, fiber 0 g, sugar 0 g",
+     "status": "taken"
+    },
+    {
+     "name": "BoySea Sea Moss (2)",
+     "detail": "0 kcal, fiber 0 g, sugar 0 g",
+     "status": "taken"
+    },
+    {
+     "name": "Magnesium",
+     "detail": null,
+     "status": "not confirmed"
+    }
+   ],
    "weight": null,
    "workout": {
     "status": "done",
@@ -2985,8 +3069,16 @@
      "Confirmed from Strava: https://www.strava.com/activities/21516528205"
     ]
    },
-   "notes": [],
+   "notes": [
+    "Totals are approximate, mostly high-end estimates.",
+    "Supplements taken: BoySea Shilajit 8-in-1 (1 capsule) and Sea Moss (2 capsules), 0 kcal.",
+    "Magnesium not confirmed.",
+    "Potassium about 3,373 mg of the 3,400 mg reference (approximate).",
+    "The other 2 penne containers were saved as leftovers and are not counted.",
+    "No weight recorded for this day."
+   ],
    "sources": [
+    "Hal",
     "Hank"
    ]
   }
