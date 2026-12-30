@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "319-456-1",
+   "319-462-1",
    "52-88",
    "52-72",
    "11-10",
    "12-17",
-   "77-117-1",
-   "115-152"
+   "77-118-1",
+   "115-157"
   ],
   [
    "Favorites",
@@ -34,21 +34,21 @@
   ],
   [
    "Tony played",
-   "162-290-1",
+   "162-296-1",
    "25-64",
    "18-37",
    "0-0",
    "9-13",
-   "23-61-1",
-   "87-115"
+   "23-62-1",
+   "87-120"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-22.91u",
-   "settled": 133,
-   "pending": 6
+   "net": "-27.91u",
+   "settled": 139,
+   "pending": 0
   },
   {
    "period": "November 2026",
@@ -64,48 +64,48 @@
   },
   {
    "period": "Year 2026",
-   "net": "+38.09u",
-   "settled": 365,
-   "pending": 14
+   "net": "+33.09u",
+   "settled": 371,
+   "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+38.09u",
-   "settled": 365,
-   "pending": 14
+   "net": "+33.09u",
+   "settled": 371,
+   "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Tuesday, Dec 29   |   Day: 0-0 (6 pending)   |   Tony played: 0-0   |   Net +0.00u (6 pending)   |   Running +38.09u",
+   "banner": "Tuesday, Dec 29   |   Day: 0-6   |   Tony played: 0-6   |   Net -5.00u   |   Running +33.09u",
    "label": "Tuesday, Dec 29",
    "tickets": [
     {
      "date": "2026-12-29",
      "sport": "Ladder",
      "game": "DAL @ OTT 5.00 PM / MIA @ DAL 6.00 PM / HOU @ LAL 8.30 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 54.59 USD, payout 2.73u, Tony '30 USD on max' Dec 29 8.46 AM AZ in Sal's chat, -122 FanDuel price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n⏳ Wyatt Johnston 2+ Shots on Goal -405\n⏳ Giannis Antetokounmpo 20+ Points -460\n⏳ Kevin Durant 15+ Points -500",
+     "pick": "Max Day 1 Ladder (payout 54.59 USD, payout 2.73u, Tony '30 USD on max' Dec 29 8.46 AM AZ in Sal's chat, -122 FanDuel price quoted by Sal, ladder stake is Tony's call and exempt from 2u cap):\n✅ Wyatt Johnston 2+ Shots on Goal -405\n❌ Giannis Antetokounmpo 20+ Points -460\n✅ Kevin Durant 15+ Points -500",
      "book": "FanDuel",
      "odds": "-122",
      "implied": "55.0%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 1.5,
-     "Profit (u)": "",
+     "Profit (u)": -1.5,
      "title": "Max Day 1 Ladder",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Wyatt Johnston 2+ Shots on Goal -405"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Giannis Antetokounmpo 20+ Points -460"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Kevin Durant 15+ Points -500"
       }
      ]
@@ -119,11 +119,11 @@
      "odds": "+100",
      "implied": "50.0%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 0.5,
-     "Profit (u)": "",
+     "Profit (u)": -0.5,
      "title": "Soccer straight (payout 20.00 USD, payout 1.00u, Tony 'I put 10 USD for fun' Dec 29 10.44 AM AZ in Sal's chat, +100 FanDuel price quoted by Sal, Sal verdict Pass, within 2u cap): Kieffer Moore To Score or Assist +100",
      "legs": []
     },
@@ -131,24 +131,24 @@
      "date": "2026-12-29",
      "sport": "Soccer",
      "game": "Brighton @ Tottenham / Leeds @ Hull 12.30 PM AZ",
-     "pick": "Soccer 2-leg SOA parlay (payout 96.90 USD, payout 4.85u, Tony '15 USD' Dec 29 12.01 PM AZ in Sal's chat, +546 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap):\n⏳ Pascal Gross To Score or Assist +135\n⏳ Mohamed Belloumi To Score or Assist +175",
+     "pick": "Soccer 2-leg SOA parlay (payout 96.90 USD, payout 4.85u, Tony '15 USD' Dec 29 12.01 PM AZ in Sal's chat, +546 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap):\n✅ Pascal Gross To Score or Assist +135\n❌ Mohamed Belloumi To Score or Assist +175",
      "book": "FanDuel",
      "odds": "+546",
      "implied": "15.5%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 0.75,
-     "Profit (u)": "",
+     "Profit (u)": -0.75,
      "title": "Soccer 2-leg SOA parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Pascal Gross To Score or Assist +135"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Mohamed Belloumi To Score or Assist +175"
       }
      ]
@@ -157,20 +157,20 @@
      "date": "2026-12-29",
      "sport": "Soccer",
      "game": "Man City @ Everton 1.15 PM AZ",
-     "pick": "Soccer straight (payout 28.04 USD, payout 1.40u, Tony 'took Haaland for goal -115' and '15 USD' Dec 29 1.39 PM AZ in Sal's chat, missed Moylan leg so straight only, within 2u cap):\n⏳ Erling Haaland Anytime Goalscorer -115",
+     "pick": "Soccer straight (payout 28.04 USD, payout 1.40u, Tony 'took Haaland for goal -115' and '15 USD' Dec 29 1.39 PM AZ in Sal's chat, missed Moylan leg so straight only, within 2u cap):\n- Erling Haaland Anytime Goalscorer -115",
      "book": "FanDuel",
      "odds": "-115",
      "implied": "53.5%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 0.75,
-     "Profit (u)": "",
+     "Profit (u)": -0.75,
      "title": "Soccer straight",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "none",
        "text": "Erling Haaland Anytime Goalscorer -115"
       }
      ]
@@ -179,44 +179,44 @@
      "date": "2026-12-29",
      "sport": "NBA",
      "game": "ORL @ CHA / LAC @ IND / MIL @ OKC / SA @ MEM / BKN @ POR / PHI @ SAC / HOU @ LAL AZ",
-     "pick": "NBA 7-leg lotto parlay (payout 134.40 USD, payout 6.72u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +796 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares HOU @ LAL with Max Day 1 and SA @ MEM with Multi parlay):\n⏳ Desmond Bane 3+ Threes -235\n⏳ Pascal Siakam 20+ Points -205\n⏳ Tyler Herro 2+ Threes -400\n⏳ Stephon Castle 15+ Points -186\n⏳ Julius Randle 20+ Pts+Ast -425\n⏳ Darius Acuff Jr. 2+ Threes -350\n⏳ Alperen Sengun 25+ Pts+Ast -260",
+     "pick": "NBA 7-leg lotto parlay (payout 134.40 USD, payout 6.72u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +796 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares HOU @ LAL with Max Day 1 and SA @ MEM with Multi parlay):\n❌ Desmond Bane 3+ Threes -235\n✅ Pascal Siakam 20+ Points -205\n✅ Tyler Herro 2+ Threes -400\n✅ Stephon Castle 15+ Points -186\n✅ Julius Randle 20+ Pts+Ast -425\n✅ Darius Acuff Jr. 2+ Threes -350\n✅ Alperen Sengun 25+ Pts+Ast -260",
      "book": "FanDuel",
      "odds": "+796",
      "implied": "11.2%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 0.75,
-     "Profit (u)": "",
+     "Profit (u)": -0.75,
      "title": "NBA 7-leg lotto parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Desmond Bane 3+ Threes -235"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Pascal Siakam 20+ Points -205"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Tyler Herro 2+ Threes -400"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Stephon Castle 15+ Points -186"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Julius Randle 20+ Pts+Ast -425"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Darius Acuff Jr. 2+ Threes -350"
       },
       {
-       "mark": "pending",
+       "mark": "hit",
        "text": "Alperen Sengun 25+ Pts+Ast -260"
       }
      ]
@@ -225,49 +225,49 @@
      "date": "2026-12-29",
      "sport": "Multi",
      "game": "CBJ @ MTL / MIA @ DAL / SA @ MEM / STL @ COL / NJ @ UTA / TOR @ ANA AZ",
-     "pick": "Multi 6-leg lotto parlay (payout 141.60 USD, payout 7.08u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +844 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares MIA @ DAL with Max Day 1 and SA @ MEM with NBA parlay):\n⏳ Zach Werenski 3+ Shots on Goal -176\n⏳ Bam Adebayo 25+ Pts+Reb -184\n⏳ Cedric Coward 2+ Threes -265\n⏳ Cale Makar 2+ Shots on Goal -490\n⏳ Jack Hughes 3+ Shots on Goal -178\n⏳ Auston Matthews 3+ Shots on Goal -198",
+     "pick": "Multi 6-leg lotto parlay (payout 141.60 USD, payout 7.08u, Tony '15 USD on both parlays' Dec 29 4.32 PM AZ in Sal's chat, +844 FanDuel multiplied price quoted by Sal, actual slip price not given, within 2u cap, shares MIA @ DAL with Max Day 1 and SA @ MEM with NBA parlay):\n❌ Zach Werenski 3+ Shots on Goal -176\n❌ Bam Adebayo 25+ Pts+Reb -184\n❌ Cedric Coward 2+ Threes -265\n❌ Cale Makar 2+ Shots on Goal -490\n❌ Jack Hughes 3+ Shots on Goal -178\n❌ Auston Matthews 3+ Shots on Goal -198",
      "book": "FanDuel",
      "odds": "+844",
      "implied": "10.6%",
      "est": "",
-     "result": "",
+     "result": "L",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 0.75,
-     "Profit (u)": "",
+     "Profit (u)": -0.75,
      "title": "Multi 6-leg lotto parlay",
      "legs": [
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Zach Werenski 3+ Shots on Goal -176"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Bam Adebayo 25+ Pts+Reb -184"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Cedric Coward 2+ Threes -265"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Cale Makar 2+ Shots on Goal -490"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Jack Hughes 3+ Shots on Goal -178"
       },
       {
-       "mark": "pending",
+       "mark": "miss",
        "text": "Auston Matthews 3+ Shots on Goal -198"
       }
      ]
     }
    ],
-   "day": "0-0 (6 pending)",
-   "tony_played": "0-0",
-   "net": "+0.00u (6 pending)",
-   "running": "+38.09u",
+   "day": "0-6",
+   "tony_played": "0-6",
+   "net": "-5.00u",
+   "running": "+33.09u",
    "date": "2026-12-29"
   },
   {
@@ -14930,13 +14930,13 @@
    "rows": [
     [
      "All picks",
-     "44-89",
+     "44-95",
      "7-15",
      "5-14",
      "0-0",
      "1-0",
-     "10-24",
-     "21-36"
+     "10-25",
+     "21-41"
     ],
     [
      "Favorites",
@@ -14950,18 +14950,18 @@
     ],
     [
      "Tony played",
-     "44-89",
+     "44-95",
      "7-15",
      "5-14",
      "0-0",
      "1-0",
-     "10-24",
-     "21-36"
+     "10-25",
+     "21-41"
     ]
    ],
    "units": {
-    "net": "-22.91u",
-    "pending": "6 pending"
+    "net": "-27.91u",
+    "pending": ""
    }
   },
   {
@@ -15063,7 +15063,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 854,
- "version": "97cc565220",
+ "version": "24363a0db7",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15125,10 +15125,10 @@
  "live_ticket_count": 539,
  "totals": {
   "grand": [
-   38.09,
+   33.09,
    319,
-   456,
-   75,
+   462,
+   69,
    854
   ],
   "m2026-10": [
@@ -15146,16 +15146,16 @@
    307
   ],
   "m2026-12": [
-   -22.91,
+   -27.91,
    44,
-   89,
-   6,
+   95,
+   0,
    139
   ],
   "sLadder": [
-   40.69,
+   39.19,
    34,
-   26,
+   27,
    0,
    62
   ],
@@ -15167,16 +15167,16 @@
    22
   ],
   "sMulti": [
-   38.58,
+   37.83,
    3,
-   9,
+   10,
    0,
    13
   ],
   "sNBA": [
-   -18.12,
+   -18.87,
    77,
-   116,
+   117,
    0,
    219
   ],
@@ -15209,9 +15209,9 @@
    146
   ],
   "sSoccer": [
-   10.87,
+   8.87,
    73,
-   104,
+   107,
    0,
    189
   ],
@@ -15223,10 +15223,10 @@
    2
   ],
   "y2026": [
-   38.09,
+   33.09,
    319,
-   456,
-   75,
+   462,
+   69,
    854
   ]
  },
@@ -15248,14 +15248,14 @@
     "units": {
      "NFL": -12.48,
      "NHL": -10.03,
-     "NBA": -9.49,
+     "NBA": -10.24,
      "WNBA": 0,
-     "Soccer": -17.52,
+     "Soccer": -19.52,
      "NCAAF": 0.62,
      "MLB": 0,
-     "Multi": 25.99
+     "Multi": 23.74
     },
-    "total": -22.91
+    "total": -27.91
    },
    {
     "period": "November 2026",
@@ -15290,14 +15290,14 @@
     "units": {
      "NFL": -12.03,
      "NHL": -15.46,
-     "NBA": -18.12,
+     "NBA": -18.87,
      "WNBA": -1.0,
-     "Soccer": 10.87,
+     "Soccer": 8.87,
      "NCAAF": -0.83,
      "MLB": 0,
-     "Multi": 74.66
+     "Multi": 72.41
     },
-    "total": 38.09
+    "total": 33.09
    }
   ]
  }
