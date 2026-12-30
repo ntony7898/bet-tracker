@@ -160,6 +160,9 @@
     return hit;
   }
   function cleanText(t) { return String(t || "").replace(/shoulder[- ]friendly/gi, " "); }
+  // Running (whole words only, so "crunch" does not match).
+  var RUNNING_ITEM = /\b(?:run|runs|running|5k)\b/i;
+  var RUNNING_MUSCLES = ["quads", "hamstrings", "glutes", "calves"];
   var IGNORE_ITEM = /^(sauna|.*incline walk|.*treadmill.*walk|walk)$/i;
   function computeRecency() {
     recencyMap = {};
@@ -179,6 +182,7 @@
         if (/^\s*(skipped|none)\b/i.test(String(it.detail || ""))) return;
         if (IGNORE_ITEM.test(String(it.name).trim())) return;
         var h = musclesInText(cleanText(it.name), false);
+        if (RUNNING_ITEM.test(cleanText(it.name))) RUNNING_MUSCLES.forEach(function (id) { h[id] = true; });
         for (var k in h) { hits[k] = true; anyItem = true; }
       });
       // Title names the split (e.g. "Legs + abs"); "shoulder-friendly" is stripped so it never implies shoulder work.
@@ -782,6 +786,7 @@
     var kind = itemKind(it);
     if (kind === "skipped" || kind === "recovery" || kind === "cardio") return [];
     var name = cleanText(it.name);
+    if (RUNNING_ITEM.test(name)) return IDS.filter(function (id) { return RUNNING_MUSCLES.indexOf(id) >= 0; });
     var hits = musclesInText(name, false);
     EXTRA_RULES.forEach(function (r) {
       if (!r.re.test(name)) return;
@@ -983,7 +988,7 @@
       var s = '<button class="' + cls + '" data-m3ex="' + gi + '" aria-pressed="' + (S.ex === gi) + '">';
       s += '<div class="m3-wtop"><span class="m3-wexname">' + esc(g.name) + "</span>";
       if (multi) s += '<span class="m3-wsets">' + g.sets.length + " sets</span>";
-      var kl = kindLabel(g.kind);
+      var kl = g.kind === "sport" && RUNNING_ITEM.test(g.name) ? "Cardio" : kindLabel(g.kind);
       if (kl) s += '<span class="m3-wkind ' + g.kind + '">' + kl + "</span>";
       s += '<span class="m3-wchev" aria-hidden="true">' + (S.ex === gi ? "●" : "›") + "</span></div>";
       if (multi) {

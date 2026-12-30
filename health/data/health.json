@@ -2943,6 +2943,52 @@
    "sources": [
     "Hal"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "meals": [],
+   "totals": {
+    "kcal": null,
+    "protein_g": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "sodium_mg": null,
+    "sodium_note": null,
+    "potassium_mg": null,
+    "potassium_note": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "approx": false,
+    "status": "partial",
+    "note": "Food not logged yet (Hal's nightly report pending)."
+   },
+   "supplements": [],
+   "weight": null,
+   "workout": {
+    "status": "done",
+    "title": "Outdoor Run (5K)",
+    "duration": "30:35 moving (32:28 elapsed)",
+    "items": [
+     {
+      "name": "Outdoor Run (5K)",
+      "detail": "3.13 mi (5K); started 5:04 PM AZ; moving time 30:35 (elapsed 32:28); average pace 9:45 /mi; splits 9:34, 9:58, 9:42 /mi, final 0.13 mi at 9:58 /mi; elevation gain 29 ft"
+     }
+    ],
+    "burn": {
+     "low": 315,
+     "high": 385,
+     "mid": 350,
+     "label": "rough estimate, not measured"
+    },
+    "notes": [
+     "Burn: about 350 kcal (rough estimate, range 315–385 kcal).",
+     "Confirmed from Strava: https://www.strava.com/activities/21516528205"
+    ]
+   },
+   "notes": [],
+   "sources": [
+    "Hank"
+   ]
   }
  ]
 }
