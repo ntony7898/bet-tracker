@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 2
+   "pending": 3
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 10
+   "pending": 11
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 10
+   "pending": 11
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -126,11 +126,41 @@
        "text": "Kevin Durant 15+ Points -650"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Soccer",
+     "game": "ARS @ FUL 12.30 PM / BOU @ CRY 12.30 PM / LIV @ AVL 1.15 PM AZ",
+     "pick": "Soccer 3-leg SOA parlay (payout 243.25 USD, payout 12.16u, Tony '35 USD' Dec 30 11.55 AM AZ in Sal's chat after the SOA card, +595 FanDuel AZ multiplied price quoted by Sal at 11.40 AM, slip price not confirmed, above the 0.25u lotto limit and puts each game over the 1.5u per-game cap, Manzambi expected starter unconfirmed at send):\n⏳ Kai Havertz to score or assist -115\n⏳ Evanilson to score or assist -145\n⏳ Johan Manzambi to score or assist +120",
+     "book": "FanDuel",
+     "odds": "+595",
+     "implied": "14.4%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.75,
+     "Profit (u)": "",
+     "title": "Soccer 3-leg SOA parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Kai Havertz to score or assist -115"
+      },
+      {
+       "mark": "pending",
+       "text": "Evanilson to score or assist -145"
+      },
+      {
+       "mark": "pending",
+       "text": "Johan Manzambi to score or assist +120"
+      }
+     ]
     }
    ],
-   "day": "0-0 (2 pending)",
+   "day": "0-0 (3 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (2 pending)",
+   "net": "+0.00u (3 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14539,7 +14569,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "2 pending"
+    "pending": "3 pending"
    }
   },
   {
@@ -14640,8 +14670,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 856,
- "version": "d032f88d61",
+ "ticket_count": 857,
+ "version": "192b595677",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14708,14 +14738,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 523,
+ "live_ticket_count": 524,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   71,
-   856
+   72,
+   857
   ],
   "m2026-10": [
    14.32,
@@ -14735,8 +14765,8 @@
    -27.91,
    44,
    95,
-   2,
-   141
+   3,
+   142
   ],
   "sLadder": [
    39.19,
@@ -14799,7 +14829,7 @@
    73,
    107,
    0,
-   189
+   190
   ],
   "sWNBA": [
    -1.0,
@@ -14812,8 +14842,8 @@
    33.09,
    319,
    462,
-   71,
-   856
+   72,
+   857
   ]
  },
  "prune_cutoff": "2026-10-30",
