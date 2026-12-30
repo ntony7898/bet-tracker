@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 1
+   "pending": 2
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 9
+   "pending": 10
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 9
+   "pending": 10
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (2 pending)   |   Tony played: 0-0   |   Net +0.00u (2 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -96,11 +96,41 @@
      "Profit (u)": "",
      "title": "NCAAF straight (payout 26.11 USD, payout 1.31u, Tony 'auburn -13.5' and '-135 i think' and 'i put 15 USD' Dec 30 9.30 AM AZ in Sal's chat, price -135 is Tony's recollection and unconfirmed, Sal verdict pass with Auburn lean at 0.25u, within 2u cap): Auburn -13.5 -135",
      "legs": []
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Ladder",
+     "game": "EDM @ BOS 5.30 PM / NY @ UTAH 7.00 PM / HOU @ GS 8.00 PM AZ",
+     "pick": "Max Day 1 Ladder (payout 90.98 USD, payout 4.55u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call):\n⏳ Evan Bouchard 1+ Points -280\n⏳ Karl-Anthony Towns 10+ Rebounds -620\n⏳ Kevin Durant 15+ Points -650",
+     "book": "FanDuel",
+     "odds": "-122",
+     "implied": "55.0%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": "",
+     "title": "Max Day 1 Ladder",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Evan Bouchard 1+ Points -280"
+      },
+      {
+       "mark": "pending",
+       "text": "Karl-Anthony Towns 10+ Rebounds -620"
+      },
+      {
+       "mark": "pending",
+       "text": "Kevin Durant 15+ Points -650"
+      }
+     ]
     }
    ],
-   "day": "0-0 (1 pending)",
+   "day": "0-0 (2 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (1 pending)",
+   "net": "+0.00u (2 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14509,7 +14539,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "1 pending"
+    "pending": "2 pending"
    }
   },
   {
@@ -14610,8 +14640,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 855,
- "version": "59e2ccc7bb",
+ "ticket_count": 856,
+ "version": "d032f88d61",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14678,14 +14708,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 522,
+ "live_ticket_count": 523,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   70,
-   855
+   71,
+   856
   ],
   "m2026-10": [
    14.32,
@@ -14705,15 +14735,15 @@
    -27.91,
    44,
    95,
-   1,
-   140
+   2,
+   141
   ],
   "sLadder": [
    39.19,
    34,
    27,
    0,
-   62
+   63
   ],
   "sMLB": [
    0.0,
@@ -14782,8 +14812,8 @@
    33.09,
    319,
    462,
-   70,
-   855
+   71,
+   856
   ]
  },
  "prune_cutoff": "2026-10-30",
