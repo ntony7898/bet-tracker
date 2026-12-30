@@ -162,7 +162,7 @@ with sync_playwright() as p:
   mx=d12.locator('.tk', has_text='Tyrese Maxey over 24.5')
   chk('Maxey straight title',mx.locator('.pk').inner_text().strip(),'Tyrese Maxey over 24.5 pts -102 (Raptors at 76ers 5:00PM)')
   tab('past')
-  pg.select_option('#jump','2026-10-29');pg.wait_for_timeout(300);chk('open a date',pg.locator('details.pday[open]').count(),1);chk('opened day tickets are inside the day panel',pg.locator('details.pday[open] .day-body .tk').count()>0,True);pg.screenshot(path=SS+'canvas-jump-oct29.png')
+  pg.select_option('#jump','2026-11-12');pg.wait_for_timeout(300);chk('open a date',pg.locator('details.pday[open]').count(),1);chk('opened day tickets are inside the day panel',pg.locator('details.pday[open] .day-body .tk').count()>0,True);pg.screenshot(path=SS+'canvas-jump-oct29.png')
   pg.select_option('#filter','played');chk('played filter (past)',pg.locator('.tk').count(),sum(1 for r in tix if r[10]=='Y' and str(r[0])!=td));pg.select_option('#filter','all')
   pg.click('.spchip[data-sp=NFL]');chk('NFL chip filter (past)',pg.locator('.tk').count(),sum(1 for r in tix if nz(r)=='NFL' and str(r[0])!=td));pg.click('.spchip[data-sp=all]')
   tab('summary');st=pg.locator('.bt').inner_text()

@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 0
+   "pending": 1
   },
   {
    "period": "November 2026",
@@ -66,16 +66,44 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 8
+   "pending": 9
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +33.09u",
+   "label": "Wednesday, Dec 30",
+   "tickets": [
+    {
+     "date": "2026-12-30",
+     "sport": "NCAAF",
+     "game": "Louisville vs Auburn 9.30 AM AZ",
+     "pick": "NCAAF straight (payout 26.11 USD, payout 1.31u, Tony 'auburn -13.5' and '-135 i think' and 'i put 15 USD' Dec 30 9.30 AM AZ in Sal's chat, price -135 is Tony's recollection and unconfirmed, Sal verdict pass with Auburn lean at 0.25u, within 2u cap): Auburn -13.5 -135",
+     "book": "FanDuel",
+     "odds": "-135",
+     "implied": "57.4%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "NCAAF straight (payout 26.11 USD, payout 1.31u, Tony 'auburn -13.5' and '-135 i think' and 'i put 15 USD' Dec 30 9.30 AM AZ in Sal's chat, price -135 is Tony's recollection and unconfirmed, Sal verdict pass with Auburn lean at 0.25u, within 2u cap): Auburn -13.5 -135",
+     "legs": []
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+33.09u",
+   "date": "2026-12-30"
+  },
   {
    "banner": "Tuesday, Dec 29   |   Day: 0-6   |   Tony played: 0-6   |   Net -5.00u   |   Running +33.09u",
    "label": "Tuesday, Dec 29",
@@ -13956,490 +13984,10 @@
    "date": "2026-10-30"
   },
   {
+   "date": "2026-10-29",
    "banner": "Thursday, Oct 29   |   Day: 6-12   |   Tony played: 3-6   |   Net +10.82u   |   Running +26.42u",
-   "label": "Thursday, Oct 29",
-   "tickets": [
-    {
-     "date": "2026-10-29",
-     "sport": "Multi",
-     "game": "CLE@ATL / NYI@MIN / CAR@GB",
-     "pick": "LADDER (3-leg):\n✅ Donovan Mitchell 20+ pts -310 (CLE@ATL)\n✅ Kirill Kaprizov 1+ pts -390 (NYI@MIN)\n✅ Christian Watson 40+ rec yds -490 (CAR@GB)",
-     "book": "FD",
-     "odds": "+100",
-     "implied": "50.0%",
-     "est": "60%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 9.95,
-     "Profit (u)": 9.95,
-     "title": "LADDER",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Donovan Mitchell 20+ pts -310 (CLE@ATL)"
-      },
-      {
-       "mark": "hit",
-       "text": "Kirill Kaprizov 1+ pts -390 (NYI@MIN)"
-      },
-      {
-       "mark": "hit",
-       "text": "Christian Watson 40+ rec yds -490 (CAR@GB)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NFL",
-     "game": "CAR@GB",
-     "pick": "GB -3.5",
-     "book": "FD",
-     "odds": "-112",
-     "implied": "52.8%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "GB -3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "BOS@STL",
-     "pick": "BOS ML",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "BOS ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "OTT@LA",
-     "pick": "OTT ML",
-     "book": "FD",
-     "odds": "-118",
-     "implied": "54.1%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "OTT ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NBA",
-     "game": "CLE@ATL",
-     "pick": "CLE ML",
-     "book": "FD",
-     "odds": "-106",
-     "implied": "51.5%",
-     "est": "54%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "CLE ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "NYI@MIN",
-     "pick": "Kirill Kaprizov 2+ pts",
-     "book": "FD",
-     "odds": "+132",
-     "implied": "43.1%",
-     "est": "52%",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kirill Kaprizov 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NFL",
-     "game": "CAR@GB",
-     "pick": "Jordan Love o264.5 pass yds",
-     "book": "FD",
-     "odds": "-113",
-     "implied": "53.1%",
-     "est": "60%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jordan Love o264.5 pass yds",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NBA",
-     "game": "SAC@NO",
-     "pick": "Domantas Sabonis o14.5 reb",
-     "book": "FD",
-     "odds": "+100",
-     "implied": "50.0%",
-     "est": "57%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Domantas Sabonis o14.5 reb",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NBA",
-     "game": "CLE@ATL",
-     "pick": "Jalen Johnson o7.5 ast",
-     "book": "FD",
-     "odds": "-108",
-     "implied": "51.9%",
-     "est": "56%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Jalen Johnson o7.5 ast",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "WPG@TB",
-     "pick": "SLEEPER: Nikita Kucherov 2+ pts",
-     "book": "FD",
-     "odds": "+124",
-     "implied": "44.6%",
-     "est": "48%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "SLEEPER: Nikita Kucherov 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "WNBA",
-     "game": "GS Valkyries @ ATL Dream (Finals G6)",
-     "pick": "WNBA SGP 6-leg (slip +897):\n✅ Gabby Williams 15+ pts\n✅ Tiffany Hayes 10+ pts\n❌ Kiah Stokes 8+ reb\n✅ Rhyne Howard 4+ reb\n✅ Naz Hillmon 4+ reb\n✅ Rhyne Howard alt over 11.5 pts",
-     "book": "FD",
-     "odds": "+897",
-     "implied": "10.0%",
-     "est": "11%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": "stake?",
-     "Profit (u)": "",
-     "title": "WNBA SGP 6-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Gabby Williams 15+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Tiffany Hayes 10+ pts"
-      },
-      {
-       "mark": "miss",
-       "text": "Kiah Stokes 8+ reb"
-      },
-      {
-       "mark": "hit",
-       "text": "Rhyne Howard 4+ reb"
-      },
-      {
-       "mark": "hit",
-       "text": "Naz Hillmon 4+ reb"
-      },
-      {
-       "mark": "hit",
-       "text": "Rhyne Howard alt over 11.5 pts"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "Soccer",
-     "game": "Everton v Newcastle (Carabao R16)",
-     "pick": "SOT PARLAY 2-leg (+117 slip)):\n✅ Thierno Barry shot on target\n✅ Harvey Barnes shot on target",
-     "book": "FD",
-     "odds": "+117",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 1.17,
-     "title": "SOT PARLAY 2-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Thierno Barry shot on target"
-      },
-      {
-       "mark": "hit",
-       "text": "Harvey Barnes shot on target"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "Soccer",
-     "game": "Everton v Newcastle (Carabao R16)",
-     "pick": "SOA PARLAY 2-leg (slip price not provided):\n✅ Thierno Barry score or assist\n❌ Harvey Barnes score or assist",
-     "book": "FD",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.25,
-     "Profit (u)": -0.25,
-     "title": "SOA PARLAY 2-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Thierno Barry score or assist"
-      },
-      {
-       "mark": "miss",
-       "text": "Harvey Barnes score or assist"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NFL",
-     "game": "CAR @ GB",
-     "pick": "SGP 7-leg (Bet Protect+):\n✅ Love 225+ pass yds\n❌ Jacobs 70+ rush+rec yds\n✅ Golden 40+ rec yds\n✅ Young 200+ pass yds\n✅ Hubbard 60+ rush+rec yds\n✅ McMillan 50+ rec yds\n✅ Jacobs or Hubbard anytime TD",
-     "book": "FanDuel",
-     "odds": "+634",
-     "implied": "13.6%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 2.43,
-     "Profit (u)": -2.43,
-     "title": "SGP 7-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Love 225+ pass yds"
-      },
-      {
-       "mark": "miss",
-       "text": "Jacobs 70+ rush+rec yds"
-      },
-      {
-       "mark": "hit",
-       "text": "Golden 40+ rec yds"
-      },
-      {
-       "mark": "hit",
-       "text": "Young 200+ pass yds"
-      },
-      {
-       "mark": "hit",
-       "text": "Hubbard 60+ rush+rec yds"
-      },
-      {
-       "mark": "hit",
-       "text": "McMillan 50+ rec yds"
-      },
-      {
-       "mark": "hit",
-       "text": "Jacobs or Hubbard anytime TD"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NBA",
-     "game": "CLE@ATL + SAC@NO + MEM@POR",
-     "pick": "SGP+ 6-leg (3 same-game parlays):\n✅ Mitchell 20+ pts\n❌ Jalen Johnson 35+ PRA\n✅ LaVine 20+ pts\n✅ Sabonis 12+ reb\n❌ Jerome 20+ pts\n✅ Avdija 30+ PRA",
-     "book": "FanDuel",
-     "odds": "+470",
-     "implied": "17.5%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.75,
-     "Profit (u)": -0.75,
-     "title": "SGP+ 6-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Mitchell 20+ pts"
-      },
-      {
-       "mark": "miss",
-       "text": "Jalen Johnson 35+ PRA"
-      },
-      {
-       "mark": "hit",
-       "text": "LaVine 20+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Sabonis 12+ reb"
-      },
-      {
-       "mark": "miss",
-       "text": "Jerome 20+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Avdija 30+ PRA"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "MTL@DAL + NYI@MIN + BOS@STL + CHI@DET",
-     "pick": "PARLAY 4-leg (unboosted +259):\n❌ Robertson 1+ pt -245\n✅ Kaprizov 1+ pt -370\n❌ Pastrnak 1+ pt -330\n✅ Bedard 1+ pt -184",
-     "book": "FanDuel",
-     "odds": "+337",
-     "implied": "22.9%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1.03,
-     "Profit (u)": -1.03,
-     "title": "PARLAY 4-leg",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Robertson 1+ pt -245"
-      },
-      {
-       "mark": "hit",
-       "text": "Kaprizov 1+ pt -370"
-      },
-      {
-       "mark": "miss",
-       "text": "Pastrnak 1+ pt -330"
-      },
-      {
-       "mark": "hit",
-       "text": "Bedard 1+ pt -184"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NHL",
-     "game": "WPG@TB + PIT@UTA + OTT@LA + VAN@SJ",
-     "pick": "PARLAY 4-leg:\n✅ TB ML -220\n✅ Utah ML -140\n✅ OTT@LA over 5.5 -128\n✅ SJ ML -170",
-     "book": "FanDuel",
-     "odds": "+605",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.77,
-     "Profit (u)": 4.66,
-     "title": "PARLAY 4-leg:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "TB ML -220"
-      },
-      {
-       "mark": "hit",
-       "text": "Utah ML -140"
-      },
-      {
-       "mark": "hit",
-       "text": "OTT@LA over 5.5 -128"
-      },
-      {
-       "mark": "hit",
-       "text": "SJ ML -170"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "sport": "NBA",
-     "game": "MEM@POR",
-     "pick": "SGP 6-leg (est. +635, slip price not confirmed):\n❌ Ja Morant 20+ pts +102\n❌ Ja Morant 6+ ast -154\n✅ Avdija 20+ pts -250\n❌ Jerome 15+ pts -950\n✅ Clingan 8+ reb -530\n✅ Boozer 6+ reb -500",
-     "book": "FanDuel",
-     "odds": "+635",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "SGP 6-leg",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Ja Morant 20+ pts +102"
-      },
-      {
-       "mark": "miss",
-       "text": "Ja Morant 6+ ast -154"
-      },
-      {
-       "mark": "hit",
-       "text": "Avdija 20+ pts -250"
-      },
-      {
-       "mark": "miss",
-       "text": "Jerome 15+ pts -950"
-      },
-      {
-       "mark": "hit",
-       "text": "Clingan 8+ reb -530"
-      },
-      {
-       "mark": "hit",
-       "text": "Boozer 6+ reb -500"
-      }
-     ]
-    }
-   ],
-   "day": "6-12",
-   "tony_played": "3-6",
-   "net": "+10.82u",
-   "running": "+26.42u",
-   "date": "2026-10-29"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-28",
@@ -14961,7 +14509,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": ""
+    "pending": "1 pending"
    }
   },
   {
@@ -15062,8 +14610,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 854,
- "version": "24363a0db7",
+ "ticket_count": 855,
+ "version": "59e2ccc7bb",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -15074,28 +14622,28 @@
    "h": 0
   },
   "NHL": {
-   "u": 0.0,
-   "W": 27,
-   "L": 23,
+   "u": 3.63,
+   "W": 28,
+   "L": 28,
    "v": 2,
-   "n": 52,
-   "h": 0
+   "n": 58,
+   "h": 1
   },
   "Soccer": {
-   "u": 10.65,
-   "W": 44,
-   "L": 45,
+   "u": 11.57,
+   "W": 45,
+   "L": 46,
    "v": 1,
-   "n": 90,
+   "n": 92,
    "h": 1
   },
   "NFL": {
-   "u": 0.0,
-   "W": 20,
-   "L": 23,
+   "u": -2.43,
+   "W": 22,
+   "L": 24,
    "v": 0,
-   "n": 43,
-   "h": 0
+   "n": 46,
+   "h": 1
   },
   "NCAAF": {
    "u": 0.0,
@@ -15106,30 +14654,38 @@
    "h": 0
   },
   "NBA": {
-   "u": 0.0,
-   "W": 43,
-   "L": 54,
+   "u": -1.25,
+   "W": 44,
+   "L": 58,
    "v": 0,
-   "n": 97,
-   "h": 0
+   "n": 102,
+   "h": 1
   },
   "Ladder": {
-   "u": 4.95,
-   "W": 4,
+   "u": 14.899999999999999,
+   "W": 5,
    "L": 1,
    "v": 0,
-   "n": 5,
+   "n": 6,
    "h": 1
+  },
+  "WNBA": {
+   "u": 0.0,
+   "W": 0,
+   "L": 1,
+   "v": 0,
+   "n": 1,
+   "h": 0
   }
  },
- "live_ticket_count": 539,
+ "live_ticket_count": 522,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   69,
-   854
+   70,
+   855
   ],
   "m2026-10": [
    14.32,
@@ -15149,8 +14705,8 @@
    -27.91,
    44,
    95,
-   0,
-   139
+   1,
+   140
   ],
   "sLadder": [
    39.19,
@@ -15185,7 +14741,7 @@
    12,
    17,
    0,
-   38
+   39
   ],
   "sNCAAM": [
    -4.61,
@@ -15226,11 +14782,11 @@
    33.09,
    319,
    462,
-   69,
-   854
+   70,
+   855
   ]
  },
- "prune_cutoff": "2026-10-29",
+ "prune_cutoff": "2026-10-30",
  "units_by_sport": {
   "sports": [
    "NFL",
