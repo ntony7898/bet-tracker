@@ -48,7 +48,7 @@
    "period": "December 2026",
    "net": "-27.91u",
    "settled": 139,
-   "pending": 3
+   "pending": 4
   },
   {
    "period": "November 2026",
@@ -66,18 +66,18 @@
    "period": "Year 2026",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 11
+   "pending": 12
   },
   {
    "period": "Grand total",
    "net": "+33.09u",
    "settled": 371,
-   "pending": 11
+   "pending": 12
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 0-0 (3 pending)   |   Tony played: 0-0   |   Net +0.00u (3 pending)   |   Running +33.09u",
+   "banner": "Wednesday, Dec 30   |   Day: 0-0 (4 pending)   |   Tony played: 0-0   |   Net +0.00u (4 pending)   |   Running +33.09u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -156,11 +156,41 @@
        "text": "Johan Manzambi to score or assist +120"
       }
      ]
+    },
+    {
+     "date": "2026-12-30",
+     "sport": "Multi",
+     "game": "WSH @ TOR 5.30 PM / WSH @ NYI 2.00 PM / TOR @ LA 8.00 PM AZ",
+     "pick": "Multi 3-leg NHL/NBA parlay (payout 63.00 USD, payout 3.15u, Tony '30 USD' Dec 30 12.04 PM AZ in Sal's chat after the midday parlay card, +110 FanDuel AZ multiplied price quoted by Sal at 11.58 AM, slip price not confirmed, Sal recommended 0.25u at +100 or better, each game now at the 1.5u per-game cap):\n⏳ Washington Wizards +17.5 -375\n⏳ Matthew Schaefer 3+ shots on goal -240\n⏳ Adrian Kempe 2+ shots on goal -590",
+     "book": "FanDuel",
+     "odds": "+110",
+     "implied": "47.6%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 1.5,
+     "Profit (u)": "",
+     "title": "Multi 3-leg NHL/NBA parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Washington Wizards +17.5 -375"
+      },
+      {
+       "mark": "pending",
+       "text": "Matthew Schaefer 3+ shots on goal -240"
+      },
+      {
+       "mark": "pending",
+       "text": "Adrian Kempe 2+ shots on goal -590"
+      }
+     ]
     }
    ],
-   "day": "0-0 (3 pending)",
+   "day": "0-0 (4 pending)",
    "tony_played": "0-0",
-   "net": "+0.00u (3 pending)",
+   "net": "+0.00u (4 pending)",
    "running": "+33.09u",
    "date": "2026-12-30"
   },
@@ -14569,7 +14599,7 @@
    ],
    "units": {
     "net": "-27.91u",
-    "pending": "3 pending"
+    "pending": "4 pending"
    }
   },
   {
@@ -14670,8 +14700,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 857,
- "version": "192b595677",
+ "ticket_count": 858,
+ "version": "55c06d9522",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14738,14 +14768,14 @@
    "h": 0
   }
  },
- "live_ticket_count": 524,
+ "live_ticket_count": 525,
  "totals": {
   "grand": [
    33.09,
    319,
    462,
-   72,
-   857
+   73,
+   858
   ],
   "m2026-10": [
    14.32,
@@ -14765,8 +14795,8 @@
    -27.91,
    44,
    95,
-   3,
-   142
+   4,
+   143
   ],
   "sLadder": [
    39.19,
@@ -14787,7 +14817,7 @@
    3,
    10,
    0,
-   13
+   14
   ],
   "sNBA": [
    -18.87,
@@ -14842,8 +14872,8 @@
    33.09,
    319,
    462,
-   72,
-   857
+   73,
+   858
   ]
  },
  "prune_cutoff": "2026-10-30",
