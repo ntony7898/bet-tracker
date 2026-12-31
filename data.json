@@ -101,7 +101,7 @@
      "date": "2026-12-30",
      "sport": "Ladder",
      "game": "EDM @ BOS 5.30 PM / NY @ UTAH 7.00 PM / HOU @ GS 8.00 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 78.80 USD, payout 3.94u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call, Durant did not play Dec 30 so his leg voided and the ticket is graded at +58 from Sal's Bouchard -280 and Towns -620 prices, FanDuel settled payout not confirmed):\n✅ Evan Bouchard 1+ Points -280\n✅ Karl-Anthony Towns 10+ Rebounds -620\n- Kevin Durant 15+ Points -650 void DNP",
+     "pick": "Max Day 1 Ladder (payout 79.00 USD, payout 3.95u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call, Durant did not play Dec 30 so his leg voided and the ticket is graded at +58 from Sal's Bouchard -280 and Towns -620 prices, FanDuel settled payout not confirmed):\n✅ Evan Bouchard 1+ Points -280\n✅ Karl-Anthony Towns 10+ Rebounds -620\n- Kevin Durant 15+ Points -650 void DNP",
      "book": "FanDuel",
      "odds": "+58",
      "implied": "55.0%",
@@ -14857,7 +14857,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 862,
- "version": "b6209dba1d",
+ "version": "fdb5e657af",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
