@@ -46,7 +46,7 @@
  "units": [
   {
    "period": "December 2026",
-   "net": "-32.65u",
+   "net": "-32.66u",
    "settled": 147,
    "pending": 0
   },
@@ -64,20 +64,20 @@
   },
   {
    "period": "Year 2026",
-   "net": "+28.35u",
+   "net": "+28.34u",
    "settled": 379,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+28.35u",
+   "net": "+28.34u",
    "settled": 379,
    "pending": 8
   }
  ],
  "days": [
   {
-   "banner": "Wednesday, Dec 30   |   Day: 2-6   |   Tony played: 2-6   |   Net -4.74u   |   Running +28.35u",
+   "banner": "Wednesday, Dec 30   |   Day: 2-6   |   Tony played: 2-6   |   Net -4.75u   |   Running +28.34u",
    "label": "Wednesday, Dec 30",
    "tickets": [
     {
@@ -101,16 +101,16 @@
      "date": "2026-12-30",
      "sport": "Ladder",
      "game": "EDM @ BOS 5.30 PM / NY @ UTAH 7.00 PM / HOU @ GS 8.00 PM AZ",
-     "pick": "Max Day 1 Ladder (payout 79.00 USD, payout 3.95u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call, Durant did not play Dec 30 so his leg voided and the ticket is graded at +58 from Sal's Bouchard -280 and Towns -620 prices, FanDuel settled payout not confirmed):\n✅ Evan Bouchard 1+ Points -280\n✅ Karl-Anthony Towns 10+ Rebounds -620\n- Kevin Durant 15+ Points -650 void DNP",
+     "pick": "Max Day 1 Ladder (payout 78.80 USD, payout 3.94u, Tony 'Lets get bak on track. 50 USD' Dec 30 10.01 AM AZ in Sal's chat after the Max Day 1 slip, -122 FanDuel AZ multiplied price quoted by Sal, slip price not confirmed, recommended 1u, Tony's placed stake is 1.5u above the 1u Max limit he approved Dec 29, ladder stake is Tony's call, Durant did not play Dec 30 so his leg voided and the ticket is graded at -174 from Sal's Bouchard -280 and Towns -620 prices, FanDuel settled payout not confirmed):\n✅ Evan Bouchard 1+ Points -280\n✅ Karl-Anthony Towns 10+ Rebounds -620\n- Kevin Durant 15+ Points -650 void DNP",
      "book": "FanDuel",
-     "odds": "+58",
-     "implied": "55.0%",
+     "odds": "-174",
+     "implied": "63.5%",
      "est": "",
      "result": "W",
      "favorite": "N",
      "tony_played": "Y",
      "Stake (u)": 2.5,
-     "Profit (u)": 1.45,
+     "Profit (u)": 1.44,
      "title": "Max Day 1 Ladder",
      "legs": [
       {
@@ -346,8 +346,8 @@
    ],
    "day": "2-6",
    "tony_played": "2-6",
-   "net": "-4.74u",
-   "running": "+28.35u",
+   "net": "-4.75u",
+   "running": "+28.34u",
    "date": "2026-12-30"
   },
   {
@@ -14754,7 +14754,7 @@
     ]
    ],
    "units": {
-    "net": "-32.65u",
+    "net": "-32.66u",
     "pending": ""
    }
   },
@@ -14857,7 +14857,7 @@
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
  "ticket_count": 862,
- "version": "fdb5e657af",
+ "version": "ff5d61d27c",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14927,7 +14927,7 @@
  "live_ticket_count": 529,
  "totals": {
   "grand": [
-   28.35,
+   28.34,
    321,
    468,
    69,
@@ -14948,14 +14948,14 @@
    307
   ],
   "m2026-12": [
-   -32.65,
+   -32.66,
    46,
    101,
    0,
    147
   ],
   "sLadder": [
-   40.64,
+   40.63,
    35,
    27,
    0,
@@ -15025,7 +15025,7 @@
    2
   ],
   "y2026": [
-   28.35,
+   28.34,
    321,
    468,
    69,
@@ -15055,9 +15055,9 @@
      "Soccer": -23.27,
      "NCAAF": 1.18,
      "MLB": 0,
-     "Multi": 22.94
+     "Multi": 22.93
     },
-    "total": -32.65
+    "total": -32.66
    },
    {
     "period": "November 2026",
@@ -15097,9 +15097,9 @@
      "Soccer": 5.12,
      "NCAAF": -0.27,
      "MLB": 0,
-     "Multi": 71.61
+     "Multi": 71.6
     },
-    "total": 28.35
+    "total": 28.34
    }
   ]
  }
