@@ -45,6 +45,12 @@
  ],
  "units": [
   {
+   "period": "January 2027",
+   "net": "+0.00u",
+   "settled": 0,
+   "pending": 1
+  },
+  {
    "period": "December 2026",
    "net": "-13.70u",
    "settled": 149,
@@ -63,6 +69,12 @@
    "pending": 2
   },
   {
+   "period": "Year 2027",
+   "net": "+0.00u",
+   "settled": 0,
+   "pending": 1
+  },
+  {
    "period": "Year 2026",
    "net": "+47.30u",
    "settled": 381,
@@ -72,10 +84,51 @@
    "period": "Grand total",
    "net": "+47.30u",
    "settled": 381,
-   "pending": 8
+   "pending": 9
   }
  ],
  "days": [
+  {
+   "banner": "Saturday, Jan 02   |   Day: 0-0 (1 pending)   |   Tony played: 0-0   |   Net +0.00u (1 pending)   |   Running +47.30u",
+   "label": "Saturday, Jan 02",
+   "tickets": [
+    {
+     "date": "2027-01-02",
+     "sport": "Soccer",
+     "game": "MAN @ BHA 5.30 AM / CRY @ BRE 8.00 AM / AVL @ BOU 10.30 AM AZ",
+     "pick": "Soccer 3-leg EPL SOA parlay (payout 95.85 USD, payout 4.79u, Tony '15 USD' Jan 2 2.56 AM AZ in Sal's chat, +539 FanDuel AZ multiplied price quoted by Sal at 2.42 AM, slip price not confirmed, Sal verdict pass at 0.25u max, above the 0.25u lotto limit, XIs not out at send, check settled slip for Super Sub before grading):\n⏳ Pascal Gross to score or assist -105\n⏳ Igor Thiago to score or assist -140\n⏳ Justin Kluivert to score or assist -110",
+     "book": "FanDuel",
+     "odds": "+539",
+     "implied": "15.6%",
+     "est": "",
+     "result": "",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 0.75,
+     "Profit (u)": "",
+     "title": "Soccer 3-leg EPL SOA parlay",
+     "legs": [
+      {
+       "mark": "pending",
+       "text": "Pascal Gross to score or assist -105"
+      },
+      {
+       "mark": "pending",
+       "text": "Igor Thiago to score or assist -140"
+      },
+      {
+       "mark": "pending",
+       "text": "Justin Kluivert to score or assist -110"
+      }
+     ]
+    }
+   ],
+   "day": "0-0 (1 pending)",
+   "tony_played": "0-0",
+   "net": "+0.00u (1 pending)",
+   "running": "+47.30u",
+   "date": "2027-01-02"
+  },
   {
    "banner": "Thursday, Dec 31   |   Day: 1-1   |   Tony played: 1-1   |   Net +6.62u   |   Running +47.30u",
    "label": "Thursday, Dec 31",
@@ -13540,6 +13593,54 @@
  ],
  "monthly": [
   {
+   "month": "January 2027",
+   "cols": [
+    "All",
+    "NFL",
+    "NHL",
+    "MLB",
+    "NCAAF",
+    "NBA",
+    "Soccer"
+   ],
+   "rows": [
+    [
+     "All picks",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0"
+    ],
+    [
+     "Favorites",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0"
+    ],
+    [
+     "Tony played",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0",
+     "0-0"
+    ]
+   ],
+   "units": {
+    "net": "+0.00u",
+    "pending": "1 pending"
+   }
+  },
+  {
    "month": "December 2026",
    "cols": [
     "All",
@@ -13685,8 +13786,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 864,
- "version": "de9bd5e2ba",
+ "ticket_count": 865,
+ "version": "2df4ffa246",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -13753,14 +13854,14 @@
    "h": 1
   }
  },
- "live_ticket_count": 478,
+ "live_ticket_count": 479,
  "totals": {
   "grand": [
    47.3,
    323,
    468,
-   69,
-   864
+   70,
+   865
   ],
   "m2026-10": [
    14.32,
@@ -13782,6 +13883,13 @@
    101,
    0,
    149
+  ],
+  "m2027-01": [
+   0.0,
+   0,
+   0,
+   1,
+   1
   ],
   "sLadder": [
    49.75,
@@ -13844,7 +13952,7 @@
    74,
    109,
    0,
-   192
+   193
   ],
   "sWNBA": [
    -1.0,
@@ -13859,6 +13967,13 @@
    468,
    69,
    864
+  ],
+  "y2027": [
+   0.0,
+   0,
+   0,
+   1,
+   1
   ]
  },
  "prune_cutoff": "2026-11-02",
@@ -13874,6 +13989,20 @@
    "Multi"
   ],
   "rows": [
+   {
+    "period": "January 2027",
+    "units": {
+     "NFL": 0,
+     "NHL": 0,
+     "NBA": 0,
+     "WNBA": 0,
+     "Soccer": 0,
+     "NCAAF": 0,
+     "MLB": 0,
+     "Multi": 0
+    },
+    "total": 0
+   },
    {
     "period": "December 2026",
     "units": {
