@@ -14,13 +14,13 @@
  "records": [
   [
    "All picks",
-   "322-467-1",
+   "323-468-1",
    "52-88",
-   "52-72",
+   "52-73",
    "11-10",
    "13-17",
    "77-119-1",
-   "117-161"
+   "118-161"
   ],
   [
    "Favorites",
@@ -34,20 +34,20 @@
   ],
   [
    "Tony played",
-   "165-301-1",
+   "166-302-1",
    "25-64",
-   "18-37",
+   "18-38",
    "0-0",
    "10-13",
    "23-63-1",
-   "89-124"
+   "90-124"
   ]
  ],
  "units": [
   {
    "period": "December 2026",
-   "net": "-20.32u",
-   "settled": 147,
+   "net": "-13.70u",
+   "settled": 149,
    "pending": 0
   },
   {
@@ -64,18 +64,93 @@
   },
   {
    "period": "Year 2026",
-   "net": "+40.68u",
-   "settled": 379,
+   "net": "+47.30u",
+   "settled": 381,
    "pending": 8
   },
   {
    "period": "Grand total",
-   "net": "+40.68u",
-   "settled": 379,
+   "net": "+47.30u",
+   "settled": 381,
    "pending": 8
   }
  ],
  "days": [
+  {
+   "banner": "Thursday, Dec 31   |   Day: 1-1   |   Tony played: 1-1   |   Net +6.62u   |   Running +47.30u",
+   "label": "Thursday, Dec 31",
+   "tickets": [
+    {
+     "date": "2026-12-31",
+     "sport": "Ladder",
+     "game": "SA @ CHA 11.00 AM / WPG @ CGY 6.00 PM / NYR @ DAL / NY @ PHX 7.00 PM AZ",
+     "pick": "Max Day 2 Ladder (payout 285.38 USD, payout 14.27u, Tony '100 USD' Dec 31 9.19 AM AZ in Sal's chat, Tony added a 4th leg on FanDuel, settled slip per Sal Jan 2 1.27 AM AZ shows W paying 285.38 USD on 100 USD about +185 plus 3 USD Bet Protect+ fee (0.15u) so net 9.12u after fee and 9.27u before; Sal recommended 1.5u; ladder stake is Tony's call):\n✅ Victor Wembanyama 25+ points -250\n✅ Kyle Connor 2+ SOG -950\n✅ Wyatt Johnston 3+ SOG -190\n✅ Karl-Anthony Towns 15+ points -480",
+     "book": "FanDuel",
+     "odds": "+185",
+     "implied": "35.1%",
+     "est": "",
+     "result": "W",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 5,
+     "Profit (u)": 9.12,
+     "title": "Max Day 2 Ladder",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Victor Wembanyama 25+ points -250"
+      },
+      {
+       "mark": "hit",
+       "text": "Kyle Connor 2+ SOG -950"
+      },
+      {
+       "mark": "hit",
+       "text": "Wyatt Johnston 3+ SOG -190"
+      },
+      {
+       "mark": "hit",
+       "text": "Karl-Anthony Towns 15+ points -480"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "sport": "NHL",
+     "game": "PIT @ OTT / CAR @ DET / MTL @ TB 12.00 PM AZ",
+     "pick": "NHL 3-leg early-games parlay (payout 153.50 USD, payout 7.68u, Tony '50 USD' Dec 31 9.20 AM AZ in Sal's chat, +207 FanDuel AZ multiplied price quoted by Sal at 9.17 AM, slip price not confirmed, Sal recommended 0.25u, graded from ESPN box scores Jan 2 with Raymond 1 SOG in 19.43 TOI, settled slip not checked):\n✅ Tim Stutzle 2+ SOG -260\n❌ Lucas Raymond 2+ SOG -245\n✅ Lane Hutson 1+ point -174",
+     "book": "FanDuel",
+     "odds": "+207",
+     "implied": "32.6%",
+     "est": "",
+     "result": "L",
+     "favorite": "N",
+     "tony_played": "Y",
+     "Stake (u)": 2.5,
+     "Profit (u)": -2.5,
+     "title": "NHL 3-leg early-games parlay",
+     "legs": [
+      {
+       "mark": "hit",
+       "text": "Tim Stutzle 2+ SOG -260"
+      },
+      {
+       "mark": "miss",
+       "text": "Lucas Raymond 2+ SOG -245"
+      },
+      {
+       "mark": "hit",
+       "text": "Lane Hutson 1+ point -174"
+      }
+     ]
+    }
+   ],
+   "day": "1-1",
+   "tony_played": "1-1",
+   "net": "+6.62u",
+   "running": "+47.30u",
+   "date": "2026-12-31"
+  },
   {
    "banner": "Wednesday, Dec 30   |   Day: 3-5   |   Tony played: 3-5   |   Net +7.59u   |   Running +40.68u",
    "label": "Wednesday, Dec 30",
@@ -12972,809 +13047,10 @@
    "date": "2026-11-01"
   },
   {
+   "date": "2026-10-31",
    "banner": "Saturday, Oct 31   |   Day: 12-22   |   Tony played: 7-15   |   Net -6.62u (2 pending)   |   Running +14.32u",
-   "label": "Saturday, Oct 31",
-   "tickets": [
-    {
-     "date": "2026-10-31",
-     "sport": "Multi",
-     "game": "PHI@CHA / OKC@HOU",
-     "pick": "LADDER (2-leg, RESTART day 1, est. +94, slip may differ):\n✅ Tyrese Maxey 25+ pts -260 (PHI@CHA)\n❌ Kevin Durant 20+ pts -250 (OKC@HOU)",
-     "book": "FD",
-     "odds": "+94",
-     "implied": "51.6%",
-     "est": "64%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 2.5,
-     "Profit (u)": -2.5,
-     "title": "LADDER",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Tyrese Maxey 25+ pts -260 (PHI@CHA)"
-      },
-      {
-       "mark": "miss",
-       "text": "Kevin Durant 20+ pts -250 (OKC@HOU)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "PHI@CHA",
-     "pick": "PHI -1.5",
-     "book": "FD",
-     "odds": "-112",
-     "implied": "52.8%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "PHI -1.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "NU@ORE",
-     "pick": "Northwestern +3.5",
-     "book": "FD",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "57%",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Northwestern +3.5",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "PIT@MTL",
-     "pick": "MTL ML",
-     "book": "FD",
-     "odds": "-122",
-     "implied": "55.0%",
-     "est": "59%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "MTL ML",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "Soccer",
-     "game": "DAL@SKC (MLS)",
-     "pick": "FC Dallas ML (DK)",
-     "book": "DK",
-     "odds": "-120",
-     "implied": "54.5%",
-     "est": "58%",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "FC Dallas ML (DK)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "EDM@NYI",
-     "pick": "Connor McDavid 2+ pts",
-     "book": "FD",
-     "odds": "+102",
-     "implied": "49.5%",
-     "est": "58%",
-     "result": "L",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Connor McDavid 2+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "ATL@NO",
-     "pick": "Zion Williamson 20+ pts",
-     "book": "FD",
-     "odds": "-220",
-     "implied": "68.8%",
-     "est": "74%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Zion Williamson 20+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "CLE@MIL",
-     "pick": "Donovan Mitchell 20+ pts",
-     "book": "FD",
-     "odds": "-320",
-     "implied": "76.2%",
-     "est": "79%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Donovan Mitchell 20+ pts",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "KSU@COLO",
-     "pick": "Kansas State ML (sleeper)",
-     "book": "FD",
-     "odds": "+118",
-     "implied": "45.9%",
-     "est": "50%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Kansas State ML (sleeper)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "MCI-BHA + BOU-LEE + BRE-NFO + HUL-IPS + COV-SUN",
-     "pick": "SOA PARLAY 5-leg LIVE, FREE BONUS BET (est. +4458, slip may differ, free bet stake not returned, a loss costs 0u):\n❌ Haaland -165\n✅ Evanilson +120\n✅ Thiago +115\n✅ McBurnie +140\n- Brobbey +150",
-     "book": "FanDuel",
-     "odds": "+4458",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "SOA PARLAY 5-leg LIVE, FREE BONUS BET",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Haaland -165"
-      },
-      {
-       "mark": "hit",
-       "text": "Evanilson +120"
-      },
-      {
-       "mark": "hit",
-       "text": "Thiago +115"
-      },
-      {
-       "mark": "hit",
-       "text": "McBurnie +140"
-      },
-      {
-       "mark": "none",
-       "text": "Brobbey +150"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Utah game",
-     "pick": "Utah -7.5 at Cincinnati",
-     "book": "FanDuel",
-     "odds": "-105",
-     "implied": "51.2%",
-     "est": "56%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 0.95,
-     "title": "Utah -7.5 at Cincinnati",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Arizona game",
-     "pick": "Arizona +3.5 at Texas Tech",
-     "book": "FanDuel",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "Arizona +3.5 at Texas Tech",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Kansas game",
-     "pick": "Kansas State +2.5 at Colorado",
-     "book": "FanDuel",
-     "odds": "+102",
-     "implied": "49.5%",
-     "est": "53%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "Kansas State +2.5 at Colorado",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Miami game",
-     "pick": "Miami -14.5 at UNC",
-     "book": "FanDuel",
-     "odds": "+100",
-     "implied": "50.0%",
-     "est": "53%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "Miami -14.5 at UNC",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Ohio game",
-     "pick": "Ohio State -6.5 at USC",
-     "book": "FanDuel",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "55%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "Ohio State -6.5 at USC",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NCAAF",
-     "game": "Northwestern game",
-     "pick": "Northwestern ML at Oregon",
-     "book": "FanDuel",
-     "odds": "+140",
-     "implied": "41.7%",
-     "est": "46%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 0.5,
-     "Profit (u)": -0.5,
-     "title": "Northwestern ML at Oregon",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "CRY@TOT",
-     "pick": "SGP 3-leg:\n✅ Tottenham or Draw (double chance)\n✅ Marmoush 1+ SOT\n✅ Over 1.5 goals",
-     "book": "FanDuel",
-     "odds": "+80",
-     "implied": "55.4%",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 0.8,
-     "title": "SGP 3-leg:",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Tottenham or Draw (double chance)"
-      },
-      {
-       "mark": "hit",
-       "text": "Marmoush 1+ SOT"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 1.5 goals"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "CRY@TOT",
-     "pick": "Kudus To Score Or Assist",
-     "book": "FanDuel",
-     "odds": "+115",
-     "implied": "46.5%",
-     "est": "51%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 1.15,
-     "title": "Kudus To Score Or Assist",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "EDM@NYI",
-     "pick": "Edmonton ML (Jarry vs Sorokin confirmed)",
-     "book": "FanDuel",
-     "odds": "-110",
-     "implied": "52.4%",
-     "est": "55%",
-     "result": "W",
-     "favorite": "Y",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Edmonton ML (Jarry vs Sorokin confirmed)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "TB@NSH",
-     "pick": "Tampa Bay ML (goalies unconfirmed)",
-     "book": "FanDuel",
-     "odds": "-176",
-     "implied": "63.8%",
-     "est": "64%",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Tampa Bay ML (goalies unconfirmed)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "OTT@SJ",
-     "pick": "Ottawa ML (goalies unconfirmed)",
-     "book": "FanDuel",
-     "odds": "-152",
-     "implied": "60.3%",
-     "est": "61%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Ottawa ML (goalies unconfirmed)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "BUF@LA",
-     "pick": "Buffalo ML (goalies unconfirmed)",
-     "book": "FanDuel",
-     "odds": "-132",
-     "implied": "56.9%",
-     "est": "58%",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "N",
-     "Stake (u)": "",
-     "Profit (u)": "",
-     "title": "Buffalo ML (goalies unconfirmed)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "CHI@BOS + STL@DET + EDM@NYI + TB@NSH",
-     "pick": "PARLAY 5-leg (SGP+):\n✅ Bruins ML\n✅ Over 6.5 CHI@BOS\n✅ Over 5.5 STL@DET (live\n- -118)\n✅ Edmonton ML -110\n❌ Tampa Bay ML -176",
-     "book": "FanDuel",
-     "odds": "+2724",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "PARLAY 5-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Bruins ML"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 6.5 CHI@BOS"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 5.5 STL@DET (live"
-      },
-      {
-       "mark": "none",
-       "text": "-118)"
-      },
-      {
-       "mark": "hit",
-       "text": "Edmonton ML -110"
-      },
-      {
-       "mark": "miss",
-       "text": "Tampa Bay ML -176"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "CLB-DC + CIN-PHI + NYC-MTL",
-     "pick": "SOA PARLAY 3-leg, FREE BONUS BET (est. +1463, slip may differ, free bet stake not returned, a loss costs 0u):\n❌ Bangoura +190\n❌ Mboma Dem +120\n✅ Perea +145",
-     "book": "FanDuel",
-     "odds": "+1463",
-     "implied": "6.4%",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "SOA PARLAY 3-leg, FREE BONUS BET",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Bangoura +190"
-      },
-      {
-       "mark": "miss",
-       "text": "Mboma Dem +120"
-      },
-      {
-       "mark": "hit",
-       "text": "Perea +145"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "Aston Villa v Fulham",
-     "pick": "SGP 3-leg (slip -107):\n✅ Aston Villa or Draw (double chance)\n✅ Over 1.5 goals\n✅ Nicolas Jackson 1+ shots on target",
-     "book": "FanDuel",
-     "odds": "-107",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 0.93,
-     "title": "SGP 3-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Aston Villa or Draw (double chance)"
-      },
-      {
-       "mark": "hit",
-       "text": "Over 1.5 goals"
-      },
-      {
-       "mark": "hit",
-       "text": "Nicolas Jackson 1+ shots on target"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "Aston Villa v Fulham",
-     "pick": "Nicolas Jackson To Score Or Assist (price not given yet)",
-     "book": "FanDuel",
-     "odds": "stake?",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": "",
-     "title": "Nicolas Jackson To Score Or Assist (price not given yet)",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "POR@UTA (live)",
-     "pick": "SGP 4-leg LIVE (est. +108, slip may differ):\n✅ Lillard 15+ pts -900\n✅ Avdija 15+ pts -1100\n❌ Markkanen 15+ pts -490\n✅ Trail Blazers ML -235",
-     "book": "FanDuel",
-     "odds": "+108",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "SGP 4-leg LIVE",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Lillard 15+ pts -900"
-      },
-      {
-       "mark": "hit",
-       "text": "Avdija 15+ pts -1100"
-      },
-      {
-       "mark": "miss",
-       "text": "Markkanen 15+ pts -490"
-      },
-      {
-       "mark": "hit",
-       "text": "Trail Blazers ML -235"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "Aston Villa v Fulham",
-     "pick": "John McGinn To Score Or Assist",
-     "book": "FanDuel",
-     "odds": "+150",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1.06,
-     "Profit (u)": -1.06,
-     "title": "John McGinn To Score Or Assist",
-     "legs": []
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "OTT@SJ + BUF@LA",
-     "pick": "PARLAY 4-leg (est. +361, slip may differ):\n✅ Senators ML -154\n✅ Tim Stutzle 1+ pt -340\n✅ BUF@LA both teams 2+ goals Yes -184\n❌ Artemi Panarin 1+ pt -250",
-     "book": "FanDuel",
-     "odds": "+361",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "PARLAY 4-leg",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Senators ML -154"
-      },
-      {
-       "mark": "hit",
-       "text": "Tim Stutzle 1+ pt -340"
-      },
-      {
-       "mark": "hit",
-       "text": "BUF@LA both teams 2+ goals Yes -184"
-      },
-      {
-       "mark": "miss",
-       "text": "Artemi Panarin 1+ pt -250"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "PHI@CHA",
-     "pick": "PARLAY 6-leg SGP as placed (slip +1068):\n❌ Naz Reid 8+ reb\n❌ Tyrese Maxey 6+ ast\n✅ Dennis Schroder 6+ ast\n❌ VJ Edgecombe 4+ ast\n❌ Jaylen Brown 20+ pts\n✅ Brandon Miller 20+ pts",
-     "book": "FanDuel",
-     "odds": "+1068",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "PARLAY 6-leg SGP as placed",
-     "legs": [
-      {
-       "mark": "miss",
-       "text": "Naz Reid 8+ reb"
-      },
-      {
-       "mark": "miss",
-       "text": "Tyrese Maxey 6+ ast"
-      },
-      {
-       "mark": "hit",
-       "text": "Dennis Schroder 6+ ast"
-      },
-      {
-       "mark": "miss",
-       "text": "VJ Edgecombe 4+ ast"
-      },
-      {
-       "mark": "miss",
-       "text": "Jaylen Brown 20+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Brandon Miller 20+ pts"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NHL",
-     "game": "TOR@VAN + PIT@MTL + CBJ@DAL + CGY@COL",
-     "pick": "PARLAY 4-leg as placed (slip +356):\n✅ Canucks +2.5 puck line -148\n✅ Canadiens ML -235\n✅ Stars ML -184\n✅ Avalanche ML -420",
-     "book": "FanDuel",
-     "odds": "+356",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": 3.56,
-     "title": "PARLAY 4-leg as placed",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Canucks +2.5 puck line -148"
-      },
-      {
-       "mark": "hit",
-       "text": "Canadiens ML -235"
-      },
-      {
-       "mark": "hit",
-       "text": "Stars ML -184"
-      },
-      {
-       "mark": "hit",
-       "text": "Avalanche ML -420"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "NBA",
-     "game": "MIN@SA + 3 other legs (see note)",
-     "pick": "PARLAY SGP+ as placed (slip +476):\n✅ SGP1 MIN@SA Victor Wembanyama 20+ pts\n❌ Wembanyama 10+ reb (-154)\n- other legs unseen (2 SGP\n- 2 selections total\n- ask Tony)",
-     "book": "FanDuel",
-     "odds": "+476",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1.45,
-     "Profit (u)": -1.45,
-     "title": "PARLAY SGP+ as placed",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "SGP1 MIN@SA Victor Wembanyama 20+ pts"
-      },
-      {
-       "mark": "miss",
-       "text": "Wembanyama 10+ reb (-154)"
-      },
-      {
-       "mark": "none",
-       "text": "other legs unseen (2 SGP"
-      },
-      {
-       "mark": "none",
-       "text": "2 selections total"
-      },
-      {
-       "mark": "none",
-       "text": "ask Tony)"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "WNBA",
-     "game": "ATL@GS Finals Game 7",
-     "pick": "PARLAY 6-leg SGP as placed (was +1127):\n✅ Angel Reese 12+ reb\n❌ Rhyne Howard 10+ pts\n✅ Allisha Gray 15+ pts\n✅ Veronica Burton 10+ pts\n✅ Gabby Williams 15+ pts\n✅ Jordin Canada 4+ ast",
-     "book": "FanDuel",
-     "odds": "+1409",
-     "implied": "",
-     "est": "",
-     "result": "L",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1,
-     "Profit (u)": -1,
-     "title": "PARLAY 6-leg SGP as placed",
-     "legs": [
-      {
-       "mark": "hit",
-       "text": "Angel Reese 12+ reb"
-      },
-      {
-       "mark": "miss",
-       "text": "Rhyne Howard 10+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Allisha Gray 15+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Veronica Burton 10+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Gabby Williams 15+ pts"
-      },
-      {
-       "mark": "hit",
-       "text": "Jordin Canada 4+ ast"
-      }
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "sport": "SOCCER",
-     "game": "CHI@COL",
-     "pick": "Whittaker (COL) To Score Or Assist (price pending, ask Tony)",
-     "book": "FanDuel",
-     "odds": "",
-     "implied": "",
-     "est": "",
-     "result": "W",
-     "favorite": "N",
-     "tony_played": "Y",
-     "Stake (u)": 1.5,
-     "Profit (u)": "",
-     "title": "Whittaker (COL) To Score Or Assist (price pending, ask Tony)",
-     "legs": []
-    }
-   ],
-   "day": "12-22",
-   "tony_played": "7-15",
-   "net": "-6.62u (2 pending)",
-   "running": "+14.32u",
-   "date": "2026-10-31"
+   "tickets": [],
+   "archived": true
   },
   {
    "date": "2026-10-30",
@@ -14277,13 +13553,13 @@
    "rows": [
     [
      "All picks",
-     "47-100",
+     "48-101",
      "7-15",
-     "5-14",
+     "5-15",
      "0-0",
      "2-0",
      "10-26",
-     "23-45"
+     "24-45"
     ],
     [
      "Favorites",
@@ -14297,17 +13573,17 @@
     ],
     [
      "Tony played",
-     "47-100",
+     "48-101",
      "7-15",
-     "5-14",
+     "5-15",
      "0-0",
      "2-0",
      "10-26",
-     "23-45"
+     "24-45"
     ]
    ],
    "units": {
-    "net": "-20.32u",
+    "net": "-13.70u",
     "pending": ""
    }
   },
@@ -14409,8 +13685,8 @@
   }
  ],
  "legend": "Green = win, Red = loss, Yellow = push, Gray = pending. Newest day first.",
- "ticket_count": 862,
- "version": "201b49286b",
+ "ticket_count": 864,
+ "version": "de9bd5e2ba",
  "archive_sports": {
   "MLB": {
    "u": 0.0,
@@ -14421,19 +13697,19 @@
    "h": 0
   },
   "NHL": {
-   "u": -1.37,
-   "W": 29,
-   "L": 32,
+   "u": 0.18999999999999995,
+   "W": 34,
+   "L": 36,
    "v": 2,
-   "n": 63,
+   "n": 72,
    "h": 1
   },
   "Soccer": {
-   "u": 11.57,
-   "W": 45,
-   "L": 46,
+   "u": 11.89,
+   "W": 50,
+   "L": 50,
    "v": 1,
-   "n": 92,
+   "n": 101,
    "h": 1
   },
   "NFL": {
@@ -14445,46 +13721,46 @@
    "h": 1
   },
   "NCAAF": {
-   "u": -3.2,
-   "W": 5,
-   "L": 7,
+   "u": -4.75,
+   "W": 6,
+   "L": 14,
    "v": 0,
-   "n": 12,
+   "n": 20,
    "h": 1
   },
   "NBA": {
-   "u": 2.47,
-   "W": 49,
-   "L": 63,
+   "u": -0.98,
+   "W": 50,
+   "L": 68,
    "v": 0,
-   "n": 112,
+   "n": 118,
    "h": 1
   },
   "Ladder": {
-   "u": 13.899999999999999,
+   "u": 11.399999999999999,
    "W": 5,
-   "L": 3,
+   "L": 4,
    "v": 0,
-   "n": 8,
+   "n": 9,
    "h": 1
   },
   "WNBA": {
-   "u": 0.0,
+   "u": -1.0,
    "W": 0,
-   "L": 1,
+   "L": 2,
    "v": 0,
-   "n": 1,
-   "h": 0
+   "n": 2,
+   "h": 1
   }
  },
- "live_ticket_count": 510,
+ "live_ticket_count": 478,
  "totals": {
   "grand": [
-   40.68,
-   322,
-   467,
+   47.3,
+   323,
+   468,
    69,
-   862
+   864
   ],
   "m2026-10": [
    14.32,
@@ -14501,18 +13777,18 @@
    307
   ],
   "m2026-12": [
-   -20.32,
-   47,
-   100,
+   -13.7,
+   48,
+   101,
    0,
-   147
+   149
   ],
   "sLadder": [
-   40.63,
-   35,
+   49.75,
+   36,
    27,
    0,
-   63
+   64
   ],
   "sMLB": [
    0.0,
@@ -14557,11 +13833,11 @@
    146
   ],
   "sNHL": [
-   -15.46,
+   -17.96,
    52,
-   72,
+   73,
    0,
-   146
+   147
   ],
   "sSoccer": [
    17.46,
@@ -14578,14 +13854,14 @@
    2
   ],
   "y2026": [
-   40.68,
-   322,
-   467,
+   47.3,
+   323,
+   468,
    69,
-   862
+   864
   ]
  },
- "prune_cutoff": "2026-10-31",
+ "prune_cutoff": "2026-11-02",
  "units_by_sport": {
   "sports": [
    "NFL",
@@ -14602,15 +13878,15 @@
     "period": "December 2026",
     "units": {
      "NFL": -12.48,
-     "NHL": -10.03,
+     "NHL": -12.53,
      "NBA": -10.99,
      "WNBA": 0,
      "Soccer": -10.93,
      "NCAAF": 1.18,
      "MLB": 0,
-     "Multi": 22.93
+     "Multi": 32.05
     },
-    "total": -20.32
+    "total": -13.7
    },
    {
     "period": "November 2026",
@@ -14644,15 +13920,15 @@
     "period": "Grand total",
     "units": {
      "NFL": -12.03,
-     "NHL": -15.46,
+     "NHL": -17.96,
      "NBA": -19.62,
      "WNBA": -1.0,
      "Soccer": 17.46,
      "NCAAF": -0.27,
      "MLB": 0,
-     "Multi": 71.6
+     "Multi": 80.72
     },
-    "total": 40.68
+    "total": 47.3
    }
   ]
  }

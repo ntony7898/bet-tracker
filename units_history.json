@@ -731,7 +731,66 @@
      "tickets": 2
     }
    }
+  },
+  "2026-10-31": {
+   "banner": "Saturday, Oct 31   |   Day: 12-22   |   Tony played: 7-15   |   Net -6.62u (2 pending)   |   Running +14.32u",
+   "units": -6.62,
+   "W": 12,
+   "L": 22,
+   "void": 0,
+   "pending": 0,
+   "tickets": 34,
+   "sports": {
+    "Ladder": {
+     "units": -2.5,
+     "W": 0,
+     "L": 1,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 1
+    },
+    "NBA": {
+     "units": -3.45,
+     "W": 1,
+     "L": 5,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 6
+    },
+    "NCAAF": {
+     "units": -1.55,
+     "W": 1,
+     "L": 7,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 8
+    },
+    "NHL": {
+     "units": 1.56,
+     "W": 5,
+     "L": 4,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 9
+    },
+    "Soccer": {
+     "units": 0.32,
+     "W": 5,
+     "L": 4,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 9
+    },
+    "WNBA": {
+     "units": -1.0,
+     "W": 0,
+     "L": 1,
+     "void": 0,
+     "hasu": 1,
+     "tickets": 1
+    }
+   }
   }
  },
- "updated": "2026-12-31T07:50:06-07:00"
+ "updated": "2027-01-02T01:28:18-07:00"
 }
